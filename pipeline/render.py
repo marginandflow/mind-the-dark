@@ -164,7 +164,7 @@ def main(spec_path):
     grains = [rng.normal(0, 5, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
     hook_end = spec.get("hook_seconds", 3.2)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-        "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+        "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "8M", "-bufsize", "16M",
         "-pix_fmt", "yuv420p", f"{out_dir}/video_only.mp4"], stdin=subprocess.PIPE)
     total = int(math.ceil(dur * FPS))
     for fi in range(total):
@@ -186,7 +186,7 @@ def main(spec_path):
     amb = f"{out_dir}/amb.wav"; ambient(dur, amb)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{out_dir}/video_only.mp4", "-i", voice_wav, "-i", amb,
         "-filter_complex", "[1]highpass=f=70,acompressor=threshold=-18dB:ratio=3[v];[v][2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest",
+        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
         f"{out_dir}/{vid}.mp4"], check=True)
     for f in ("video_only.mp4", "amb.wav"): os.remove(f"{out_dir}/{f}")
     print(f"done {vid}: {dur:.1f}s -> {out_dir}/{vid}.mp4")
