@@ -1,0 +1,15 @@
+{
+  "playlists": {
+    "unsolved_mysteries": "PLNH1A2XljW3Y",
+    "forbidden_places": "PLU_9ueiriOGo",
+    "creepy_nature": "PLYJBrNvYuB6I",
+    "dark_history": "PLAqrIpRFwwk4"
+  },
+  "video_playlist": {
+    "dyatlov": "unsolved_mysteries",
+    "sentinel": "forbidden_places",
+    "darvaza": "forbidden_places",
+    "celeste": "unsolved_mysteries",
+    "jellyfish": "creepy_nature"
+  }
+}
