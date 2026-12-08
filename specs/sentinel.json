@@ -1,0 +1,32 @@
+{
+  "id": "sentinel",
+  "hook": "The island you are not allowed to visit",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "This tiny island in the Bay of Bengal is home to one of the last uncontacted tribes on Earth.",
+    "India has made it illegal to go anywhere near it.",
+    "Not to protect you from them, but to protect them from you.",
+    "The Sentinelese have never been exposed to diseases like the flu or measles.",
+    "A single visitor could wipe out the entire tribe.",
+    "And anyone who tries to land is usually met with arrows."
+  ],
+  "images": [
+    {
+      "path": "assets/sentinel/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sentinel/01.jpg",
+      "pan": "left"
+    },
+    {
+      "path": "assets/sentinel/02.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sentinel/00.jpg",
+      "pan": "out"
+    }
+  ]
+}

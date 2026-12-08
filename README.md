@@ -1,0 +1,25 @@
+# Mind The Dark — Shorts production
+
+Faceless YouTube Shorts channel: real, fact-checked dark facts and mysteries (20–30 s each).
+
+## Layout
+- `specs/` — one JSON per video: on-screen hook, narration sentences, images + camera move
+- `pipeline/render.py` — builds the 1080x1920 video: Kokoro TTS voice, Ken Burns motion, dark grade, burned-in subtitles, ambient drone, -14 LUFS
+- `pipeline/fetch.py` — downloads Wikimedia Commons images; `pipeline/licenses.py` reads their licenses
+- `assets/` — source images (see `CREDITS.md`)
+- `videos/<id>/<id>.mp4` — final renders (+ `.srt`)
+- `publishing.json` — channel texts and per-video title/description/tags
+- `branding/` — avatar and banner
+
+## Render
+```
+pip install kokoro-onnx soundfile pillow numpy   # + ffmpeg
+# model files: kokoro-v1.0.onnx, voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx releases
+KOKORO_DIR=/path/to/models python pipeline/render.py specs/darvaza.json
+```
+
+## Editorial rules
+1. One real, verifiable fact or mystery per video; hedge where sources disagree ("The story goes…").
+2. The hook is on screen from frame 1; the viewer gets a real answer at the end.
+3. Only images whose license allows commercial reuse; CC BY / BY-SA credited in the description.
+4. 1–2 uploads a day, spaced hours apart; no unrelated hashtags.

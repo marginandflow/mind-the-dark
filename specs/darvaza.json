@@ -1,0 +1,32 @@
+{
+  "id": "darvaza",
+  "hook": "This crater has been burning for 50 years",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In the middle of the Turkmenistan desert, there is a crater that has been burning for more than fifty years.",
+    "Locals call it the Door to Hell.",
+    "The story goes that a gas drilling site collapsed into a hidden cavern.",
+    "To stop the deadly methane from spreading, geologists set it on fire.",
+    "They expected it to burn out in a few weeks.",
+    "It never did."
+  ],
+  "images": [
+    {
+      "path": "assets/darvaza/03.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/darvaza/01.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/darvaza/02.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/darvaza/03.jpg",
+      "pan": "out"
+    }
+  ]
+}

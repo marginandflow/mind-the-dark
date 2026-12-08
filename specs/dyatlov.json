@@ -1,0 +1,32 @@
+{
+  "id": "dyatlov",
+  "hook": "They cut their tent open from the inside",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In 1959, nine experienced hikers died in Russia's Ural Mountains.",
+    "Rescuers found their tent slashed open from the inside.",
+    "Some of them had fled in socks, or barefoot, into the freezing snow.",
+    "For decades, people blamed aliens, secret weapons, even a yeti.",
+    "But in 2021, scientists showed that a small slab avalanche could have hit the tent at night.",
+    "Trapped, they cut their way out into the deadly cold."
+  ],
+  "images": [
+    {
+      "path": "assets/dyatlov/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/dyatlov_b/00.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/dyatlov_b/01.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/dyatlov/00.jpg",
+      "pan": "out"
+    }
+  ]
+}

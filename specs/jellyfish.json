@@ -1,0 +1,32 @@
+{
+  "id": "jellyfish",
+  "hook": "This animal can reverse its own aging",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "This jellyfish is smaller than your fingernail.",
+    "But when it gets injured, sick, or old, it does something almost no other animal can.",
+    "It turns back into a baby.",
+    "Its body shrinks into a blob, and it becomes a polyp again, the very first stage of its life.",
+    "Then it simply grows up all over again.",
+    "That's why scientists call it the immortal jellyfish."
+  ],
+  "images": [
+    {
+      "path": "assets/jelly/00.jpeg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/jelly/03.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/jelly/01.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/jelly/00.jpeg",
+      "pan": "out"
+    }
+  ]
+}

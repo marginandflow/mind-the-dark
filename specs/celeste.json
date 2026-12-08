@@ -1,0 +1,32 @@
+{
+  "id": "celeste",
+  "hook": "A ship found with no one on board",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In 1872, sailors found a ship drifting alone in the Atlantic Ocean.",
+    "Her name was the Mary Celeste.",
+    "The cargo was untouched, and there was food and water for six months.",
+    "But all ten people on board had vanished, including the captain, his wife, and their two-year-old daughter.",
+    "The lifeboat was gone.",
+    "They were never seen again."
+  ],
+  "images": [
+    {
+      "path": "assets/celeste/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/celeste/01.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/celeste/02.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/celeste_b/01.jpg",
+      "pan": "right"
+    }
+  ]
+}
