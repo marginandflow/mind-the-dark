@@ -13,7 +13,7 @@ Faceless YouTube Shorts channel: real, fact-checked dark facts and mysteries (20
 
 ## Render
 ```
-pip install kokoro-onnx soundfile pillow numpy   # + ffmpeg
+source pipeline/setup.sh   # fresh machine: venv, models, fonts, ffmpeg; then $PY pipeline/render.py specs/<id>.json
 # model files (release model-files-v1.1, which reports phoneme durations for word-timed subtitles):
 #   github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/{kokoro-v1.0.onnx,voices-v1.0.bin}
 KOKORO_DIR=/path/to/models python pipeline/render.py specs/darvaza.json
