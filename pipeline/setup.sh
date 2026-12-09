@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Idempotent setup for rendering on a fresh machine.
+# Usage: source pipeline/setup.sh   (exports KOKORO_DIR and PY)
+set -e
+BASE="${MTD_HOME:-$HOME/.mtd}"
+export KOKORO_DIR="$BASE/models11"
+mkdir -p "$KOKORO_DIR"
+[ -f /usr/share/fonts/opentype/inter/Inter-ExtraBold.otf ] || (apt-get update -qq && apt-get install -y -qq fonts-inter ffmpeg >/dev/null)
+command -v ffmpeg >/dev/null || apt-get install -y -qq ffmpeg >/dev/null
+R=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1
+for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+  [ -s "$KOKORO_DIR/$f" ] || curl -sSL -o "$KOKORO_DIR/$f" "$R/$f"
+done
+[ -x "$BASE/venv/bin/python" ] || { python3 -m venv "$BASE/venv"; "$BASE/venv/bin/pip" install -q kokoro-onnx soundfile pillow numpy; }
+export PY="$BASE/venv/bin/python"
+echo "ready: KOKORO_DIR=$KOKORO_DIR PY=$PY"
