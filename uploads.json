@@ -1,7 +1,20 @@
 {
   "note": "Windsor allows 1 upload/day (resets midnight Pacific). Upload next queued id, publish 23:00 UTC same day.",
   "uploaded": [
-    {"id": "dyatlov", "youtube_id": "KNTDOcQt_Cg", "publish_at": "2026-12-08T23:00:00Z"}
+    {
+      "id": "dyatlov",
+      "youtube_id": "KNTDOcQt_Cg",
+      "publish_at": "2026-12-08T23:00:00Z"
+    },
+    {
+      "id": "sentinel",
+      "youtube_id": "e8tXBXdPZ8Y",
+      "publish_at": "2026-12-09T23:00:00Z"
+    }
   ],
-  "queue": ["sentinel", "darvaza", "celeste", "jellyfish"]
+  "queue": [
+    "darvaza",
+    "celeste",
+    "jellyfish"
+  ]
 }
