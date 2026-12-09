@@ -9,34 +9,82 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H, FPS = 1080, 1920, 30
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODELS = os.environ.get("KOKORO_DIR", "/tmp/claude-0/s/687236916520/scratchpad/models")
+MODELS = os.environ.get("KOKORO_DIR", "/tmp/claude-0/s/687236916520/scratchpad/models11")
 FONT_SUB = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 FONT_HOOK = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
 RED = (210, 28, 36)
+HIGHLIGHT = (255, 214, 64, 255)  # warm yellow for the word being spoken
 GAP = 0.22  # seconds of silence between sentences
 
-def tts(sentences, voice, speed, out_wav):
-    from kokoro_onnx import Kokoro
-    k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
-    parts, times, t = [], [], 0.35  # small lead-in
-    sr = 24000
-    parts.append(np.zeros(int(0.35 * sr), dtype=np.float32))
-    for s in sentences:
-        a, sr = k.create(s, voice=voice, speed=speed, lang="en-us")
-        a = trim(a, sr)
-        times.append((t, t + len(a) / sr))
-        parts += [a, np.zeros(int(GAP * sr), dtype=np.float32)]
-        t += len(a) / sr + GAP
-    parts.append(np.zeros(int(0.6 * sr), dtype=np.float32))
-    audio = np.concatenate(parts)
-    sf.write(out_wav, audio, sr)
-    return times, len(audio) / sr
+PUNCT = ".,!?;:…\"'()"
 
-def trim(a, sr, thr=0.01):
-    idx = np.where(np.abs(a) > thr)[0]
-    if not len(idx): return a
-    s = max(0, idx[0] - int(0.02 * sr)); e = min(len(a), idx[-1] + int(0.06 * sr))
-    return a[s:e]
+def year_words(tok):
+    """1959 -> nineteen fifty-nine (so years are read naturally)."""
+    import re as _re
+    m = _re.fullmatch(r"(1[0-9]|20)([0-9]{2})", tok)
+    if not m: return None
+    ones = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+    tens = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+    def two(n):
+        if n < 20: return ones[n]
+        return tens[n // 10] + ("-" + ones[n % 10] if n % 10 else "")
+    a, b = int(m.group(1)), int(m.group(2))
+    if a == 20: return "twenty " + (two(b) if b >= 10 else "oh " + ones[b]) if b else "two thousand"
+    return two(a) + " " + ("hundred" if b == 0 else (two(b) if b >= 10 else "oh " + ones[b]))
+
+def spoken_form(word, say):
+    core = word.strip(PUNCT); pre = word[:len(word) - len(word.lstrip(PUNCT))]; post = word[len(word.rstrip(PUNCT)):]
+    rep = say.get(core) or year_words(core)
+    return pre + rep + post if rep else word
+
+def align_words(disp, per_word, stream, dur):
+    """Map each word to the time span of its phonemes via sequence alignment."""
+    import difflib
+    ref = "".join(per_word); owner = [i for i, p in enumerate(per_word) for _ in p]
+    hyp = "".join(x.phoneme for x in stream)
+    spans = [[None, None] for _ in disp]
+    for blk in difflib.SequenceMatcher(None, ref, hyp, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            wi = owner[blk.a + k]; tm = stream[blk.b + k]
+            if spans[wi][0] is None: spans[wi][0] = tm.start
+            spans[wi][1] = tm.end
+    # fill words with no matched phonemes by interpolating between neighbours
+    a0 = stream[0].start if stream else 0.0; a1 = stream[-1].end if stream else dur
+    out = []
+    for i, w in enumerate(disp):
+        st, en = spans[i]
+        if st is None:
+            prev = next((spans[j][1] for j in range(i - 1, -1, -1) if spans[j][1] is not None), a0)
+            nxt = next((spans[j][0] for j in range(i + 1, len(disp)) if spans[j][0] is not None), a1)
+            st, en = prev, max(prev, nxt)
+        out.append((st, en, w))
+    # keep monotonic
+    for i in range(1, len(out)):
+        if out[i][0] < out[i - 1][1]:
+            out[i] = (out[i - 1][1], max(out[i][1], out[i - 1][1]), out[i][2])
+    return out
+
+def tts(sentences, voice, speed, out_wav, say=None):
+    """Synthesize sentence by sentence; return per-word timings (start, end, display_word)."""
+    from kokoro_onnx import Kokoro
+    say = say or {}
+    k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
+    sr = 24000; lead = 0.35
+    parts = [np.zeros(int(lead * sr), dtype=np.float32)]; t = lead; words_out = []
+    for s in sentences:
+        disp = s.split(); spoken = [spoken_form(w, say) for w in disp]
+        audio, sr, tim = k.create_timed(" ".join(spoken), voice=voice, speed=speed, lang="en-us")
+        # align per-word phonemes to the timed phoneme stream (spaces ignored:
+        # the sentence phonemizer merges short words like "was the")
+        stream = [x for x in tim if x.phoneme.strip()]
+        per_word = [k.tokenizer.phonemize(w, "en-us").replace(" ", "") for w in spoken]
+        dur = len(audio) / sr
+        words_out += [(t + x0, t + x1, w) for x0, x1, w in align_words(disp, per_word, stream, dur)]
+        parts += [audio.astype(np.float32), np.zeros(int(GAP * sr), dtype=np.float32)]
+        t += dur + GAP
+    parts.append(np.zeros(int(0.6 * sr), dtype=np.float32))
+    full = np.concatenate(parts); sf.write(out_wav, full, sr)
+    return words_out, len(full) / sr
 
 def chunk_words(sentence, max_words=3, max_chars=18):
     words = sentence.split(); chunks, cur = [], []
@@ -49,22 +97,30 @@ def chunk_words(sentence, max_words=3, max_chars=18):
     if cur: chunks.append(" ".join(cur))
     return chunks
 
-def subtitle_events(sentences, times):
+def subtitle_events(words, max_words=3, max_chars=18):
+    """Group timed words into on-screen chunks: (start, end, [(w0,w1,word),...])."""
+    chunks, cur = [], []
+    for w in words:
+        txt = " ".join(x[2] for x in cur + [w])
+        if cur and (len(cur) >= max_words or len(txt) > max_chars):
+            chunks.append(cur); cur = []
+        cur.append(w)
+        if re.search(r"[.,!?;:…]$", w[2]) and len(cur) >= 1 and (len(cur) >= 2 or w[2].endswith((".", "?", "!"))):
+            chunks.append(cur); cur = []
+    if cur: chunks.append(cur)
     ev = []
-    for s, (a, b) in zip(sentences, times):
-        ch = chunk_words(s)
-        weights = [len(re.sub(r"[^\w]", "", c)) + 2 + (3 if re.search(r"[.,!?…]$", c) else 0) for c in ch]
-        tot = sum(weights); t = a
-        for c, w in zip(ch, weights):
-            d = (b - a) * w / tot
-            ev.append((t, t + d, c)); t += d
+    for i, c in enumerate(chunks):
+        a = c[0][0]
+        nxt = chunks[i + 1][0][0] if i + 1 < len(chunks) else c[-1][1] + 0.3
+        b = min(nxt, c[-1][1] + 0.45)
+        ev.append((a, b, c))
     return ev
 
 def srt(ev, path):
     f = lambda x: f"{int(x//3600):02}:{int(x%3600//60):02}:{int(x%60):02},{int(x*1000%1000):03}"
     with open(path, "w") as o:
-        for i, (a, b, t) in enumerate(ev, 1):
-            o.write(f"{i}\n{f(a)} --> {f(b)}\n{t.strip(' ,')}\n\n")
+        for i, (a, b, ws) in enumerate(ev, 1):
+            o.write(f"{i}\n{f(a)} --> {f(b)}\n{' '.join(x[2] for x in ws).strip(' ,')}\n\n")
 
 def grade(img):
     img = img.convert("RGB")
@@ -131,11 +187,18 @@ def overlay(t, hook, hook_end, ev, fonts):
         hd.rectangle([W / 2 - 80, top - 34, W / 2 + 80, top - 22], fill=RED + (255,))
         if a < 1: hb.putalpha(hb.getchannel("A").point(lambda v: int(v * a)))
         lay = Image.alpha_composite(lay, hb); d = ImageDraw.Draw(lay)
-    for a, b, txt in ev:
+    for a, b, ws in ev:
         if a <= t < b:
-            pop = min(1.0, (t - a) / 0.08)
-            f = fonts["sub"] if pop >= 1 else fonts["sub_small"]
-            draw_text_block(d, txt.strip(" ,"), f, W / 2, 1300, (255, 255, 255, 255), stroke=8)
+            f = fonts["sub"] if t - a >= 0.07 else fonts["sub_small"]
+            items = [(x[2].strip(" ,;:"), x[0] <= t) for x in ws]
+            space = d.textlength(" ", font=f)
+            widths = [d.textlength(w, font=f) for w, _ in items]
+            x = W / 2 - (sum(widths) + space * (len(items) - 1)) / 2; y = 1300 - f.size / 2
+            active = max([i for i, (_, on) in enumerate(items) if on] or [0])
+            for i, ((w, _), wd) in enumerate(zip(items, widths)):
+                col = HIGHLIGHT if i == active else (255, 255, 255, 255)
+                d.text((x, y), w, font=f, fill=col, stroke_width=8, stroke_fill=(0, 0, 0))
+                x += wd + space
             break
     return lay
 
@@ -154,8 +217,8 @@ def main(spec_path):
     spec = json.load(open(spec_path))
     vid = spec["id"]; out_dir = f"{ROOT}/videos/{vid}"; os.makedirs(out_dir, exist_ok=True)
     voice_wav = f"{out_dir}/voice.wav"
-    times, dur = tts(spec["sentences"], spec.get("voice", "am_michael"), spec.get("speed", 1.0), voice_wav)
-    ev = subtitle_events(spec["sentences"], times); srt(ev, f"{out_dir}/{vid}.srt")
+    words, dur = tts(spec["sentences"], spec.get("voice", "am_michael"), spec.get("speed", 1.0), voice_wav, spec.get("say"))
+    ev = subtitle_events(words); srt(ev, f"{out_dir}/{vid}.srt")
     fonts = {"sub": ImageFont.truetype(FONT_SUB, 78), "sub_small": ImageFont.truetype(FONT_SUB, 70),
              "hook": ImageFont.truetype(FONT_HOOK, 84)}
     imgs = [(prep_image(i["path"], i.get("pan", "in")), i.get("pan", "in")) for i in spec["images"]]

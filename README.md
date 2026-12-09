@@ -4,7 +4,7 @@ Faceless YouTube Shorts channel: real, fact-checked dark facts and mysteries (20
 
 ## Layout
 - `specs/` — one JSON per video: on-screen hook, narration sentences, images + camera move
-- `pipeline/render.py` — builds the 1080x1920 video: Kokoro TTS voice, Ken Burns motion, dark grade, burned-in subtitles, ambient drone, -14 LUFS
+- `pipeline/render.py` — builds the 1080x1920 video: Kokoro TTS voice with word-level timings (karaoke subtitles; years read naturally, per-spec "say" overrides for pronunciation), Ken Burns motion, dark grade, burned-in subtitles, ambient drone, -14 LUFS
 - `pipeline/fetch.py` — downloads Wikimedia Commons images; `pipeline/licenses.py` reads their licenses
 - `assets/` — source images (see `CREDITS.md`)
 - `videos/<id>/<id>.mp4` — final renders (+ `.srt`)
@@ -14,7 +14,8 @@ Faceless YouTube Shorts channel: real, fact-checked dark facts and mysteries (20
 ## Render
 ```
 pip install kokoro-onnx soundfile pillow numpy   # + ffmpeg
-# model files: kokoro-v1.0.onnx, voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx releases
+# model files (release model-files-v1.1, which reports phoneme durations for word-timed subtitles):
+#   github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/{kokoro-v1.0.onnx,voices-v1.0.bin}
 KOKORO_DIR=/path/to/models python pipeline/render.py specs/darvaza.json
 ```
 
