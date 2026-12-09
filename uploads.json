@@ -16,5 +16,14 @@
     "darvaza",
     "celeste",
     "jellyfish"
-  ]
+  ],
+  "tiktok": {
+    "posted": [
+      {
+        "id": "dyatlov",
+        "vidiq_post_id": "b4049f04-023f-492a-8dc4-7c38174ede06",
+        "publish_at": "2026-12-09T22:00:00Z"
+      }
+    ]
+  }
 }
