@@ -1,0 +1,24 @@
+{
+  "id": "dyatlov_2",
+  "hook": "What they found 3 months later",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "sentences": [
+    "Three months after the Dyatlov hikers died, searchers found the last four bodies.",
+    "They lay in a ravine, under four meters of snow.",
+    "Two had crushed chests, as if hit by a car, but almost no outside wounds.",
+    "One woman was missing her tongue and eyes.",
+    "And some of their clothes were radioactive.",
+    "Scientists blame the snow, a stream, and animals, but not everyone is convinced.",
+    "Follow, because this case still isn't closed."
+  ],
+  "images": [
+    {"path": "assets/dyatlov2/ai_ravine.jpg", "pan": "in"},
+    {"path": "assets/dyatlov2/ai_slope.jpg", "pan": "down"},
+    {"path": "assets/dyatlov_b/00.jpg", "pan": "right"},
+    {"path": "assets/dyatlov2/ai_cedar.jpg", "pan": "up"},
+    {"path": "assets/dyatlov2/ai_geiger.jpg", "pan": "in"},
+    {"path": "assets/dyatlov_b/01.jpg", "pan": "down"},
+    {"path": "assets/dyatlov/00.jpg", "pan": "out"}
+  ]
+}
