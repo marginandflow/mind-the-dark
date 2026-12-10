@@ -100,9 +100,10 @@ def step2(spec, out, pdir):
         ins += ["-i", f"{pdir}/pres_{k}.mp4"]; n = 4 + i
         fc.append(f"[{n}:v]scale={S}:{S},format=yuva420p,fade=t=in:st=0:d=0.4:alpha=1,setpts=PTS-STARTPTS+{a:.3f}/TB[p{i}]")
         fc.append(f"[{last}][p{i}]overlay=x=(W-w)/2:y=40:eof_action=pass:enable='between(t,{a:.3f},{b:.3f})'[o{i}]"); last = f"o{i}"
+    # maxrate keeps ~5 min under 100 MB: Windsor upload and GitHub both cap files at 100 MB
     fc.append("[1]highpass=f=70,acompressor=threshold=-18dB:ratio=3[v];[v][2][3]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(fc), "-map", f"[{last}]" if last != "0:v" else "0:v", "-map", "[a]",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "2400k", "-bufsize", "4800k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
         "-movflags", "+faststart", f"{out}/{vid}.mp4"], check=True)
     print(f"done {vid}: {dur:.1f}s -> {out}/{vid}.mp4")
 
