@@ -17,16 +17,24 @@
       "pan": "in"
     },
     {
+      "path": "assets/sentinel/ai_jungle.jpg",
+      "pan": "right"
+    },
+    {
       "path": "assets/sentinel/01.jpg",
-      "pan": "left"
+      "pan": "right"
     },
     {
       "path": "assets/sentinel/02.jpg",
       "pan": "in"
     },
     {
-      "path": "assets/sentinel/00.jpg",
-      "pan": "out"
+      "path": "assets/sentinel/ai_boat.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sentinel/01.jpg",
+      "pan": "left"
     }
   ]
 }

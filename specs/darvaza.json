@@ -21,12 +21,20 @@
       "pan": "in"
     },
     {
+      "path": "assets/darvaza/ai_drill.jpg",
+      "pan": "in"
+    },
+    {
       "path": "assets/darvaza/02.jpg",
-      "pan": "right"
+      "pan": "in"
+    },
+    {
+      "path": "assets/darvaza/ai_fire.jpg",
+      "pan": "up"
     },
     {
       "path": "assets/darvaza/03.jpg",
-      "pan": "out"
+      "pan": "right"
     }
   ]
 }
