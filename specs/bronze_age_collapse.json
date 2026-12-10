@@ -17,12 +17,24 @@
       "pan": "in"
     },
     {
+      "path": "assets/bronze/01.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/bronze/ai_city.jpg",
+      "pan": "in"
+    },
+    {
       "path": "assets/bronze/00.jpg",
       "pan": "right"
     },
     {
-      "path": "assets/bronze/01.jpg",
-      "pan": "up"
+      "path": "assets/bronze/ai_drought.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/bronze/02.jpg",
+      "pan": "left"
     }
   ],
   "say": {

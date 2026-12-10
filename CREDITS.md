@@ -27,3 +27,4 @@
 | assets/crypt/01.jpg | Cripta Cappuccini.jpg | Tessier | CC BY 2.5 |
 | assets/crypt/02.jpeg | Oscar Parviainen - Crypt of the Capuchin Friars.jpeg | Oscar Parviainen | Public domain |
 | assets/sleep/ai_0*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
+| assets/{celeste,jelly,bronze}/ai_*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |

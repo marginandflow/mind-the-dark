@@ -17,16 +17,24 @@
       "pan": "in"
     },
     {
+      "path": "assets/jelly/ai_deep.jpg",
+      "pan": "up"
+    },
+    {
       "path": "assets/jelly/03.jpg",
       "pan": "in"
     },
     {
       "path": "assets/jelly/01.jpg",
-      "pan": "down"
+      "pan": "up"
+    },
+    {
+      "path": "assets/jelly/ai_swarm.jpg",
+      "pan": "in"
     },
     {
       "path": "assets/jelly/00.jpeg",
-      "pan": "out"
+      "pan": "right"
     }
   ]
 }

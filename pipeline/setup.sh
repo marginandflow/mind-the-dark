@@ -14,3 +14,6 @@ done
 [ -x "$BASE/venv/bin/python" ] || { python3 -m venv "$BASE/venv"; "$BASE/venv/bin/pip" install -q kokoro-onnx soundfile pillow numpy; }
 export PY="$BASE/venv/bin/python"
 echo "ready: KOKORO_DIR=$KOKORO_DIR PY=$PY"
+# AI images (optional, ~6 GB): separate venv with CPU torch + diffusers; model stabilityai/sd-turbo downloads on first use
+[ -x "$BASE/sdv/bin/python" ] || { python3 -m venv "$BASE/sdv"; "$BASE/sdv/bin/pip" install -q --index-url https://download.pytorch.org/whl/cpu torch; "$BASE/sdv/bin/pip" install -q diffusers transformers accelerate safetensors; }
+export SDPY="$BASE/sdv/bin/python"
