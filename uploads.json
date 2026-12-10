@@ -16,10 +16,14 @@
       "youtube_id": "IbLZ4Z7rbr8",
       "publish_at": "2026-12-10T23:00:00Z",
       "note": "old style"
+    },
+    {
+      "id": "celeste",
+      "youtube_id": "SaGjDr6rqFI",
+      "publish_at": "2026-12-11T23:00:00Z"
     }
   ],
   "queue": [
-    "celeste",
     "jellyfish",
     "sleep_paralysis",
     "bronze_age_collapse",
