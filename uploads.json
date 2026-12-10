@@ -19,7 +19,7 @@
     },
     {
       "id": "celeste",
-      "youtube_id": "SaGjDr6rqFI",
+      "youtube_id": "JtMpQbPNab0",
       "publish_at": "2026-12-11T23:00:00Z"
     }
   ],
@@ -61,5 +61,12 @@
     "HmthVfFWQ-U",
     "kMgCWdcRnYI",
     "ZGqoSmHUOdE"
+  ],
+  "retired": [
+    {
+      "id": "celeste_whoosh",
+      "youtube_id": "SaGjDr6rqFI",
+      "note": "private, moved to 2027-12-31; owner can delete"
+    }
   ]
 }
