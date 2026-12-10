@@ -29,3 +29,7 @@ KOKORO_DIR=/path/to/models python pipeline/render.py specs/darvaza.json
 7. Keep the video ending loop-friendly (no outro card): the last line should flow back into the hook.
 8. Pace: one image per sentence (cut every ~4-5 s); a boom on the hook and a soft whoosh on every cut (render.py adds them).
 9. Fill scenes real photos cannot show with local AI images (SD-Turbo via pipeline/gen_images.py, setup in pipeline/setup.sh): make 4 seeds per prompt at 512x768, pick by eye, reject any with broken faces/hands/duplicated features, prefer silhouettes and wide shots, keep real photos for real people and places, and add "Some scenes are AI-generated illustrations." to the description.
+
+## Rule 0 (owner, 2026-12-10): never a day without a video
+
+Every day must have one YouTube Short scheduled. Never unschedule or replace a scheduled video unless its replacement is already uploaded for the same slot (YouTube free plan allows only 1 upload per day). If an upload fails, keep or reschedule an existing video into the slot and tell the owner at once. Keep at least 3 videos in the queue.
