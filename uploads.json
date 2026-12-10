@@ -10,10 +10,14 @@
       "id": "sentinel",
       "youtube_id": "e8tXBXdPZ8Y",
       "publish_at": "2026-12-09T23:00:00Z"
+    },
+    {
+      "id": "darvaza",
+      "youtube_id": "IbLZ4Z7rbr8",
+      "publish_at": "2026-12-10T23:00:00Z"
     }
   ],
   "queue": [
-    "darvaza",
     "celeste",
     "jellyfish"
   ],
@@ -23,6 +27,11 @@
         "id": "dyatlov",
         "vidiq_post_id": "b4049f04-023f-492a-8dc4-7c38174ede06",
         "publish_at": "2026-12-09T22:00:00Z"
+      },
+      {
+        "id": "sentinel",
+        "vidiq_post_id": "b5b4f5cf-da53-4590-985f-ae53095fe2a9",
+        "publish_at": "2026-12-10T22:00:00Z"
       }
     ]
   }
