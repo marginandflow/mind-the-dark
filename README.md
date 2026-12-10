@@ -24,3 +24,6 @@ KOKORO_DIR=/path/to/models python pipeline/render.py specs/darvaza.json
 2. The hook is on screen from frame 1; the viewer gets a real answer at the end.
 3. Only images whose license allows commercial reuse; CC BY / BY-SA credited in the description.
 4. 1–2 uploads a day, spaced hours apart; no unrelated hashtags.
+5. Title: under 60 characters, curiosity gap with the key noun searchable (e.g. "Door to Hell", "Mary Celeste"), one emoji max, end with #shorts.
+6. Description: line 1 restates the fact with the main search keyword; then one question for comments; then "Follow Mind The Dark for a new dark fact every day."; then 3-4 on-topic hashtags (the first 3 show above the title); image credits last.
+7. Keep the video ending loop-friendly (no outro card): the last line should flow back into the hook.
