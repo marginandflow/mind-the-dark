@@ -33,3 +33,11 @@ KOKORO_DIR=/path/to/models python pipeline/render.py specs/darvaza.json
 ## Rule 0 (owner, 2026-12-10): never a day without a video
 
 Every day must have one YouTube Short scheduled. Never unschedule or replace a scheduled video unless its replacement is already uploaded for the same slot (YouTube free plan allows only 1 upload per day). If an upload fails, keep or reschedule an existing video into the slot and tell the owner at once. Keep at least 3 videos in the queue.
+
+## Growth rules (owner, 2026-12-10)
+
+10. Titles are questions ("Why…?", "What…?", "Where…?"): they performed best (Dyatlov).
+11. Last sentence is a voiced follow CTA that fits the story ("Follow for part 2", "Follow if this has ever happened to you").
+12. Two-part series: about every third topic is split into Part 1 (ends on a cliffhanger, CTA "Follow for part 2") and Part 2 (uploaded next slot). Titles end with "(Part 1)"/"(Part 2)".
+13. Each video gets a `pin_comment` question in publishing.json; the daily report gives it to the owner to post and pin (the API cannot pin).
+14. Weekly (Sundays): a 5–8 min vertical compilation of that week's Shorts as a regular video, title "X Dark Facts That Will Keep You Up at Night", with chapters.
