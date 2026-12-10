@@ -24,11 +24,11 @@
     }
   ],
   "queue": [
-    "dyatlov_2",
     "jellyfish",
     "sleep_paralysis",
     "bronze_age_collapse",
-    "capuchin_crypt"
+    "capuchin_crypt",
+    "dyatlov_2"
   ],
   "tiktok": {
     "posted": [
@@ -75,5 +75,8 @@
       "youtube_id": "Qt0igcJuK98",
       "publish_at": "2026-12-10T18:00:00Z"
     }
-  ]
+  ],
+  "not_before": {
+    "dyatlov_2": "2026-12-14"
+  }
 }
