@@ -18,3 +18,11 @@
 | assets/jelly/00.jpeg | Turritopsisdohrnii.jpeg | Dr. Karen J. Osborn (Smithsonian NMNH) | CC0 |
 | assets/jelly/01.jpg | PSM V33 D765 Turritopsis.jpg | Popular Science Monthly | Public domain |
 | assets/jelly/03.jpg | Turritopsis dohrnii.jpg | Bachware | CC BY-SA 4.0 |
+| assets/sleep/00.jpg | Henry Fuseli (1741–1825), The Nightmare, 1781.jpg | Henry Fuseli; photo Tulip Hysteria | CC BY 2.5 |
+| assets/sleep/01.jpg | Johann Heinrich Füssli - The Nightmare - WGA08333.jpg | Henry Fuseli | Public domain |
+| assets/bronze/00.jpg | Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg | Unknown | Public domain |
+| assets/bronze/01.jpg | 02010 Sea People, Medinet Habu Ramses III. Tempel Nordostwand cropped.jpg | Oltau | CC BY-SA 4.0 |
+| assets/bronze/02.jpg | Medinet Habu Ramses III. Tempel 14.JPG | Olaf Tausch | CC BY 3.0 |
+| assets/crypt/00.jpg | Capuchin Crypt.jpg | Stanthejeep | CC BY-SA 2.5 |
+| assets/crypt/01.jpg | Cripta Cappuccini.jpg | Tessier | CC BY 2.5 |
+| assets/crypt/02.jpeg | Oscar Parviainen - Crypt of the Capuchin Friars.jpeg | Oscar Parviainen | Public domain |

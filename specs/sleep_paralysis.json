@@ -1,0 +1,28 @@
+{
+  "id": "sleep_paralysis",
+  "hook": "You wake up. You can't move.",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "sentences": [
+    "You wake up in the middle of the night, and you cannot move.",
+    "Something is sitting on your chest, and you can feel it watching you.",
+    "This is sleep paralysis, and about one in thirteen people will experience it at least once.",
+    "In 1781, the painter Henry Fuseli turned it into this famous painting, The Nightmare.",
+    "The truth is stranger: your mind wakes up, but your body is still locked in dream sleep.",
+    "And your dreaming brain fills the dark room with whatever it fears most."
+  ],
+  "images": [
+    {
+      "path": "assets/sleep/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sleep/01.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/sleep/00.jpg",
+      "pan": "right"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bronze_age_collapse",
+  "hook": "The year civilization went dark",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "sentences": [
+    "Around 1177 BC, the most advanced world on Earth began to fall apart.",
+    "Egypt fought off mysterious invaders called the Sea Peoples.",
+    "But the mighty Hittite Empire vanished, and great cities like Ugarit burned and were never rebuilt.",
+    "In Greece, people even forgot how to write, for about four hundred years.",
+    "Drought, earthquakes, famine and war may have struck all at once.",
+    "Historians still argue about what really caused it."
+  ],
+  "images": [
+    {
+      "path": "assets/bronze/02.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/bronze/00.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/bronze/01.jpg",
+      "pan": "up"
+    }
+  ],
+  "say": {
+    "BC": "B.C."
+  }
+}

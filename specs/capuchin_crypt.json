@@ -1,0 +1,27 @@
+{
+  "id": "capuchin_crypt",
+  "hook": "These walls are made of human bones",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "Under a church in the heart of Rome, the walls are made of human bones.",
+    "The remains of about three thousand seven hundred friars were arranged into arches, patterns, and even chandeliers.",
+    "Some skeletons still wear their brown robes.",
+    "The monks did not mean it as horror. They meant it as a reminder.",
+    "A sign in the crypt reads: What you are now, we once were. What we are now, you shall be."
+  ],
+  "images": [
+    {
+      "path": "assets/crypt/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/crypt/01.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/crypt/02.jpeg",
+      "pan": "left"
+    }
+  ]
+}
