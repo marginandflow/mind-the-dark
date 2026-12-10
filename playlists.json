@@ -1,18 +1,19 @@
 {
- "playlists": {
-  "dark_history": "PLNH1A2XljW3Y",
-  "creepy_nature": "PLU_9ueiriOGo",
-  "forbidden_places": "PLYJBrNvYuB6I",
-  "unsolved_mysteries": "PLAqrIpRFwwk4"
- },
- "video_playlist": {
-  "dyatlov": "unsolved_mysteries",
-  "sentinel": "forbidden_places",
-  "darvaza": "forbidden_places",
-  "celeste": "unsolved_mysteries",
-  "jellyfish": "creepy_nature",
-  "sleep_paralysis": "creepy_nature",
-  "bronze_age_collapse": "dark_history",
-  "capuchin_crypt": "forbidden_places"
- }
+  "playlists": {
+    "dark_history": "PLNH1A2XljW3Y",
+    "creepy_nature": "PLU_9ueiriOGo",
+    "forbidden_places": "PLYJBrNvYuB6I",
+    "unsolved_mysteries": "PLAqrIpRFwwk4"
+  },
+  "video_playlist": {
+    "dyatlov": "unsolved_mysteries",
+    "sentinel": "forbidden_places",
+    "darvaza": "forbidden_places",
+    "celeste": "unsolved_mysteries",
+    "jellyfish": "creepy_nature",
+    "sleep_paralysis": "creepy_nature",
+    "bronze_age_collapse": "dark_history",
+    "capuchin_crypt": "forbidden_places",
+    "dyatlov_2": "unsolved_mysteries"
+  }
 }

@@ -1,0 +1,99 @@
+{
+  "id": "dyatlov_full",
+  "title_card": "THE DYATLOV PASS: THE FULL STORY",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "sections": [
+    {"presenter": true, "sentences": [
+      "In February 1959, nine young hikers died on a frozen mountain in Russia.",
+      "Their tent was cut open from the inside.",
+      "Some of them ran into the snow without boots, at thirty degrees below zero.",
+      "Tonight, I'll tell you the whole story, and you can decide what really happened."],
+     "images": []},
+    {"sentences": [
+      "It began on January twenty-third, 1959, in the Soviet city of Sverdlovsk.",
+      "Ten students and graduates from the Ural Polytechnic Institute set out on a ski trek to a mountain called Otorten.",
+      "Their leader was twenty-three-year-old Igor Dyatlov.",
+      "The route had the highest difficulty rating of the time.",
+      "Every one of them was an experienced skier and hiker."],
+     "images": [{"path": "ai_station", "pan": "in"}, {"path": "assets/dyatlov_b/00.jpg", "pan": "right"}, {"path": "ai_skiers", "pan": "left"}]},
+    {"sentences": [
+      "On January twenty-eighth, one of them, Yuri Yudin, felt sick and turned back.",
+      "He hugged his friends goodbye.",
+      "He would be the only one who ever came home."],
+     "images": [{"path": "ai_lone", "pan": "out"}, {"path": "ai_skiers2", "pan": "in"}]},
+    {"sentences": [
+      "On February first, the remaining nine pitched their tent on the open slope of a mountain the local Mansi people called Kholat Syakhl.",
+      "In their language, it means Dead Mountain.",
+      "The forest, and shelter from the wind, was only about a kilometer and a half below.",
+      "Nobody knows why they camped up there."],
+     "images": [{"path": "ai_camp", "pan": "in"}, {"path": "ai_pass", "pan": "right"}, {"path": "ai_tent_inside", "pan": "in"}]},
+    {"sentences": [
+      "They were supposed to send a telegram by February twelfth.",
+      "It never came.",
+      "On February twentieth, search teams went out."],
+     "images": [{"path": "ai_office", "pan": "in"}, {"path": "assets/dyatlov2/ai_ravine.jpg", "pan": "up"}]},
+    {"sentences": [
+      "Six days later, they found the tent.",
+      "It was half collapsed and covered in snow.",
+      "It had been cut open from the inside, with a knife.",
+      "Inside were their boots, their coats, their food, and their diaries.",
+      "And leading away from it, down the slope, were the footprints of eight or nine people.",
+      "Some walked in socks. Some in one boot. Some barefoot."],
+     "images": [{"path": "assets/dyatlov/00.jpg", "pan": "in"}, {"path": "ai_cut", "pan": "in"}, {"path": "ai_diary", "pan": "down"}, {"path": "ai_footprints", "pan": "down"}]},
+    {"sentences": [
+      "The footprints went all the way to the edge of the forest.",
+      "Under a big cedar tree, searchers found the remains of a small fire, and two bodies, dressed only in their underwear.",
+      "Branches of the cedar were broken off as high as five meters, as if someone had climbed up to look back at the tent.",
+      "Between the cedar and the tent, they found three more, including Igor Dyatlov himself.",
+      "They lay in a line, facing the tent, as if they had died trying to get back to it.",
+      "All five had frozen to death."],
+     "images": [{"path": "ai_cedar_fire", "pan": "in"}, {"path": "assets/dyatlov2/ai_cedar.jpg", "pan": "up"}, {"path": "ai_slope_line", "pan": "left"}]},
+    {"presenter": true, "sentences": [
+      "But four people were still missing.",
+      "And when they were finally found, the story became much darker."],
+     "images": []},
+    {"sentences": [
+      "In May, when the snow began to melt, searchers found the last four in a ravine, under four meters of snow.",
+      "They were wearing clothes cut from the bodies of their dead friends.",
+      "Two of them had crushed chests, injuries like those from a car crash, but with almost no wounds on the outside.",
+      "Another had a fractured skull.",
+      "Ludmila Dubinina was missing her tongue and her eyes.",
+      "And some of their clothing was radioactive."],
+     "images": [{"path": "ai_ravine_wide", "pan": "down"}, {"path": "assets/dyatlov2/ai_slope.jpg", "pan": "in"}, {"path": "assets/dyatlov2/ai_geiger.jpg", "pan": "in"}]},
+    {"sentences": [
+      "The official investigation ended that same year.",
+      "Its conclusion said the hikers died because of a compelling natural force they could not overcome.",
+      "The files were locked away for decades."],
+     "images": [{"path": "assets/dyatlov_b/01.jpg", "pan": "down"}, {"path": "ai_office", "pan": "out"}]},
+    {"sentences": [
+      "So people came up with their own answers.",
+      "Some blamed the local Mansi people, but investigators found no sign of a fight.",
+      "Others blamed a secret military test, because other hikers saw strange orange lights in the sky that winter.",
+      "And some blamed aliens, or even a yeti."],
+     "images": [{"path": "ai_orb", "pan": "up"}, {"path": "ai_orb2", "pan": "in"}]},
+    {"sentences": [
+      "In 2019, Russia reopened the case.",
+      "A year later, prosecutors announced that an avalanche, and terrible visibility, had caused the deaths.",
+      "Many people laughed, because there was no clear sign of an avalanche at the camp.",
+      "But in 2021, two scientists in Switzerland published a computer model.",
+      "They showed that a small slab of hard snow could break loose hours after the hikers dug their tent into the slope.",
+      "And using car crash test data, they showed that such a slab could cause exactly the chest injuries found in the ravine.",
+      "The missing eyes and tongue, most experts believe, came from water and animals in the months the bodies lay in the stream."],
+     "images": [{"path": "ai_avalanche", "pan": "down"}, {"path": "ai_slab", "pan": "in"}, {"path": "ai_pass", "pan": "left"}]},
+    {"sentences": [
+      "So, a scared group, in the dark, cut their way out of a tent they thought was being buried.",
+      "They ran for the trees, planning to come back.",
+      "They never could."],
+     "images": [{"path": "ai_cut", "pan": "out"}, {"path": "ai_footprints", "pan": "in"}]},
+    {"sentences": [
+      "Today, that place is called Dyatlov Pass.",
+      "A memorial stone carries their names.",
+      "And even now, not everyone believes the snow explains it all."],
+     "images": [{"path": "assets/dyatlov_b/00.jpg", "pan": "in"}, {"path": "ai_pass", "pan": "out"}]},
+    {"presenter": true, "sentences": [
+      "So what do you think happened on Dead Mountain?",
+      "Tell me in the comments, and follow Mind The Dark for more stories like this."],
+     "images": []}
+  ]
+}
