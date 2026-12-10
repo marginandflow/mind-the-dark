@@ -92,7 +92,7 @@ def step1(spec, out):
 
 def step2(spec, out, pdir):
     vid = spec["id"]; meta = json.load(open(f"{out}/sections.json")); dur = meta["dur"]
-    R.ambient(dur, f"{out}/amb.wav"); R.sfx(dur, meta["cuts"], f"{out}/fx.wav")
+    R.ambient(dur, f"{out}/amb.wav"); R.sfx(dur, f"{out}/fx.wav")
     ins = ["-i", f"{out}/video_only.mp4", "-i", f"{out}/voice.wav", "-i", f"{out}/amb.wav", "-i", f"{out}/fx.wav"]
     fc, last = [], "0:v"
     S = 760  # presenter size, centered above the subtitles

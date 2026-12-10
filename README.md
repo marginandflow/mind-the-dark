@@ -27,7 +27,7 @@ KOKORO_DIR=/path/to/models python pipeline/render.py specs/darvaza.json
 5. Title: under 60 characters, curiosity gap with the key noun searchable (e.g. "Door to Hell", "Mary Celeste"), one emoji max, end with #shorts.
 6. Description: line 1 restates the fact with the main search keyword; then one question for comments; then "Follow Mind The Dark for a new dark fact every day."; then 3-4 on-topic hashtags (the first 3 show above the title); image credits last.
 7. Keep the video ending loop-friendly (no outro card): the last line should flow back into the hook.
-8. Pace: one image per sentence (cut every ~4-5 s); a boom on the hook and a soft whoosh on every cut (render.py adds them).
+8. Pace: one image per sentence (cut every ~4-5 s); a low boom on the hook only; NO whoosh or other sound on cuts (owner rejected it).
 9. Fill scenes real photos cannot show with local AI images (SD-Turbo via pipeline/gen_images.py, setup in pipeline/setup.sh): make 4 seeds per prompt at 512x768, pick by eye, reject any with broken faces/hands/duplicated features, prefer silhouettes and wide shots, keep real photos for real people and places, and add "Some scenes are AI-generated illustrations." to the description.
 
 ## Rule 0 (owner, 2026-12-10): never a day without a video
