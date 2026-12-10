@@ -13,6 +13,24 @@
   ],
   "images": [
     {
+      "path": "assets/sleep/ai_00.jpg",
+      "pan": "in",
+      "seed": 7,
+      "prompt": "a young woman lying awake in bed at night, eyes wide open in fear, frozen, dark bedroom, moonlight through window"
+    },
+    {
+      "path": "assets/sleep/ai_01.jpg",
+      "pan": "in",
+      "seed": 9,
+      "prompt": "tall faceless shadow figure standing at the foot of a bed in a dark bedroom at night"
+    },
+    {
+      "path": "assets/sleep/ai_02.jpg",
+      "pan": "in",
+      "seed": 4,
+      "prompt": "close-up portrait of a frightened man lying on a pillow in the dark, eyes wide open, cold blue moonlight on his face"
+    },
+    {
       "path": "assets/sleep/00.jpg",
       "pan": "in"
     },
@@ -21,8 +39,10 @@
       "pan": "up"
     },
     {
-      "path": "assets/sleep/00.jpg",
-      "pan": "right"
+      "path": "assets/sleep/ai_03.jpg",
+      "pan": "in",
+      "seed": 21,
+      "prompt": "tall faceless shadow figure standing in the corner of a dark bedroom at night watching the bed, horror atmosphere"
     }
   ]
 }

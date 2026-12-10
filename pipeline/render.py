@@ -213,6 +213,19 @@ def ambient(duration, out):
         f"[a][b][c]amix=inputs=3:normalize=0,afade=t=in:d=1.5,afade=t=out:st={duration-1.5}:d=1.5,volume=0.22",
         "-ar", "24000", "-ac", "1", out], check=True)
 
+def sfx(dur, cuts, out_wav, sr=48000):
+    """Low boom on the hook + soft whoosh on every image cut (keeps attention, stays under the voice)."""
+    import soundfile as sf
+    rng = np.random.default_rng(5); a = np.zeros(int(dur * sr) + sr, np.float32)
+    t = np.arange(int(1.4 * sr)) / sr  # boom
+    a[:len(t)] += 0.5 * np.sin(2 * np.pi * (55 - 20 * t) * t) * np.exp(-3.2 * t)
+    n = int(0.7 * sr); env = np.sin(np.linspace(0, np.pi, n)) ** 2
+    for c in cuts:  # whoosh: noise smoothed with a moving average whose width sweeps
+        x = rng.normal(0, 1, n); k = 24
+        w = np.convolve(x, np.ones(k) / k, "same") * env * 0.22
+        i = max(0, int((c - 0.35) * sr)); a[i:i + n] += w[:len(a) - i]
+    sf.write(out_wav, a[:int(dur * sr)], sr)
+
 def main(spec_path):
     spec = json.load(open(spec_path))
     vid = spec["id"]; out_dir = f"{ROOT}/videos/{vid}"; os.makedirs(out_dir, exist_ok=True)
@@ -247,11 +260,12 @@ def main(spec_path):
         ff.stdin.write(base.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     amb = f"{out_dir}/amb.wav"; ambient(dur, amb)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{out_dir}/video_only.mp4", "-i", voice_wav, "-i", amb,
-        "-filter_complex", "[1]highpass=f=70,acompressor=threshold=-18dB:ratio=3[v];[v][2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+    fx = f"{out_dir}/fx.wav"; sfx(dur, [(k + 1) * seg - xf / 2 for k in range(n - 1)], fx)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{out_dir}/video_only.mp4", "-i", voice_wav, "-i", amb, "-i", fx,
+        "-filter_complex", "[1]highpass=f=70,acompressor=threshold=-18dB:ratio=3[v];[v][2][3]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
         f"{out_dir}/{vid}.mp4"], check=True)
-    for f in ("video_only.mp4", "amb.wav"): os.remove(f"{out_dir}/{f}")
+    for f in ("video_only.mp4", "amb.wav", "fx.wav"): os.remove(f"{out_dir}/{f}")
     print(f"done {vid}: {dur:.1f}s -> {out_dir}/{vid}.mp4")
 
 if __name__ == "__main__":
