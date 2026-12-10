@@ -10,10 +10,15 @@
       "id": "sentinel",
       "youtube_id": "e8tXBXdPZ8Y",
       "publish_at": "2026-12-09T23:00:00Z"
+    },
+    {
+      "id": "darvaza",
+      "youtube_id": "IbLZ4Z7rbr8",
+      "publish_at": "2026-12-10T23:00:00Z",
+      "note": "old style"
     }
   ],
   "queue": [
-    "darvaza",
     "celeste",
     "jellyfish",
     "sleep_paralysis",
@@ -33,12 +38,5 @@
         "publish_at": "2026-12-10T22:00:00Z"
       }
     ]
-  },
-  "retired": [
-    {
-      "id": "darvaza_v1",
-      "youtube_id": "IbLZ4Z7rbr8",
-      "note": "old style, unscheduled (publish_at 2027-12-31), user should delete in Studio"
-    }
-  ]
+  }
 }
