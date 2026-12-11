@@ -1,0 +1,40 @@
+{
+  "id": "tunguska",
+  "hook": "No crater was ever found",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "On June 30, 1908, something exploded over the forests of Siberia.",
+    "It flattened about eighty million trees, across an area bigger than a city.",
+    "Sixty kilometers away, a man was thrown from his chair and felt like his shirt was on fire.",
+    "But when scientists finally reached the site, nineteen years later, there was no crater.",
+    "Today, most think a space rock blew apart in the air, miles above the ground.",
+    "Follow, because something like this could happen again."
+  ],
+  "images": [
+    {
+      "path": "assets/tunguska/ai_blast.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/tunguska/ai_flattened.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/tunguska/ai_house.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/tunguska/ai_expedition.jpg",
+      "pan": "left"
+    },
+    {
+      "path": "assets/tunguska/ai_blast.jpg",
+      "pan": "out"
+    },
+    {
+      "path": "assets/tunguska/ai_flattened.jpg",
+      "pan": "in"
+    }
+  ]
+}

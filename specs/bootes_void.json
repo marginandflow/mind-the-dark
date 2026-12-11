@@ -1,0 +1,43 @@
+{
+  "id": "bootes_void",
+  "hook": "There is a giant hole in the universe",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In 1981, astronomers found a hole in the universe.",
+    "It's called the Boötes Void, and it's about 330 million light-years wide.",
+    "A region that big should hold thousands of galaxies.",
+    "Instead, astronomers have found only about sixty.",
+    "Scientists think it formed when smaller voids merged, but its sheer size is still hard to explain.",
+    "Follow for more facts about the universe that keep scientists up at night."
+  ],
+  "images": [
+    {
+      "path": "assets/bootes_void/ai_void.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/bootes_void/ai_dome.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/bootes_void/ai_galaxies.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/bootes_void/ai_lonely.jpg",
+      "pan": "out"
+    },
+    {
+      "path": "assets/bootes_void/ai_web.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/bootes_void/ai_void.jpg",
+      "pan": "out"
+    }
+  ],
+  "say": {
+    "Boötes": "bo-OH-teez"
+  }
+}

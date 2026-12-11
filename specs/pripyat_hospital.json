@@ -1,0 +1,40 @@
+{
+  "id": "pripyat_hospital",
+  "hook": "The basement no one is allowed to enter",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In 1986, the first firefighters from the Chernobyl disaster were rushed to this hospital in Pripyat.",
+    "Doctors cut off their uniforms and threw them into the basement.",
+    "Many of those men died within weeks from radiation sickness.",
+    "The town was evacuated, and the hospital was left exactly as it was.",
+    "Almost forty years later, those clothes are still down there, and the basement is one of the most radioactive places in the zone.",
+    "Follow for more places you should never visit."
+  ],
+  "images": [
+    {
+      "path": "assets/pripyat_hospital/ai_firemen.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/pripyat/00.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/pripyat_hospital/ai_basement.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/pripyat/02.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/pripyat/03.jpg",
+      "pan": "left"
+    },
+    {
+      "path": "assets/pripyat_hospital/ai_sign.jpg",
+      "pan": "in"
+    }
+  ]
+}

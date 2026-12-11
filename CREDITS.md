@@ -30,3 +30,7 @@
 | assets/{celeste,jelly,bronze}/ai_*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
 | assets/{darvaza,sentinel}/ai_*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
 | assets/dyatlov2/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |
+| assets/pripyat/00-03.jpg | Pripyat- Hospital Nº 126 (Flickr) | Jorge Franganillo | CC BY 2.0 |
+| assets/catacombs/00.jpg, 02.jpg | Catacombs of Paris (1), (9) | Rijin | CC BY-SA 4.0 |
+| assets/catacombs/03.jpg | Catacumbas, París, Francia, 2022-11-01, DD 117-119 HDR | Diego Delso | CC BY-SA 4.0 |
+| assets/{pripyat_hospital,bootes_void,tunguska,catacombs_paris}/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |

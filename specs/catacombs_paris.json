@@ -1,0 +1,40 @@
+{
+  "id": "catacombs_paris",
+  "hook": "6 million people are buried under this city",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "Under the streets of Paris lie the bones of more than six million people.",
+    "In the 1700s, the city's cemeteries were overflowing, so the dead were moved into old stone quarries underground.",
+    "Hundreds of kilometers of tunnels still run beneath the city.",
+    "In 1793, a man named Philibert Aspairt went down there with a candle.",
+    "His body was found eleven years later, just a few steps from an exit.",
+    "Follow for part 2: what police found down there in 2004."
+  ],
+  "images": [
+    {
+      "path": "assets/catacombs/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_carts.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/catacombs/03.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_candle.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_grave.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_tunnel.jpg",
+      "pan": "out"
+    }
+  ]
+}

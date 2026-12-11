@@ -15,6 +15,10 @@
     "bronze_age_collapse": "dark_history",
     "capuchin_crypt": "forbidden_places",
     "dyatlov_2": "unsolved_mysteries",
-    "dyatlov_full": "unsolved_mysteries"
+    "dyatlov_full": "unsolved_mysteries",
+    "pripyat_hospital": "forbidden_places",
+    "bootes_void": "unsolved_mysteries",
+    "tunguska": "unsolved_mysteries",
+    "catacombs_paris": "dark_history"
   }
 }
