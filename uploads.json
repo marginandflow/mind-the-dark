@@ -21,10 +21,14 @@
       "id": "celeste",
       "youtube_id": "JtMpQbPNab0",
       "publish_at": "2026-12-11T23:00:00Z"
+    },
+    {
+      "id": "jellyfish",
+      "youtube_id": "HqJiImEFvb8",
+      "publish_at": "2026-12-11T17:00:00Z"
     }
   ],
   "queue": [
-    "jellyfish",
     "sleep_paralysis",
     "bronze_age_collapse",
     "capuchin_crypt",
