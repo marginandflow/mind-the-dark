@@ -13,7 +13,7 @@
   ],
   "images": [
     {
-      "path": "assets/catacombs/00.jpg",
+      "path": "assets/catacombs/03.jpg",
       "pan": "in"
     },
     {
@@ -21,8 +21,8 @@
       "pan": "right"
     },
     {
-      "path": "assets/catacombs/03.jpg",
-      "pan": "up"
+      "path": "assets/catacombs_paris/ai_empty.jpg",
+      "pan": "in"
     },
     {
       "path": "assets/catacombs_paris/ai_candle.jpg",
@@ -33,7 +33,7 @@
       "pan": "in"
     },
     {
-      "path": "assets/catacombs_paris/ai_empty.jpg",
+      "path": "assets/catacombs/00.jpg",
       "pan": "down"
     }
   ]
