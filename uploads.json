@@ -32,10 +32,14 @@
       "id": "sleep_paralysis",
       "youtube_id": "QxsIYlglA4Y",
       "publish_at": "2026-12-12T17:00:00Z"
+    },
+    {
+      "id": "bronze_age_collapse",
+      "youtube_id": "b8y26_CEPHo",
+      "publish_at": "2026-12-12T23:00:00Z"
     }
   ],
   "queue": [
-    "bronze_age_collapse",
     "capuchin_crypt",
     "dyatlov_2",
     "tunguska",
