@@ -27,10 +27,14 @@
       "id": "jellyfish",
       "youtube_id": "HqJiImEFvb8",
       "publish_at": "2026-12-11T17:00:00Z"
+    },
+    {
+      "id": "sleep_paralysis",
+      "youtube_id": "QxsIYlglA4Y",
+      "publish_at": "2026-12-12T17:00:00Z"
     }
   ],
   "queue": [
-    "sleep_paralysis",
     "bronze_age_collapse",
     "capuchin_crypt",
     "dyatlov_2",
