@@ -30,7 +30,7 @@
     },
     {
       "id": "sleep_paralysis",
-      "youtube_id": "QxsIYlglA4Y",
+      "youtube_id": "2lv0U23ceEw",
       "publish_at": "2026-12-12T17:00:00Z"
     },
     {
@@ -99,6 +99,11 @@
       "id": "celeste_whoosh",
       "youtube_id": "SaGjDr6rqFI",
       "note": "private, moved to 2027-12-31; owner can delete"
+    },
+    {
+      "id": "sleep_paralysis_v1",
+      "youtube_id": "QxsIYlglA4Y",
+      "note": "flawed AI faces; private, moved to 2027-12-31; owner can delete"
     }
   ],
   "long": [
