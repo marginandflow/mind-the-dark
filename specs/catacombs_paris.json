@@ -13,11 +13,11 @@
   ],
   "images": [
     {
-      "path": "assets/catacombs_paris/ai_tunnel.jpg",
+      "path": "assets/catacombs/00.jpg",
       "pan": "in"
     },
     {
-      "path": "assets/catacombs_paris/ai_carts.jpg",
+      "path": "assets/catacombs/02.jpg",
       "pan": "right"
     },
     {
@@ -33,7 +33,7 @@
       "pan": "in"
     },
     {
-      "path": "assets/catacombs/00.jpg",
+      "path": "assets/catacombs_paris/ai_empty.jpg",
       "pan": "down"
     }
   ]

@@ -13,12 +13,33 @@
     "Follow, because this case still isn't closed."
   ],
   "images": [
-    {"path": "assets/dyatlov2/ai_ravine.jpg", "pan": "in"},
-    {"path": "assets/dyatlov2/ai_slope.jpg", "pan": "down"},
-    {"path": "assets/dyatlov_b/00.jpg", "pan": "right"},
-    {"path": "assets/dyatlov2/ai_cedar.jpg", "pan": "up"},
-    {"path": "assets/dyatlov2/ai_geiger.jpg", "pan": "in"},
-    {"path": "assets/dyatlov_b/01.jpg", "pan": "down"},
-    {"path": "assets/dyatlov/00.jpg", "pan": "out"}
+    {
+      "path": "assets/dyatlov2/ai_ravine.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/dyatlov2/ai_slope.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/dyatlov_b/00.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/dyatlov2/ai_cedar.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/dyatlov_full/ai_ravine_wide.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/dyatlov_b/01.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/dyatlov/00.jpg",
+      "pan": "out"
+    }
   ]
 }

@@ -13,11 +13,11 @@
   ],
   "images": [
     {
-      "path": "assets/dancing_plague/ai_woman.jpg",
+      "path": "assets/dancing_plague/ai_street.jpg",
       "pan": "in"
     },
     {
-      "path": "assets/dancing_plague/ai_feet.jpg",
+      "path": "assets/dancing_plague/ai_shoe.jpg",
       "pan": "down"
     },
     {
@@ -25,7 +25,7 @@
       "pan": "down"
     },
     {
-      "path": "assets/dancing_plague/ai_musicians.jpg",
+      "path": "assets/dancing_plague/ai_drum.jpg",
       "pan": "in"
     },
     {
