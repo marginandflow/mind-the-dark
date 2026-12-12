@@ -1,0 +1,43 @@
+{
+  "id": "dancing_plague",
+  "hook": "She danced until she died?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In July 1518, a woman in Strasbourg stepped into the street and started to dance.",
+    "She couldn't stop. She danced for days.",
+    "Within weeks, hundreds of people had joined her.",
+    "The city's answer was more dancing. They hired musicians and built a stage.",
+    "Some dancers reportedly collapsed and died.",
+    "Why did it happen? Historians still argue. Follow for more dark history."
+  ],
+  "images": [
+    {
+      "path": "assets/dancing_plague/ai_woman.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/dancing_plague/ai_feet.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/dancing_plague/00.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/dancing_plague/ai_musicians.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/dancing_plague/01.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/dancing_plague/02.jpg",
+      "pan": "up"
+    }
+  ],
+  "say": {
+    "Strasbourg": "STRAHS-burg"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "zombie_fungus",
+  "hook": "This fungus controls ants",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In the rainforests of Thailand and Brazil, a fungus turns ants into zombies.",
+    "Its spores get inside a carpenter ant, and the fungus spreads through its body.",
+    "The ant leaves its colony, climbs a plant, and bites down on a leaf.",
+    "It never lets go, and it dies locked in that death grip.",
+    "Then a stalk grows out of its head and rains spores onto the ants below.",
+    "Leaf scars show this has been happening for 48 million years. Follow for more creepy nature."
+  ],
+  "images": [
+    {
+      "path": "assets/zombie_fungus/ai_jungle.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/zombie_fungus/ai_spores.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/zombie_fungus/ai_ant.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/zombie_fungus/00.png",
+      "pan": "down"
+    },
+    {
+      "path": "assets/zombie_fungus/ai_stalk.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/zombie_fungus/ai_fossil.jpg",
+      "pan": "in"
+    }
+  ]
+}

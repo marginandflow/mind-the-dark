@@ -19,6 +19,10 @@
     "pripyat_hospital": "forbidden_places",
     "bootes_void": "unsolved_mysteries",
     "tunguska": "unsolved_mysteries",
-    "catacombs_paris": "dark_history"
+    "catacombs_paris": "dark_history",
+    "catacombs_paris_2": "dark_history",
+    "dancing_plague": "dark_history",
+    "zombie_fungus": "creepy_nature",
+    "taos_hum": "unsolved_mysteries"
   }
 }

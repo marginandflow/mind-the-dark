@@ -34,3 +34,8 @@
 | assets/catacombs/00.jpg, 02.jpg | Catacombs of Paris (1), (9) | Rijin | CC BY-SA 4.0 |
 | assets/catacombs/03.jpg | Catacumbas, París, Francia, 2022-11-01, DD 117-119 HDR | Diego Delso | CC BY-SA 4.0 |
 | assets/{pripyat_hospital,bootes_void,tunguska,catacombs_paris}/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |
+| assets/dancing_plague/00.jpg, 01.jpg | Danse Saint-Guy 1518 | Charles Spindler | Public domain |
+| assets/dancing_plague/02.jpg | Strasbourg city order on the dancing, 1518 | Sebastian Brant | Public domain |
+| assets/zombie_fungus/00.png | Ophiocordyceps unilateralis (PLoS ONE 2009) | David P. Hughes, Maj-Britt Pontoppidan | CC BY 2.5 |
+| assets/taos/00.jpg | Taos Pueblo | Cpw2017 | CC BY-SA 4.0 |
+| assets/{catacombs_paris,dancing_plague,zombie_fungus,taos_hum}/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |

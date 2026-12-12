@@ -1,0 +1,43 @@
+{
+  "id": "taos_hum",
+  "hook": "Only 2% can hear this sound",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In the early 1990s, people in Taos, New Mexico started hearing a sound no one could find.",
+    "A low hum, like a diesel engine idling far away, day and night.",
+    "Only about two percent of residents could hear it.",
+    "Scientists from Los Alamos and Sandia labs searched for the source with sensitive equipment.",
+    "They found nothing.",
+    "Some people say they still hear it today. Follow for more unsolved mysteries."
+  ],
+  "images": [
+    {
+      "path": "assets/taos/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/taos_hum/ai_truck.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/taos_hum/ai_bed.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/taos_hum/ai_lab.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/taos_hum/ai_desert.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/taos_hum/ai_window.jpg",
+      "pan": "in"
+    }
+  ],
+  "say": {
+    "Taos": "TOWSS"
+  }
+}

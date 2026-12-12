@@ -1,0 +1,44 @@
+{
+  "id": "catacombs_paris_2",
+  "hook": "Police found THIS under Paris",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sentences": [
+    "In 2004, Paris police were training in the tunnels under the Trocadéro, near the Eiffel Tower.",
+    "Deep underground, they found a cave with a cinema screen and rows of seats carved into the rock.",
+    "There was a bar, and someone had wired it all for electricity and telephone lines.",
+    "Three days later, police came back. The cables had been cut.",
+    "On the floor lay a note: Do not try to find us.",
+    "A secret group called the UX later said it was theirs. Follow for more dark secrets."
+  ],
+  "images": [
+    {
+      "path": "assets/catacombs_paris/ai_police.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_cinema.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_bar.jpg",
+      "pan": "right"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_cables.jpg",
+      "pan": "down"
+    },
+    {
+      "path": "assets/catacombs_paris/ai_note.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/catacombs/02.jpg",
+      "pan": "up"
+    }
+  ],
+  "say": {
+    "Trocadéro": "trock-a-DAY-ro",
+    "UX": "U X"
+  }
+}
