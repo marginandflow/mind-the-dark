@@ -1,0 +1,361 @@
+{
+  "id": "sentinel_full",
+  "title_card": "NORTH SENTINEL: THE ISLAND NO ONE CAN VISIT",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "say": {
+    "Sentinelese": "sen-tin-uh-LEEZ",
+    "Andaman": "AN-duh-mun",
+    "Chau": "chow",
+    "Primrose": "PRIM-rose",
+    "Pandit": "PUN-dit",
+    "Nineveh": "NIN-uh-vuh"
+  },
+  "sections": [
+    {
+      "sentences": [
+        "In the Bay of Bengal there is a small island covered in jungle.",
+        "Anyone who lands on its beach risks being shot with arrows.",
+        "The people who live there have refused contact with the outside world for as long as anyone can remember.",
+        "This is the full story of North Sentinel Island, and why no one is allowed to go there."
+      ],
+      "images": [
+        {
+          "path": "ai_island",
+          "pan": "in"
+        },
+        {
+          "path": "ai_beach",
+          "pan": "in"
+        },
+        {
+          "path": "ai_jungle_edge",
+          "pan": "out"
+        },
+        {
+          "path": "assets/sentinel/00.jpg",
+          "pan": "in"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "North Sentinel is one of the Andaman Islands, and it belongs to India.",
+        "It is about the size of Manhattan, ringed by a sharp coral reef.",
+        "No one knows exactly how many people live there. Estimates range from about fifty to a few hundred.",
+        "They are called the Sentinelese, and their ancestors may have lived in the Andamans for tens of thousands of years."
+      ],
+      "images": [
+        {
+          "path": "assets/sentinel/01.jpg",
+          "pan": "in"
+        },
+        {
+          "path": "ai_reef",
+          "pan": "down"
+        },
+        {
+          "path": "ai_canopy",
+          "pan": "in"
+        },
+        {
+          "path": "ai_island_dusk",
+          "pan": "out"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In 1867, a merchant ship called the Nineveh struck the reef in a storm.",
+        "More than a hundred survivors made it to the beach.",
+        "On the third day, men from the forest attacked them with arrows.",
+        "The survivors held them off with sticks and stones until a Royal Navy ship rescued them."
+      ],
+      "images": [
+        {
+          "path": "ai_wreck_storm",
+          "pan": "in"
+        },
+        {
+          "path": "ai_survivors",
+          "pan": "in"
+        },
+        {
+          "path": "ai_arrows_dark",
+          "pan": "in"
+        },
+        {
+          "path": "ai_navy_ship",
+          "pan": "right"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In 1880, a young British officer named Maurice Vidal Portman led an armed party onto the island.",
+        "The villagers fled into the jungle, but his men captured an elderly couple and four children.",
+        "They were taken to the colonial town of Port Blair.",
+        "Within days the two adults fell sick and died. The children were sent back to the island with gifts.",
+        "Many historians believe this is when the Sentinelese learned that outsiders bring death."
+      ],
+      "images": [
+        {
+          "path": "ai_landing_party",
+          "pan": "in"
+        },
+        {
+          "path": "ai_jungle_path",
+          "pan": "in"
+        },
+        {
+          "path": "ai_port_blair",
+          "pan": "right"
+        },
+        {
+          "path": "ai_empty_hut",
+          "pan": "in"
+        },
+        {
+          "path": "ai_beach_dusk",
+          "pan": "out"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In the 1960s, Indian anthropologists began visiting the island by boat.",
+        "They left gifts on the beach: coconuts, cloth, cooking pots.",
+        "For years, the islanders answered with arrows, or turned their backs."
+      ],
+      "images": [
+        {
+          "path": "ai_survey_boat",
+          "pan": "right"
+        },
+        {
+          "path": "ai_gifts",
+          "pan": "in"
+        },
+        {
+          "path": "ai_tree_line",
+          "pan": "in"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In 1974, a film crew came to shoot a documentary.",
+        "As their boat approached, an arrow hit the director in the thigh.",
+        "The man who shot it reportedly sat down under a tree and laughed."
+      ],
+      "images": [
+        {
+          "path": "ai_film_boat",
+          "pan": "in"
+        },
+        {
+          "path": "ai_lone_tree",
+          "pan": "in"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In 1981, a cargo ship called the Primrose ran aground on the reef.",
+        "A few days later, the crew saw dozens of men on the beach holding spears and bows, building small boats.",
+        "The captain radioed for firearms to defend the ship.",
+        "After about a week, the crew was finally lifted off by helicopter."
+      ],
+      "images": [
+        {
+          "path": "ai_cargo_aground",
+          "pan": "in"
+        },
+        {
+          "path": "assets/sentinel/02.jpg",
+          "pan": "in"
+        },
+        {
+          "path": "ai_ship_radio",
+          "pan": "in"
+        },
+        {
+          "path": "ai_helicopter_sea",
+          "pan": "right"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "Then, in 1991, something no one expected happened.",
+        "An Indian team, including the anthropologist Madhumala Chattopadhyay, floated coconuts toward the shore.",
+        "For the first time, the Sentinelese waded into the water, unarmed, and took them.",
+        "It was the closest anyone ever came to friendly contact."
+      ],
+      "images": [
+        {
+          "path": "ai_calm_sea",
+          "pan": "in"
+        },
+        {
+          "path": "ai_coconuts_water",
+          "pan": "in"
+        },
+        {
+          "path": "ai_shallows",
+          "pan": "in"
+        },
+        {
+          "path": "ai_beach_sunrise",
+          "pan": "out"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "But a few years later, India stopped the visits altogether.",
+        "The reason was simple. The Sentinelese have no immunity to common diseases.",
+        "A single cold could wipe them out.",
+        "Today it is illegal to come within about five kilometers of the island."
+      ],
+      "images": [
+        {
+          "path": "ai_patrol_boat",
+          "pan": "right"
+        },
+        {
+          "path": "ai_jungle_mist",
+          "pan": "in"
+        },
+        {
+          "path": "ai_island_storm",
+          "pan": "in"
+        },
+        {
+          "path": "ai_buoy",
+          "pan": "in"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In December 2004, a huge tsunami struck the Indian Ocean.",
+        "Thousands died across the region, and many feared the Sentinelese were gone.",
+        "When a coast guard helicopter flew over the island, a man ran onto the beach and aimed an arrow at it.",
+        "They had survived."
+      ],
+      "images": [
+        {
+          "path": "ai_tsunami",
+          "pan": "in"
+        },
+        {
+          "path": "ai_flooded_coast",
+          "pan": "in"
+        },
+        {
+          "path": "ai_helicopter_island",
+          "pan": "in"
+        },
+        {
+          "path": "ai_beach",
+          "pan": "out"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In 2006, two fishermen fell asleep in their boat near the island, and the anchor slipped.",
+        "Their boat drifted onto the reef, and they were killed.",
+        "When a helicopter came to recover their bodies, it was driven off by arrows."
+      ],
+      "images": [
+        {
+          "path": "ai_fishing_boat_night",
+          "pan": "in"
+        },
+        {
+          "path": "ai_boat_reef",
+          "pan": "in"
+        },
+        {
+          "path": "ai_helicopter_sea",
+          "pan": "in"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "In 2018, a young American missionary named John Allen Chau paid local fishermen to take him close to the island.",
+        "He paddled to shore with gifts and a Bible.",
+        "On his first try, a boy shot an arrow that hit his waterproof Bible.",
+        "He went back anyway. The fishermen later saw islanders dragging his body along the beach.",
+        "His body was never recovered."
+      ],
+      "images": [
+        {
+          "path": "ai_fishermen_night",
+          "pan": "in"
+        },
+        {
+          "path": "ai_kayak",
+          "pan": "in"
+        },
+        {
+          "path": "ai_bible_sand",
+          "pan": "in"
+        },
+        {
+          "path": "ai_beach_dusk",
+          "pan": "out"
+        },
+        {
+          "path": "ai_island_dusk",
+          "pan": "in"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "Some people call the Sentinelese the most isolated people on Earth.",
+        "But maybe their answer is the right one.",
+        "Every time the outside world reached them, someone died.",
+        "So they keep their arrows ready, and the world keeps its distance."
+      ],
+      "images": [
+        {
+          "path": "ai_island",
+          "pan": "out"
+        },
+        {
+          "path": "ai_canopy",
+          "pan": "in"
+        },
+        {
+          "path": "ai_reef",
+          "pan": "in"
+        },
+        {
+          "path": "ai_island_night",
+          "pan": "out"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        "Should India ever try to contact them again? Tell me what you think in the comments.",
+        "And follow Mind The Dark for more stories the world forgot."
+      ],
+      "images": [
+        {
+          "path": "assets/sentinel/00.jpg",
+          "pan": "in"
+        },
+        {
+          "path": "ai_island_night",
+          "pan": "out"
+        }
+      ]
+    }
+  ]
+}

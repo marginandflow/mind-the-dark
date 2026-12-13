@@ -28,7 +28,7 @@
 | assets/crypt/02.jpeg | Oscar Parviainen - Crypt of the Capuchin Friars.jpeg | Oscar Parviainen | Public domain |
 | assets/sleep/ai_0*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
 | assets/{celeste,jelly,bronze}/ai_*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
-| assets/{darvaza,sentinel}/ai_*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
+| assets/{darvaza,sentinel,sentinel_full}/ai_*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
 | assets/dyatlov2/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |
 | assets/pripyat/00-03.jpg | Pripyat- Hospital Nº 126 (Flickr) | Jorge Franganillo | CC BY 2.0 |
 | assets/catacombs/00.jpg, 02.jpg | Catacombs of Paris (1), (9) | Rijin | CC BY-SA 4.0 |
