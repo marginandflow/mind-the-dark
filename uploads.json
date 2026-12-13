@@ -124,12 +124,18 @@
       "id": "dyatlov_full",
       "youtube_id": "Qt0igcJuK98",
       "publish_at": "2026-12-10T18:00:00Z"
+    },
+    {
+      "id": "sentinel_full",
+      "youtube_id": "NoIzCTWvT00",
+      "publish_at": "2026-12-13T18:00:00Z"
     }
   ],
   "not_before": {
     "dyatlov_2": "2026-12-14"
   },
   "related_video_todo": {
-    "dyatlov_2": "Qt0igcJuK98"
+    "dyatlov_2": "Qt0igcJuK98",
+    "sentinel": "NoIzCTWvT00"
   }
 }
