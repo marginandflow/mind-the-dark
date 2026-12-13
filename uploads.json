@@ -37,12 +37,20 @@
       "id": "bronze_age_collapse",
       "youtube_id": "b8y26_CEPHo",
       "publish_at": "2026-12-12T23:00:00Z"
+    },
+    {
+      "id": "capuchin_crypt",
+      "youtube_id": "sAIG1qOp100",
+      "publish_at": "2026-12-13T17:00:00Z"
+    },
+    {
+      "id": "tunguska",
+      "youtube_id": "AwgXaDg_Df8",
+      "publish_at": "2026-12-13T23:00:00Z"
     }
   ],
   "queue": [
-    "capuchin_crypt",
     "dyatlov_2",
-    "tunguska",
     "pripyat_hospital",
     "bootes_void",
     "catacombs_paris",
