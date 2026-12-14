@@ -1,0 +1,48 @@
+{
+  "id": "hinterkaifeck",
+  "hook": "Someone was living in their attic",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "say": {
+    "Hinterkaifeck": "Hinter-kai-feck"
+  },
+  "sentences": [
+    "In 1922, a family on a lonely Bavarian farm found footprints in the snow, leading from the forest to the house, but none leading back.",
+    "They heard footsteps in the attic.",
+    "A house key went missing, and a newspaper appeared that no one had bought.",
+    "Months earlier, their maid had quit, saying the house was haunted.",
+    "Then, on March thirty-first, all six people on the farm were murdered, including a new maid who had arrived that same day.",
+    "Afterward, someone seems to have stayed. The cattle were fed, and smoke rose from the chimney.",
+    "The killer was never found. Follow for more mysteries no one has solved."
+  ],
+  "images": [
+    {
+      "path": "assets/hinterkaifeck_ai/hk_footprints.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_attic.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_key.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/hinterkaifeck/00.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_forest.jpg",
+      "pan": "left"
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_smoke.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/hinterkaifeck/01.jpg",
+      "pan": "in"
+    }
+  ]
+}

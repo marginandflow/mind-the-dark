@@ -1,0 +1,50 @@
+{
+  "id": "sedlec_ossuary",
+  "hook": "This chandelier is made of human bones",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "say": {
+    "Sedlec": "Sedletz",
+    "Rint": "Rint",
+    "Hussite": "Hussite"
+  },
+  "sentences": [
+    "In a small Czech chapel, a chandelier hangs from the ceiling, and it is made of human bones.",
+    "It is said to contain every bone in the human body.",
+    "In the twelve hundreds, an abbot sprinkled soil from Jerusalem over the cemetery, and everyone wanted to be buried here.",
+    "Then the plague and the Hussite wars filled it with thousands more bodies.",
+    "Today, the bones of an estimated forty thousand people decorate the Sedlec Ossuary.",
+    "In 1870, a woodcarver named Frantisek Rint arranged them, and signed his name in bones.",
+    "Follow for more places you should never visit."
+  ],
+  "images": [
+    {
+      "path": "assets/sedlec/00.jpg",
+      "pan": "up"
+    },
+    {
+      "path": "assets/sedlec/01.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sedlec_ai/sed_cemetery.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sedlec_ai/sed_plague.jpg",
+      "pan": "left"
+    },
+    {
+      "path": "assets/sedlec/04.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sedlec/05.jpg",
+      "pan": "in"
+    },
+    {
+      "path": "assets/sedlec/03.jpg",
+      "pan": "up"
+    }
+  ]
+}

@@ -39,3 +39,11 @@
 | assets/zombie_fungus/00.png | Ophiocordyceps unilateralis (PLoS ONE 2009) | David P. Hughes, Maj-Britt Pontoppidan | CC BY 2.5 |
 | assets/taos/00.jpg | Taos Pueblo | Cpw2017 | CC BY-SA 4.0 |
 | assets/{catacombs_paris,dancing_plague,zombie_fungus,taos_hum}/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |
+| assets/sedlec/00.jpg | Skeletal Chandelier, Sedlec Ossuary (6282845493).jpg | Antony Stanley | CC BY-SA 2.0 |
+| assets/sedlec/01.jpg | Kostnice_Sedlec.JPG | Marcin Szala (Pudelek) | CC BY-SA / GFDL |
+| assets/sedlec/03.jpg | Kostnice03.jpg | word_virus | CC BY 2.0 |
+| assets/sedlec/04.jpg | Sedlec_Ossuary-2010-06-18.jpg | misha | CC BY-SA 3.0 |
+| assets/sedlec/05.jpg | SedlecInitials.JPG | Wilson44691 | Public domain |
+| assets/hinterkaifeck/00.jpg | Hinterkaifeck-Hof.jpg | Andreas Biegleder (1922) | Public domain |
+| assets/hinterkaifeck/01.jpg | Hinterkaifeck Inschrift.jpg | Christian Greller | CC BY 2.0 |
+| assets/{sedlec_ai,hinterkaifeck_ai}/*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |

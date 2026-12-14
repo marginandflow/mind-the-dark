@@ -10,8 +10,6 @@ bodily deformities/medical oddities. Treat real people with respect: no mockery;
 use real public-domain photos only, never AI-generated bodies. No suicide-location topics.
 
 Next topics (use in this order):
-1. sedlec_ossuary — Czech church decorated with bones of ~40,000 people, bone chandelier (forbidden_places)
-2. hinterkaifeck — 1922 Bavaria, family of six murdered, killer had lived in the attic (unsolved_mysteries)
 3. carl_tanzler — doctor who kept his dead patient's body for 7 years (dark_history)
 4. waverly_hills — tuberculosis sanatorium, the "body chute" tunnel (forbidden_places)
 5. joseph_merrick — the "Elephant Man", his real story (dark_history)
