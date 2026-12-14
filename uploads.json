@@ -47,11 +47,19 @@
       "id": "tunguska",
       "youtube_id": "AwgXaDg_Df8",
       "publish_at": "2026-12-13T23:00:00Z"
+    },
+    {
+      "id": "dyatlov_2",
+      "youtube_id": "tcjiW5opDmA",
+      "publish_at": "2026-12-14T17:00:00Z"
+    },
+    {
+      "id": "pripyat_hospital",
+      "youtube_id": "L5iwuEBSokA",
+      "publish_at": "2026-12-14T23:00:00Z"
     }
   ],
   "queue": [
-    "dyatlov_2",
-    "pripyat_hospital",
     "catacombs_paris",
     "catacombs_paris_2",
     "bootes_void",
@@ -131,9 +139,7 @@
       "publish_at": "2026-12-13T18:00:00Z"
     }
   ],
-  "not_before": {
-    "dyatlov_2": "2026-12-14"
-  },
+  "not_before": {},
   "related_video_todo": {
     "dyatlov_2": "Qt0igcJuK98",
     "sentinel": "NoIzCTWvT00"
