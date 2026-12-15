@@ -34,10 +34,13 @@
 | assets/catacombs/00.jpg, 02.jpg | Catacombs of Paris (1), (9) | Rijin | CC BY-SA 4.0 |
 | assets/catacombs/03.jpg | Catacumbas, París, Francia, 2022-11-01, DD 117-119 HDR | Diego Delso | CC BY-SA 4.0 |
 | assets/{pripyat_hospital,bootes_void,tunguska,catacombs_paris}/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |
+| assets/bootes_void/hubble_udf.jpg | Hubble Ultra Deep Field 2014 (NASA image library GSFC_20171208_Archive_e001061) | NASA, ESA, H. Teplitz, M. Rafelski (IPAC/Caltech), A. Koekemoer (STScI), R. Windhorst (ASU), Z. Levay (STScI) | NASA media, public domain in the US; credit given |
+| assets/bootes_void/void_from_hubble.jpg | Illustration: the image above with a darkened circle | derived from the above | Disclosed in description |
 | assets/dancing_plague/00.jpg, 01.jpg | Danse Saint-Guy 1518 | Charles Spindler | Public domain |
 | assets/dancing_plague/02.jpg | Strasbourg city order on the dancing, 1518 | Sebastian Brant | Public domain |
 | assets/zombie_fungus/00.png | Ophiocordyceps unilateralis (PLoS ONE 2009) | David P. Hughes, Maj-Britt Pontoppidan | CC BY 2.5 |
 | assets/taos/00.jpg | Taos Pueblo | Cpw2017 | CC BY-SA 4.0 |
+| assets/taos/adams.jpg | Church, Taos Pueblo, 1942 (National Archives 79-AA-Q01, restored) | Ansel Adams | Public domain (U.S. government work) |
 | assets/{catacombs_paris,dancing_plague,zombie_fungus,taos_hum}/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |
 | assets/sedlec/00.jpg | Skeletal Chandelier, Sedlec Ossuary (6282845493).jpg | Antony Stanley | CC BY-SA 2.0 |
 | assets/sedlec/01.jpg | Kostnice_Sedlec.JPG | Marcin Szala (Pudelek) | CC BY-SA / GFDL |
@@ -47,3 +50,11 @@
 | assets/hinterkaifeck/00.jpg | Hinterkaifeck-Hof.jpg | Andreas Biegleder (1922) | Public domain |
 | assets/hinterkaifeck/01.jpg | Hinterkaifeck Inschrift.jpg | Christian Greller | CC BY 2.0 |
 | assets/{sedlec_ai,hinterkaifeck_ai}/*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
+| assets/villisca_ai/*.jpg, assets/taos_hum/ai_night.jpg, assets/bootes_void/ai_observatory.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; vil_mirror refined from a paint-over with img2img) | Disclosed in description |
+
+## AI image models
+- Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.
+- SD-Turbo (Stability AI) for the older `ai_*` images.
+
+## Music
+- `assets/music/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.

@@ -2,37 +2,48 @@
   "id": "hinterkaifeck",
   "hook": "Someone was living in their attic",
   "voice": "am_michael",
-  "speed": 1.0,
+  "speed": 1.1,
   "say": {
     "Hinterkaifeck": "Hinter-kai-feck"
   },
   "sentences": [
-    "In 1922, a farm family in Germany found footprints in the snow leading to their house, but none leading away.",
-    "Then they heard footsteps in the attic.",
-    "Soon after, all six people on the farm were murdered.",
-    "For days afterward, someone stayed. The cattle were fed, and smoke rose from the chimney.",
+    "Someone was living in this family's attic.",
+    "In 1922, they found footprints in the snow leading to the farm, but none leading away.",
+    "At night, they heard footsteps above them.",
+    "Then, all six people on the farm were murdered.",
+    "For days, someone stayed. The cattle were fed, and smoke rose from the chimney.",
     "The killer was never found. Follow for an unsolved mystery every day."
   ],
   "images": [
     {
+      "path": "assets/hinterkaifeck/00.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
       "path": "assets/hinterkaifeck_ai/hk_footprints.jpg",
-      "pan": "in"
+      "pan": "in",
+      "s": 1
     },
     {
       "path": "assets/hinterkaifeck_ai/hk_attic.jpg",
-      "pan": "up"
+      "pan": "up",
+      "s": 2
     },
     {
-      "path": "assets/hinterkaifeck/00.jpg",
-      "pan": "in"
+      "path": "assets/hinterkaifeck_ai/hk_forest.jpg",
+      "pan": "in",
+      "s": 3
     },
     {
       "path": "assets/hinterkaifeck_ai/hk_smoke.jpg",
-      "pan": "in"
+      "pan": "in",
+      "s": 4
     },
     {
       "path": "assets/hinterkaifeck/01.jpg",
-      "pan": "in"
+      "pan": "down",
+      "s": 5
     }
   ]
 }

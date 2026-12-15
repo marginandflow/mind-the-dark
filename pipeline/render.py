@@ -14,7 +14,7 @@ FONT_SUB = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 FONT_HOOK = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
 RED = (210, 28, 36)
 HIGHLIGHT = (255, 214, 64, 255)  # warm yellow for the word being spoken
-GAP = 0.22  # seconds of silence between sentences
+GAP = 0.14  # seconds of silence between sentences (tight pacing keeps Shorts retention up)
 
 PUNCT = ".,!?;:…\"'()"
 
@@ -69,7 +69,7 @@ def tts(sentences, voice, speed, out_wav, say=None):
     from kokoro_onnx import Kokoro
     say = say or {}
     k = Kokoro(f"{MODELS}/kokoro-v1.0.onnx", f"{MODELS}/voices-v1.0.bin")
-    sr = 24000; lead = 0.35
+    sr = 24000; lead = 0.08  # voice starts at once: dead air in the first second makes viewers swipe
     parts = [np.zeros(int(lead * sr), dtype=np.float32)]; t = lead; words_out = []
     for s in sentences:
         disp = s.split(); spoken = [spoken_form(w, say) for w in disp]
@@ -133,12 +133,28 @@ def grade(img):
     a = a * (tint * (1 - lum) + 1.0 * lum)
     return np.clip(a, 0, 255).astype(np.uint8)
 
-def prep_image(path, pan):
-    """Returns graded np array sized so 9:16 window can pan across it."""
+def prep_image(path, pan, crop=None):
+    """Returns graded np array sized so 9:16 window can pan across it.
+    crop: optional [left, top, right, bottom] fractions, for a tight second shot from a large photo."""
     im = Image.open(path).convert("RGB")
+    if crop: im = im.crop(tuple(int(f * d) for f, d in zip(crop, (im.width, im.height, im.width, im.height))))
     if im.height < H:  # upscale small sources once, with good filter
         sc = H / im.height; im = im.resize((int(im.width * sc), H), Image.LANCZOS)
+        im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=45, threshold=3))
     return grade(im)
+
+def load_clip(path):
+    """Decode a short .mp4 to graded 1080x1920 uint8 frames (cover-crop), for a moving shot."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf",
+        f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    return [grade(Image.fromarray(f)) for f in np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)]
+
+def shot(img, local_t, t01):
+    """Frame of one shot: a clip plays from its start (holding its last frame); a still gets Ken Burns."""
+    src, pan = img
+    if isinstance(src, list): return src[min(len(src) - 1, int(local_t * FPS))].astype(np.float32)
+    return frame_from(src, t01, pan)
 
 def frame_from(src, t01, pan):
     """Crop a moving 9:16 window inside the image; pan: in,out,left,right,up,down."""
@@ -218,19 +234,57 @@ def sfx(dur, out_wav, sr=48000):
     import soundfile as sf
     a = np.zeros(int(dur * sr) + sr, np.float32)
     t = np.arange(int(1.4 * sr)) / sr
-    a[:len(t)] += 0.5 * np.sin(2 * np.pi * (55 - 20 * t) * t) * np.exp(-3.2 * t)
+    a[:len(t)] += 0.35 * np.sin(2 * np.pi * (55 - 20 * t) * t) * np.exp(-3.2 * t)
     sf.write(out_wav, a[:int(dur * sr)], sr)
+
+MUSIC_DIR = f"{ROOT}/assets/music"
+
+def music_bed(vid, duration, out):
+    """Slice of a music bed from assets/music/*.mp3, track and offset picked from the video id. False if none."""
+    import glob, zlib
+    beds = sorted(glob.glob(f"{MUSIC_DIR}/*.mp3"))
+    if not beds: return False
+    h = zlib.crc32(vid.encode()); src = beds[h % len(beds)]
+    total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                                 capture_output=True, text=True, check=True).stdout)
+    # shortcut: no looping, so a bed must be longer than the video (beds are ~90 s, Shorts <= 32 s)
+    if total < duration + 1: return False
+    off = (h >> 8) % max(1, int(total - duration - 1))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(off), "-t", f"{duration:.3f}", "-i", src,
+        "-af", f"afade=t=in:d=0.3,afade=t=out:st={max(0.0, duration - 1.2):.3f}:d=1.2", "-ar", "24000", "-ac", "1", out], check=True)
+    return True
+
+def image_bounds(images, starts, dur):
+    """Edges of each image's segment. Images follow sentences: an image's "s" field names its sentence,
+    else images map 1:1 to sentences when the counts match, else they split the video evenly.
+    A sentence with several images splits its span evenly; cuts land where a sentence starts."""
+    n = len(images)
+    if not any("s" in i for i in images) and n != len(starts):
+        return [dur * k / n for k in range(n + 1)]
+    sid = [i.get("s", k) for k, i in enumerate(images)]
+    ends = starts[1:] + [dur]; b = []
+    for k, si in enumerate(sid):
+        group = [j for j in range(n) if sid[j] == si]
+        a0 = 0.0 if si == 0 else starts[si]
+        b.append(a0 + (ends[si] - a0) * group.index(k) / len(group))
+    b.append(dur)
+    assert all(x < y for x, y in zip(b, b[1:])), f"images out of sentence order: {sid}"
+    return b
 
 def main(spec_path):
     spec = json.load(open(spec_path))
     vid = spec["id"]; out_dir = f"{ROOT}/videos/{vid}"; os.makedirs(out_dir, exist_ok=True)
     voice_wav = f"{out_dir}/voice.wav"
     words, dur = tts(spec["sentences"], spec.get("voice", "am_michael"), spec.get("speed", 1.0), voice_wav, spec.get("say"))
+    # each sentence starts at its first spoken word, so cuts and caption changes land together
+    assert len(words) == sum(len(x.split()) for x in spec["sentences"]), "one timing per display word expected"
+    firsts = [words[sum(len(x.split()) for x in spec["sentences"][:i])][0] for i in range(len(spec["sentences"]))]
     ev = subtitle_events(words); srt(ev, f"{out_dir}/{vid}.srt")
     fonts = {"sub": ImageFont.truetype(FONT_SUB, 78), "sub_small": ImageFont.truetype(FONT_SUB, 70),
              "hook": ImageFont.truetype(FONT_HOOK, 84)}
-    imgs = [(prep_image(i["path"], i.get("pan", "in")), i.get("pan", "in")) for i in spec["images"]]
-    n = len(imgs); seg = dur / n; xf = 0.45
+    imgs = [(load_clip(i["path"]) if i["path"].endswith(".mp4") else prep_image(i["path"], i.get("pan", "in"), i.get("crop")),
+             i.get("pan", "in")) for i in spec["images"]]
+    n = len(imgs); b = image_bounds(spec["images"], firsts, dur); xf = 0.25
     vig = vignette(); rng = np.random.default_rng(3)
     grains = [rng.normal(0, 5, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
     hook_end = spec.get("hook_seconds", 3.2)
@@ -239,14 +293,13 @@ def main(spec_path):
         "-pix_fmt", "yuv420p", f"{out_dir}/video_only.mp4"], stdin=subprocess.PIPE)
     total = int(math.ceil(dur * FPS))
     for fi in range(total):
-        t = fi / FPS; k = min(n - 1, int(t / seg))
-        local = (t - k * seg) / (seg + xf)
-        fr = frame_from(imgs[k][0], min(1, local), imgs[k][1])
-        if k + 1 < n and t > (k + 1) * seg - xf:
-            a = (t - ((k + 1) * seg - xf)) / xf
-            nxt = frame_from(imgs[k + 1][0], 0.0, imgs[k + 1][1])
+        t = fi / FPS; k = max(j for j in range(n) if b[j] <= t)
+        local = (t - b[k]) / (b[k + 1] - b[k] + xf)
+        fr = shot(imgs[k], t - b[k], min(1, local))
+        if k + 1 < n and t > b[k + 1] - xf:
+            a = (t - (b[k + 1] - xf)) / xf
+            nxt = shot(imgs[k + 1], 0.0, 0.0)
             fr = fr * (1 - a) + nxt * a
-        if t < 0.25: fr *= t / 0.25
         g = grains[fi % 6]
         g = np.repeat(np.repeat(g, 2, 0), 2, 1)
         fr = np.clip(fr * vig + g, 0, 255)
@@ -254,10 +307,13 @@ def main(spec_path):
         base = Image.alpha_composite(base, overlay(t, spec["hook"], hook_end, ev, fonts))
         ff.stdin.write(base.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
-    amb = f"{out_dir}/amb.wav"; ambient(dur, amb)
+    amb = f"{out_dir}/amb.wav"
+    if not music_bed(vid, dur, amb): ambient(dur, amb)
     fx = f"{out_dir}/fx.wav"; sfx(dur, fx)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{out_dir}/video_only.mp4", "-i", voice_wav, "-i", amb, "-i", fx,
-        "-filter_complex", "[1]highpass=f=70,acompressor=threshold=-18dB:ratio=3[v];[v][2][3]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+        "-filter_complex", "[1]highpass=f=70,acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16:TP=-2,aresample=48000,asplit=2[v][vs];"
+        "[2]loudnorm=I=-26:TP=-8,aresample=48000[m0];[m0][vs]sidechaincompress=threshold=0.1:ratio=2:attack=30:release=400[m];"
+        "[v][m][3]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
         f"{out_dir}/{vid}.mp4"], check=True)
     for f in ("video_only.mp4", "amb.wav", "fx.wav"): os.remove(f"{out_dir}/{f}")
