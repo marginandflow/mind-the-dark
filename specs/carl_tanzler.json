@@ -1,0 +1,54 @@
+{
+  "id": "carl_tanzler",
+  "hook": "He kept her for 7 years",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "6,800": "six thousand eight hundred"
+  },
+  "sentences": [
+    "He kept her corpse at home for seven years.",
+    "In 1931, Elena, 22, died of tuberculosis in Key West, Florida.",
+    "Carl Tanzler, an X-ray technician obsessed with her, paid for her tomb.",
+    "In April 1933, he carried her body home on a toy wagon.",
+    "He gave her glass eyes, a face of wax and a wig made from her hair.",
+    "Follow for part 2: how he was finally caught."
+  ],
+  "images": [
+    {
+      "path": "assets/carl_tanzler/tanzler_portrait.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/carl_tanzler/elena.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/carl_tanzler/lab.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/carl_tanzler/tomb.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/carl_tanzler/ai_wagon.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/carl_tanzler/glass_eyes.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/carl_tanzler/tanzler_car.jpg",
+      "pan": "in",
+      "s": 5
+    }
+  ]
+}

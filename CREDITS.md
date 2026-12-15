@@ -52,6 +52,15 @@
 | assets/hinterkaifeck/01.jpg | Hinterkaifeck Inschrift.jpg | Christian Greller | CC BY 2.0 |
 | assets/{sedlec_ai,hinterkaifeck_ai}/*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
 | assets/villisca/old_axes.jpg | Old axes (WordPress Photo Directory, wordpress.org/photos/photo/84363fd9ae; cropped, darkened) | Javier Casares | CC0 1.0 |
+| assets/carl_tanzler/tanzler_portrait.jpg | Carl Tanzler (1940).jpg | Florida Keys--Public Libraries | CC BY 2.0 |
+| assets/carl_tanzler/tanzler_car.jpg | Carl Tanzler.jpg | Florida Keys--Public Libraries | CC BY 2.0 |
+| assets/carl_tanzler/elena.jpg | Elena Milagro Hoyos.jpg | Florida Keys--Public Libraries | CC BY 2.0 |
+| assets/carl_tanzler/building.jpg | Count Carl Tanzler von Cosel at his building on Flagler Avenue circa 1940 (cropped, set on a blurred copy of itself) | DeWolfe and Wood Collection, Otto Hirzel Scrapbook (Florida Keys--Public Libraries) | CC BY 2.0 |
+| assets/carl_tanzler/attorney.jpg | Count Carl Tanzler von Cosel with Dr. DePoo and attorney Louis Harris (set on a blurred copy of itself) | Unknown author (Florida Keys--Public Libraries) | CC BY 2.0 |
+| assets/carl_tanzler/lab.jpg | Flickr photo 18559451180, MM00043498 (set on a blurred copy of itself) | Florida Keys--Public Libraries | CC BY 2.0 |
+| assets/carl_tanzler/tomb.jpg | Flickr photo 4528437897, Elena's Tomb (set on a blurred copy of itself) | Florida Keys--Public Libraries | CC BY 2.0 |
+| assets/carl_tanzler/glass_eyes.jpg | A small case of false eyes, white glass, with blood vessels Wellcome L0035633.jpg (cropped, set on a blurred copy of itself) | Science Museum, London / Wellcome Images | CC BY 4.0 |
+| assets/carl_tanzler/ai_*.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; pseudo-text blurred off the headstones in ai_grave) | Disclosed in description |
 | assets/villisca_ai/*.jpg, assets/taos_hum/ai_night.jpg, assets/bootes_void/ai_observatory.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; vil_mirror refined from a paint-over with img2img; a garbled wall lamp painted out of vil_court) | Disclosed in description |
 
 ## AI image models

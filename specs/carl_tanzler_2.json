@@ -1,0 +1,49 @@
+{
+  "id": "carl_tanzler_2",
+  "hook": "Her sister found the body",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "6,800": "six thousand eight hundred"
+  },
+  "sentences": [
+    "Seven years later, her sister knocked on his door.",
+    "Elena's body was found in his house, held together with piano wire.",
+    "Tanzler was arrested, but the deadline to charge him had already expired.",
+    "Up to 6,800 people came to see her body at a funeral home.",
+    "Then she was buried in a secret, unmarked grave, so no one could take her again.",
+    "Follow for more true stories darker than fiction."
+  ],
+  "images": [
+    {
+      "path": "assets/carl_tanzler/building.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/carl_tanzler/elena.jpg",
+      "pan": "out",
+      "s": 1
+    },
+    {
+      "path": "assets/carl_tanzler/attorney.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/carl_tanzler/ai_crowd.jpg",
+      "pan": "left",
+      "s": 3
+    },
+    {
+      "path": "assets/carl_tanzler/ai_grave.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/carl_tanzler/tanzler_portrait.jpg",
+      "pan": "out",
+      "s": 5
+    }
+  ]
+}
