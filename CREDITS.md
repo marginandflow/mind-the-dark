@@ -51,7 +51,8 @@
 | assets/hinterkaifeck/00.jpg | Hinterkaifeck-Hof.jpg | Andreas Biegleder (1922) | Public domain |
 | assets/hinterkaifeck/01.jpg | Hinterkaifeck Inschrift.jpg | Christian Greller | CC BY 2.0 |
 | assets/{sedlec_ai,hinterkaifeck_ai}/*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
-| assets/villisca_ai/*.jpg, assets/taos_hum/ai_night.jpg, assets/bootes_void/ai_observatory.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; vil_mirror refined from a paint-over with img2img) | Disclosed in description |
+| assets/villisca/old_axes.jpg | Old axes (WordPress Photo Directory, wordpress.org/photos/photo/84363fd9ae; cropped, darkened) | Javier Casares | CC0 1.0 |
+| assets/villisca_ai/*.jpg, assets/taos_hum/ai_night.jpg, assets/bootes_void/ai_observatory.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; vil_mirror refined from a paint-over with img2img; a garbled wall lamp painted out of vil_court) | Disclosed in description |
 
 ## AI image models
 - Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.
