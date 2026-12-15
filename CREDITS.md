@@ -33,6 +33,7 @@
 | assets/pripyat/00-03.jpg | Pripyat- Hospital Nº 126 (Flickr) | Jorge Franganillo | CC BY 2.0 |
 | assets/catacombs/00.jpg, 02.jpg | Catacombs of Paris (1), (9) | Rijin | CC BY-SA 4.0 |
 | assets/catacombs/03.jpg | Catacumbas, París, Francia, 2022-11-01, DD 117-119 HDR | Diego Delso | CC BY-SA 4.0 |
+| assets/catacombs_paris/aspairt_stele.jpg | Stèle Philibert Aspairt 021103 (cropped, set on a blurred copy of itself) | Rémi Villalongue | CC BY 2.5 |
 | assets/{pripyat_hospital,bootes_void,tunguska,catacombs_paris}/ai_*.jpg | AI-generated (SD-Turbo, local) | — | AI illustration |
 | assets/bootes_void/hubble_udf.jpg | Hubble Ultra Deep Field 2014 (NASA image library GSFC_20171208_Archive_e001061) | NASA, ESA, H. Teplitz, M. Rafelski (IPAC/Caltech), A. Koekemoer (STScI), R. Windhorst (ASU), Z. Levay (STScI) | NASA media, public domain in the US; credit given |
 | assets/bootes_void/void_from_hubble.jpg | Illustration: the image above with a darkened circle | derived from the above | Disclosed in description |
@@ -54,7 +55,7 @@
 
 ## AI image models
 - Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.
-- SD-Turbo (Stability AI) for the older `ai_*` images.
+- SD-Turbo (Stability AI) for the older `ai_*` images. On 2026-12-15 the SD-Turbo images of the queued videos (catacombs_paris, hinterkaifeck_ai, dancing_plague, zombie_fungus, sedlec_ai/sed_plague, taos_hum) were redrawn at 832x1248 with SDXL-Lightning img2img (strength 0.5) for sharper phone playback.
 
 ## Music
 - `assets/music/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.

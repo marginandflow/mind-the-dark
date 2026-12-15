@@ -1,43 +1,66 @@
 {
-  "id": "dancing_plague",
-  "hook": "She danced until she died?",
-  "voice": "am_michael",
-  "speed": 1.0,
-  "sentences": [
-    "In July 1518, a woman in Strasbourg stepped into the street and started to dance.",
-    "She couldn't stop. She danced for days.",
-    "Within weeks, hundreds of people had joined her.",
-    "The city's answer was more dancing. They hired musicians and built a stage.",
-    "Some dancers reportedly collapsed and died.",
-    "Why did it happen? Historians still argue. Follow for more dark history."
-  ],
-  "images": [
-    {
-      "path": "assets/dancing_plague/ai_street.jpg",
-      "pan": "in"
-    },
-    {
-      "path": "assets/dancing_plague/ai_shoe.jpg",
-      "pan": "down"
-    },
-    {
-      "path": "assets/dancing_plague/00.jpg",
-      "pan": "down"
-    },
-    {
-      "path": "assets/dancing_plague/ai_drum.jpg",
-      "pan": "in"
-    },
-    {
-      "path": "assets/dancing_plague/01.jpg",
-      "pan": "in"
-    },
-    {
-      "path": "assets/dancing_plague/02.jpg",
-      "pan": "up"
-    }
-  ],
-  "say": {
-    "Strasbourg": "STRAHS-burg"
+ "id": "dancing_plague",
+ "hook": "They could not stop dancing",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "sentences": [
+  "One woman started dancing, and she could not stop.",
+  "It was July 1518, in Strasbourg. She danced for days.",
+  "Within weeks, hundreds of people had joined her.",
+  "The city's cure was more dancing. They hired musicians and built a stage.",
+  "Some dancers reportedly collapsed and died.",
+  "Historians still argue why. Follow for more dark history."
+ ],
+ "images": [
+  {
+   "path": "assets/dancing_plague/00.jpg",
+   "pan": "in",
+   "s": 0,
+   "crop": [
+    0.08,
+    0.3,
+    0.62,
+    0.95
+   ]
+  },
+  {
+   "path": "assets/dancing_plague/ai_street.jpg",
+   "pan": "in",
+   "s": 1
+  },
+  {
+   "path": "assets/dancing_plague/ai_shoe.jpg",
+   "pan": "down",
+   "s": 1
+  },
+  {
+   "path": "assets/dancing_plague/00.jpg",
+   "pan": "down",
+   "s": 2
+  },
+  {
+   "path": "assets/dancing_plague/ai_drum.jpg",
+   "pan": "in",
+   "s": 3
+  },
+  {
+   "path": "assets/dancing_plague/00.jpg",
+   "pan": "in",
+   "s": 4,
+   "crop": [
+    0.58,
+    0.705,
+    0.99,
+    0.97
+   ]
+  },
+  {
+   "path": "assets/dancing_plague/02.jpg",
+   "pan": "up",
+   "s": 5
   }
+ ],
+ "say": {
+  "Strasbourg": "STRAHS-burg"
+ }
 }

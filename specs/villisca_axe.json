@@ -1,0 +1,54 @@
+{
+  "id": "villisca_axe",
+  "hook": "The killer covered every mirror",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "Villisca": "vill-ISS-kuh"
+  },
+  "sentences": [
+    "The killer covered every mirror in the house.",
+    "In 1912, eight people were killed with an axe in one Iowa home.",
+    "Cigarette butts in the attic suggest the killer waited there until everyone slept.",
+    "Then a slab of bacon was left next to the axe.",
+    "Before the house was sealed, hundreds of townspeople walked through it. Some took souvenirs.",
+    "Follow for part 2: the preacher who confessed."
+  ],
+  "images": [
+    {
+      "path": "assets/villisca_ai/vil_mirror.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/villisca_ai/vil_house_night.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/villisca_ai/vil_attic.jpg",
+      "pan": "up",
+      "s": 2
+    },
+    {
+      "path": "assets/villisca_ai/vil_lamp.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/villisca_ai/vil_axe.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/villisca_ai/vil_crowd.jpg",
+      "pan": "left",
+      "s": 4
+    },
+    {
+      "path": "assets/villisca_ai/vil_preacher.jpg",
+      "pan": "in",
+      "s": 5
+    }
+  ]
+}

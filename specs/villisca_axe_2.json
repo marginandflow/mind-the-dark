@@ -1,0 +1,49 @@
+{
+  "id": "villisca_axe_2",
+  "hook": "He confessed. They let him go.",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "Villisca": "vill-ISS-kuh"
+  },
+  "sentences": [
+    "A traveling preacher confessed to the Villisca axe murders.",
+    "Reverend George Kelly was in town that night, and left on an early-morning train.",
+    "Five years later, after hours of questioning, he signed a confession.",
+    "At trial, he took it back.",
+    "The first jury could not agree. The second found him not guilty.",
+    "Eight people died, and no one was ever convicted. Follow for more unsolved murders."
+  ],
+  "images": [
+    {
+      "path": "assets/villisca_ai/vil_preacher.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/villisca_ai/vil_train.jpg",
+      "pan": "left",
+      "s": 1
+    },
+    {
+      "path": "assets/villisca_ai/vil_interrogation.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/villisca_ai/vil_court.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/villisca_ai/vil_jury.jpg",
+      "pan": "left",
+      "s": 4
+    },
+    {
+      "path": "assets/villisca_ai/vil_graves.jpg",
+      "pan": "in",
+      "s": 5
+    }
+  ]
+}

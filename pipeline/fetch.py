@@ -1,6 +1,6 @@
 """Download Commons files by name straight from upload.wikimedia.org (md5 path)."""
 import sys, hashlib, urllib.request, urllib.parse, os, time
-UA = {"User-Agent": "MindTheDarkPipeline/1.0 (educational shorts; low volume)"}
+UA = {"User-Agent": "ShortsResearchBot/0.1 (educational video pipeline; low volume)"}
 def url_for(name, width=None):
     n = name.replace(" ", "_"); h = hashlib.md5(n.encode()).hexdigest()
     q = urllib.parse.quote(n)

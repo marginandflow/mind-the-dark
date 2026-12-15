@@ -1,39 +1,71 @@
 {
-  "id": "catacombs_paris_2",
-  "hook": "Police found THIS under Paris",
-  "voice": "am_michael",
-  "speed": 1.0,
-  "sentences": [
-    "In 2004, Paris police training in tunnels near the Eiffel Tower found a secret cave.",
-    "Inside was a cinema screen, seats carved into the rock, and a bar wired for electricity.",
-    "Three days later, police came back. The cables had been cut.",
-    "On the floor lay a note: Do not try to find us.",
-    "A secret group called the UX later said it was theirs. Follow for more dark secrets."
-  ],
-  "images": [
-    {
-      "path": "assets/catacombs_paris/ai_police.jpg",
-      "pan": "in"
-    },
-    {
-      "path": "assets/catacombs_paris/ai_cinema.jpg",
-      "pan": "in"
-    },
-    {
-      "path": "assets/catacombs_paris/ai_cables.jpg",
-      "pan": "down"
-    },
-    {
-      "path": "assets/catacombs_paris/ai_note.jpg",
-      "pan": "in"
-    },
-    {
-      "path": "assets/catacombs_paris/ai_empty.jpg",
-      "pan": "up"
-    }
-  ],
-  "say": {
-    "Trocadéro": "trock-a-DAY-ro",
-    "UX": "U X"
+ "id": "catacombs_paris_2",
+ "hook": "Police found THIS under Paris",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "sentences": [
+  "Police found a secret cinema under Paris.",
+  "In 2004, officers training in the tunnels near the Eiffel Tower stumbled into a hidden cave.",
+  "Inside was a movie screen, seats carved into the rock, a bar, and electricity.",
+  "Three days later, they came back. The power cables had been cut.",
+  "On the floor lay a note: Do not try to find us.",
+  "A secret group called the UX later said it was theirs. Follow for more dark secrets."
+ ],
+ "images": [
+  {
+   "path": "assets/catacombs_paris/ai_cinema.jpg",
+   "pan": "in",
+   "s": 0
+  },
+  {
+   "path": "assets/catacombs_paris/ai_police.jpg",
+   "pan": "in",
+   "s": 1
+  },
+  {
+   "path": "assets/catacombs_paris/ai_empty.jpg",
+   "pan": "in",
+   "s": 1
+  },
+  {
+   "path": "assets/catacombs_paris/ai_cinema.jpg",
+   "pan": "left",
+   "s": 2
+  },
+  {
+   "path": "assets/catacombs_paris/ai_bar.jpg",
+   "pan": "left",
+   "s": 2
+  },
+  {
+   "path": "assets/catacombs_paris/ai_cables.jpg",
+   "pan": "down",
+   "s": 3
+  },
+  {
+   "path": "assets/catacombs_paris/ai_note.jpg",
+   "pan": "in",
+   "s": 4
+  },
+  {
+   "path": "assets/catacombs/00.jpg",
+   "pan": "in",
+   "s": 5
+  },
+  {
+   "path": "assets/catacombs/03.jpg",
+   "pan": "up",
+   "s": 5,
+   "crop": [
+    0.22,
+    0.25,
+    0.78,
+    0.85
+   ]
   }
+ ],
+ "say": {
+  "Trocadéro": "trock-a-DAY-ro",
+  "UX": "U X"
+ }
 }
