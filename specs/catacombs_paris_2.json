@@ -4,9 +4,8 @@
   "voice": "am_michael",
   "speed": 1.0,
   "sentences": [
-    "In 2004, Paris police were training in the tunnels under the Trocadéro, near the Eiffel Tower.",
-    "Deep underground, they found a cave with a cinema screen and rows of seats carved into the rock.",
-    "There was a bar, and someone had wired it all for electricity and telephone lines.",
+    "In 2004, Paris police training in tunnels near the Eiffel Tower found a secret cave.",
+    "Inside was a cinema screen, seats carved into the rock, and a bar wired for electricity.",
     "Three days later, police came back. The cables had been cut.",
     "On the floor lay a note: Do not try to find us.",
     "A secret group called the UX later said it was theirs. Follow for more dark secrets."
@@ -19,10 +18,6 @@
     {
       "path": "assets/catacombs_paris/ai_cinema.jpg",
       "pan": "in"
-    },
-    {
-      "path": "assets/catacombs_paris/ai_bar.jpg",
-      "pan": "right"
     },
     {
       "path": "assets/catacombs_paris/ai_cables.jpg",

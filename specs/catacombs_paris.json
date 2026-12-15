@@ -5,8 +5,7 @@
   "speed": 1.0,
   "sentences": [
     "Under the streets of Paris lie the bones of more than six million people.",
-    "In the 1700s, the city's cemeteries were overflowing, so the dead were moved into old stone quarries underground.",
-    "Hundreds of kilometers of tunnels still run beneath the city.",
+    "In the 1700s, overflowing cemeteries were emptied into old stone quarries underground.",
     "In 1793, a man named Philibert Aspairt went down there with a candle.",
     "His body was found eleven years later, just a few steps from an exit.",
     "Follow for part 2: what police found down there in 2004."
@@ -19,10 +18,6 @@
     {
       "path": "assets/catacombs/02.jpg",
       "pan": "right"
-    },
-    {
-      "path": "assets/catacombs_paris/ai_empty.jpg",
-      "pan": "in"
     },
     {
       "path": "assets/catacombs_paris/ai_candle.jpg",
