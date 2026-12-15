@@ -57,11 +57,19 @@
       "id": "pripyat_hospital",
       "youtube_id": "L5iwuEBSokA",
       "publish_at": "2026-12-14T23:00:00Z"
+    },
+    {
+      "id": "catacombs_paris",
+      "youtube_id": "5GlJq1aKvew",
+      "publish_at": "2026-12-15T17:00:00Z"
+    },
+    {
+      "id": "catacombs_paris_2",
+      "youtube_id": "sX6vsZksX0o",
+      "publish_at": "2026-12-15T23:00:00Z"
     }
   ],
   "queue": [
-    "catacombs_paris",
-    "catacombs_paris_2",
     "hinterkaifeck",
     "dancing_plague",
     "zombie_fungus",
