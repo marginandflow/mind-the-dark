@@ -61,6 +61,18 @@
 | assets/carl_tanzler/tomb.jpg | Flickr photo 4528437897, Elena's Tomb (set on a blurred copy of itself) | Florida Keys--Public Libraries | CC BY 2.0 |
 | assets/carl_tanzler/glass_eyes.jpg | A small case of false eyes, white glass, with blood vessels Wellcome L0035633.jpg (cropped, set on a blurred copy of itself) | Science Museum, London / Wellcome Images | CC BY 4.0 |
 | assets/carl_tanzler/ai_*.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; pseudo-text blurred off the headstones in ai_grave) | Disclosed in description |
+| assets/waverly_hills/patient_rooms.jpg | Waverly Hills Sanatorium, Flickr photo 247867769, Patient rooms (set on a blurred copy of itself, toned down) | ConspiracyofHappiness | CC BY 2.0 |
+| assets/waverly_hills/or_lamp.jpg | Waverly Hills Sanatorium, Flickr photo 247879820, Operating room light fixture (set on a blurred copy of itself, toned down) | ConspiracyofHappiness | CC BY 2.0 |
+| assets/waverly_hills/porch.jpg | Waverly Hills Sanatorium, Flickr photo 247867416, Solarium hallway (set on a blurred copy of itself, toned down) | ConspiracyofHappiness | CC BY 2.0 |
+| assets/waverly_hills/tunnel.jpg | Waverly Hills Sanatorium, Flickr photo 247860114, Tunnel (set on a blurred copy of itself, toned down) | ConspiracyofHappiness | CC BY 2.0 |
+| assets/waverly_hills/or_light.jpg | Waverly Hills Sanatorium, Flickr photo 247880125, Broken operating room light fixture (set on a blurred copy of itself, toned down) | ConspiracyofHappiness | CC BY 2.0 |
+| assets/waverly_hills/ai_*.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local) | Disclosed in description |
+| assets/joseph_merrick/bmj_face.jpg | Photograph of the 'Elephant Man' from BMJ April 1890 Wellcome L0014964.jpg (cropped, set on a blurred copy of itself) | Wellcome Collection | CC BY 4.0 |
+| assets/joseph_merrick/bmj_standing.jpg | Photograph, Death of the 'Elephant Man' Wellcome L0014965.jpg (cropped, set on a blurred copy of itself) | Wellcome Collection | CC BY 4.0 |
+| assets/joseph_merrick/plate_side.jpg | Joseph Carey Merrick. Wellcome L0026215.jpg (cropped to 9:16) | Wellcome Collection | CC BY 4.0 |
+| assets/joseph_merrick/plate_chair.jpg | Joseph Carey Merrick Wellcome L0026216.jpg (cropped to 9:16) | Wellcome Collection | CC BY 4.0 |
+| assets/joseph_merrick/treves.jpg | Sir Frederick Treves. Lithograph, 1884. Wellcome L0002439.jpg (signature cropped off, set on a blurred copy of itself) | Wellcome Collection | CC BY 4.0 |
+| assets/joseph_merrick/ai_room.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local) | Disclosed in description |
 | assets/villisca_ai/*.jpg, assets/taos_hum/ai_night.jpg, assets/bootes_void/ai_observatory.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; vil_mirror refined from a paint-over with img2img; a garbled wall lamp painted out of vil_court) | Disclosed in description |
 
 ## AI image models

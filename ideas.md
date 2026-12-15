@@ -10,9 +10,6 @@ bodily deformities/medical oddities. Treat real people with respect: no mockery;
 use real public-domain photos only, never AI-generated bodies. No suicide-location topics.
 
 Next topics (use in this order):
-3. carl_tanzler — doctor who kept his dead patient's body for 7 years (dark_history)
-4. waverly_hills — tuberculosis sanatorium, the "body chute" tunnel (forbidden_places)
-5. joseph_merrick — the "Elephant Man", his real story (dark_history)
 7. island_of_dolls — Mexico, thousands of rotting dolls hung in trees (forbidden_places)
 8. beelitz_heilstatten — abandoned giant military hospital near Berlin (forbidden_places)
 9. mutter_museum — Philadelphia museum of medical oddities, the "Soap Lady" (dark_history)

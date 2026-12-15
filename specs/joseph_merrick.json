@@ -1,0 +1,24 @@
+{
+  "id": "joseph_merrick",
+  "hook": "He could never lie down",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "sentences": [
+    "His head was too heavy to sleep lying down.",
+    "Joseph Merrick, born in England in 1862, slept sitting up.",
+    "Freak shows called him the Elephant Man.",
+    "Then surgeon Frederick Treves helped him find a home at the London Hospital.",
+    "In 1890, at 27, he was found dead in bed.",
+    "Treves believed the weight of his head had dislocated his neck.",
+    "Follow for more true stories you won't forget."
+  ],
+  "images": [
+    {"path": "assets/joseph_merrick/bmj_face.jpg", "pan": "in", "s": 0},
+    {"path": "assets/joseph_merrick/ai_room.jpg", "pan": "in", "s": 1},
+    {"path": "assets/joseph_merrick/plate_side.jpg", "pan": "in", "s": 2},
+    {"path": "assets/joseph_merrick/treves.jpg", "pan": "in", "s": 3},
+    {"path": "assets/joseph_merrick/ai_room.jpg", "pan": "out", "s": 4},
+    {"path": "assets/joseph_merrick/bmj_standing.jpg", "pan": "in", "s": 5},
+    {"path": "assets/joseph_merrick/plate_chair.jpg", "pan": "out", "s": 6}
+  ]
+}
