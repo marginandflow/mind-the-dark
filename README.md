@@ -41,3 +41,4 @@ Every day must have one YouTube Short scheduled. Never unschedule or replace a s
 12. Two-part series: about every third topic is split into Part 1 (ends on a cliffhanger, CTA "Follow for part 2") and Part 2 (uploaded next slot). Titles end with "(Part 1)"/"(Part 2)".
 13. Each video gets a `pin_comment` question in publishing.json; the daily report gives it to the owner to post and pin (the API cannot pin).
 14. Weekly (Sundays): a 5–8 min vertical compilation of that week's Shorts as a regular video, title "X Dark Facts That Will Keep You Up at Night", with chapters.
+15. LENGTH (2026-12-15, Studio data: avg view 0:17, best Short Dyatlov 29 s): keep Shorts 20-30 s (max 32 s). Trim sentences before rendering; re-render anything longer. End with a concrete reason to subscribe tied to the topic (e.g. "Follow, part 2 drops tomorrow").
