@@ -9,13 +9,11 @@
     "Hussite": "Hussite"
   },
   "sentences": [
-    "In a small Czech chapel, a chandelier hangs from the ceiling, and it is made of human bones.",
+    "In a small Czech chapel, a chandelier made of human bones hangs from the ceiling.",
     "It is said to contain every bone in the human body.",
-    "In the twelve hundreds, an abbot sprinkled soil from Jerusalem over the cemetery, and everyone wanted to be buried here.",
-    "Then the plague and the Hussite wars filled it with thousands more bodies.",
-    "Today, the bones of an estimated forty thousand people decorate the Sedlec Ossuary.",
-    "In 1870, a woodcarver named Frantisek Rint arranged them, and signed his name in bones.",
-    "Follow for more places you should never visit."
+    "After plague and war, the bones of forty thousand people ended up here, in the Sedlec Ossuary.",
+    "In 1870, a woodcarver arranged them, and signed his name in bones.",
+    "Follow for one creepier place every day."
   ],
   "images": [
     {
@@ -27,16 +25,8 @@
       "pan": "in"
     },
     {
-      "path": "assets/sedlec_ai/sed_cemetery.jpg",
-      "pan": "in"
-    },
-    {
       "path": "assets/sedlec_ai/sed_plague.jpg",
       "pan": "left"
-    },
-    {
-      "path": "assets/sedlec/04.jpg",
-      "pan": "in"
     },
     {
       "path": "assets/sedlec/05.jpg",

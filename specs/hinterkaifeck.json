@@ -7,13 +7,11 @@
     "Hinterkaifeck": "Hinter-kai-feck"
   },
   "sentences": [
-    "In 1922, a family on a lonely Bavarian farm found footprints in the snow, leading from the forest to the house, but none leading back.",
-    "They heard footsteps in the attic.",
-    "A house key went missing, and a newspaper appeared that no one had bought.",
-    "Months earlier, their maid had quit, saying the house was haunted.",
-    "Then, on March thirty-first, all six people on the farm were murdered, including a new maid who had arrived that same day.",
-    "Afterward, someone seems to have stayed. The cattle were fed, and smoke rose from the chimney.",
-    "The killer was never found. Follow for more mysteries no one has solved."
+    "In 1922, a farm family in Germany found footprints in the snow leading to their house, but none leading away.",
+    "Then they heard footsteps in the attic.",
+    "Soon after, all six people on the farm were murdered.",
+    "For days afterward, someone stayed. The cattle were fed, and smoke rose from the chimney.",
+    "The killer was never found. Follow for an unsolved mystery every day."
   ],
   "images": [
     {
@@ -25,16 +23,8 @@
       "pan": "up"
     },
     {
-      "path": "assets/hinterkaifeck_ai/hk_key.jpg",
-      "pan": "in"
-    },
-    {
       "path": "assets/hinterkaifeck/00.jpg",
       "pan": "in"
-    },
-    {
-      "path": "assets/hinterkaifeck_ai/hk_forest.jpg",
-      "pan": "left"
     },
     {
       "path": "assets/hinterkaifeck_ai/hk_smoke.jpg",
