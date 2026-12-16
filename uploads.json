@@ -67,11 +67,19 @@
       "id": "catacombs_paris_2",
       "youtube_id": "sX6vsZksX0o",
       "publish_at": "2026-12-15T23:00:00Z"
+    },
+    {
+      "id": "hinterkaifeck",
+      "youtube_id": "OSMsC7rFfBY",
+      "publish_at": "2026-12-16T17:00:00Z"
+    },
+    {
+      "id": "dancing_plague",
+      "youtube_id": "WIiTZdYLQwQ",
+      "publish_at": "2026-12-16T23:00:00Z"
     }
   ],
   "queue": [
-    "hinterkaifeck",
-    "dancing_plague",
     "zombie_fungus",
     "sedlec_ossuary",
     "taos_hum",
