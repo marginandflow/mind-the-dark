@@ -10,7 +10,8 @@
     {
       "id": "sentinel",
       "youtube_id": "e8tXBXdPZ8Y",
-      "publish_at": "2026-12-09T23:00:00Z"
+      "publish_at": "2026-12-09T23:00:00Z",
+      "related_video": "NoIzCTWvT00"
     },
     {
       "id": "darvaza",
@@ -51,7 +52,8 @@
     {
       "id": "dyatlov_2",
       "youtube_id": "tcjiW5opDmA",
-      "publish_at": "2026-12-14T17:00:00Z"
+      "publish_at": "2026-12-14T17:00:00Z",
+      "related_video": "Qt0igcJuK98"
     },
     {
       "id": "pripyat_hospital",
@@ -186,8 +188,5 @@
     }
   ],
   "not_before": {},
-  "related_video_todo": {
-    "dyatlov_2": "Qt0igcJuK98",
-    "sentinel": "NoIzCTWvT00"
-  }
+  "related_video_todo": {}
 }
