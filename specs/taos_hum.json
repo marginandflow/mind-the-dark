@@ -1,59 +1,59 @@
 {
- "id": "taos_hum",
- "hook": "Only 2% can hear this sound",
- "voice": "am_michael",
- "speed": 1.1,
- "sentences": [
-  "Only two percent of this town can hear it.",
-  "In the early 1990s, people in Taos, New Mexico, began hearing a low hum.",
-  "Like a diesel engine idling far away, day and night.",
-  "Scientists from Los Alamos and Sandia hunted for the source.",
-  "They found nothing.",
-  "Some people say they still hear it. Follow for more unsolved mysteries."
- ],
- "images": [
-  {
-   "path": "assets/taos/adams.jpg",
-   "pan": "in",
-   "s": 0
-  },
-  {
-   "path": "assets/taos_hum/ai_night.jpg",
-   "pan": "in",
-   "s": 1
-  },
-  {
-   "path": "assets/taos_hum/ai_bed.jpg",
-   "pan": "in",
-   "s": 1
-  },
-  {
-   "path": "assets/taos_hum/ai_truck.jpg",
-   "pan": "in",
-   "s": 2
-  },
-  {
-   "path": "assets/taos_hum/ai_lab.jpg",
-   "pan": "right",
-   "s": 3
-  },
-  {
-   "path": "assets/taos_hum/ai_desert.jpg",
-   "pan": "up",
-   "s": 4
-  },
-  {
-   "path": "assets/taos_hum/ai_window.jpg",
-   "pan": "in",
-   "s": 5
-  },
-  {
-   "path": "assets/taos/adams.jpg",
-   "pan": "out",
-   "s": 5
+  "id": "taos_hum",
+  "hook": "Only 2% can hear this sound",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "sentences": [
+    "Only two percent of this town can hear it.",
+    "In the early 1990s, people in Taos, New Mexico, began hearing a low hum.",
+    "Like a diesel engine idling far away, day and night.",
+    "Scientists from Los Alamos and Sandia hunted for the source.",
+    "They found nothing.",
+    "Some people say they still hear it. Subscribe and follow for more unsolved mysteries."
+  ],
+  "images": [
+    {
+      "path": "assets/taos/adams.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/taos_hum/ai_night.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/taos_hum/ai_bed.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/taos_hum/ai_truck.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/taos_hum/ai_lab.jpg",
+      "pan": "right",
+      "s": 3
+    },
+    {
+      "path": "assets/taos_hum/ai_desert.jpg",
+      "pan": "up",
+      "s": 4
+    },
+    {
+      "path": "assets/taos_hum/ai_window.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/taos/adams.jpg",
+      "pan": "out",
+      "s": 5
+    }
+  ],
+  "say": {
+    "Taos": "TOWSS"
   }
- ],
- "say": {
-  "Taos": "TOWSS"
- }
 }
