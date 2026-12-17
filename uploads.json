@@ -145,7 +145,13 @@
       {
         "id": "dyatlov_2",
         "vidiq_post_id": "d496fa72-d521-4fb1-8fd5-06407d6bad47",
-        "publish_at": "2026-12-16T22:00:00Z"
+        "publish_at": "2026-12-16T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7720025923461877025"
+      },
+      {
+        "id": "pripyat_hospital",
+        "vidiq_post_id": "4be2ca6e-a747-40fa-9533-2dc37776d5e6",
+        "publish_at": "2026-12-17T22:00:00Z"
       }
     ],
     "skipped": [
