@@ -79,11 +79,19 @@
       "id": "dancing_plague",
       "youtube_id": "WIiTZdYLQwQ",
       "publish_at": "2026-12-16T23:00:00Z"
+    },
+    {
+      "id": "zombie_fungus",
+      "youtube_id": "-t7ZC32QLr8",
+      "publish_at": "2026-12-17T17:00:00Z"
+    },
+    {
+      "id": "sedlec_ossuary",
+      "youtube_id": "_0dk4eFpAho",
+      "publish_at": "2026-12-17T23:00:00Z"
     }
   ],
   "queue": [
-    "zombie_fungus",
-    "sedlec_ossuary",
     "taos_hum",
     "villisca_axe",
     "villisca_axe_2",
