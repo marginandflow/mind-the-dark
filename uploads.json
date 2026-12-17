@@ -82,13 +82,15 @@
     },
     {
       "id": "zombie_fungus",
-      "youtube_id": "-t7ZC32QLr8",
-      "publish_at": "2026-12-17T17:00:00Z"
+      "youtube_id": "DW9rtmyzdGI",
+      "publish_at": "2026-12-17T17:00:00Z",
+      "replaced_youtube_id": "-t7ZC32QLr8"
     },
     {
       "id": "sedlec_ossuary",
-      "youtube_id": "_0dk4eFpAho",
-      "publish_at": "2026-12-17T23:00:00Z"
+      "youtube_id": "-W44ZWnPl5Y",
+      "publish_at": "2026-12-17T23:00:00Z",
+      "replaced_youtube_id": "_0dk4eFpAho"
     }
   ],
   "queue": [
