@@ -6,6 +6,7 @@ Produces videos/<id>/<id>.mp4 (1080x1920, 30fps) + subtitles.srt
 import json, sys, os, re, math, random, subprocess
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+from voices import voice_for
 
 W, H, FPS = 1080, 1920, 30
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -275,7 +276,7 @@ def main(spec_path):
     spec = json.load(open(spec_path))
     vid = spec["id"]; out_dir = f"{ROOT}/videos/{vid}"; os.makedirs(out_dir, exist_ok=True)
     voice_wav = f"{out_dir}/voice.wav"
-    words, dur = tts(spec["sentences"], spec.get("voice", "am_michael"), spec.get("speed", 1.0), voice_wav, spec.get("say"))
+    words, dur = tts(spec["sentences"], spec.get("voice") or voice_for(vid), spec.get("speed", 1.0), voice_wav, spec.get("say"))
     # each sentence starts at its first spoken word, so cuts and caption changes land together
     assert len(words) == sum(len(x.split()) for x in spec["sentences"]), "one timing per display word expected"
     firsts = [words[sum(len(x.split()) for x in spec["sentences"][:i])][0] for i in range(len(spec["sentences"]))]
