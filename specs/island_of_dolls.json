@@ -1,0 +1,55 @@
+{
+  "id": "island_of_dolls",
+  "hook": "Why are these dolls hanging here?",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "Julián": "Hoo-lee-ahn",
+    "2001": "two thousand one"
+  },
+  "sentences": [
+    "Hundreds of decaying dolls hang from these trees.",
+    "This island hides in the canals of Mexico City.",
+    "Legend says its owner, Julián Santana, found a drowned girl here.",
+    "Then a doll floating nearby. He hung it up for her, then hundreds more.",
+    "In 2001, he was found dead in the canal, where the girl was said to have drowned.",
+    "Subscribe and follow for more places you should never visit."
+  ],
+  "images": [
+    {
+      "path": "assets/island_of_dolls/trees.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/island_of_dolls/canal.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/island_of_dolls/ai_canoe.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/island_of_dolls/ai_doll_water.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/island_of_dolls/moss_doll.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/island_of_dolls/head_stick.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/island_of_dolls/wall_dolls.jpg",
+      "pan": "out",
+      "s": 5
+    }
+  ]
+}

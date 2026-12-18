@@ -74,6 +74,32 @@
 | assets/joseph_merrick/treves.jpg | Sir Frederick Treves. Lithograph, 1884. Wellcome L0002439.jpg (signature cropped off, set on a blurred copy of itself) | Wellcome Collection | CC BY 4.0 |
 | assets/joseph_merrick/ai_room.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local) | Disclosed in description |
 | assets/villisca_ai/*.jpg, assets/taos_hum/ai_night.jpg, assets/bootes_void/ai_observatory.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; vil_mirror refined from a paint-over with img2img; a garbled wall lamp painted out of vil_court) | Disclosed in description |
+| assets/island_of_dolls/trees.jpg | Isla de las muñecas 6.jpg (set on a blurred copy of itself) | Wa17gs | CC BY-SA 4.0 |
+| assets/island_of_dolls/moss_doll.jpg | Isla de las muñecas 4.jpg (set on a blurred copy of itself) | Wa17gs | CC BY-SA 4.0 |
+| assets/island_of_dolls/head_stick.jpg | Isla de las muñecas 7.jpg (set on a blurred copy of itself) | Wa17gs | CC BY-SA 4.0 |
+| assets/island_of_dolls/wall_dolls.jpg | Muñecas en Isla de las muñecas.JPG (set on a blurred copy of itself) | Px-lga | CC BY-SA 4.0 |
+| assets/island_of_dolls/canal.jpg | Isla de las muñecas desde los canales.JPG (set on a blurred copy of itself) | Px-lga | CC BY-SA 4.0 |
+| assets/island_of_dolls/ai_*.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local) | Disclosed in description |
+| assets/hallstatt_bone_house/named_skulls.jpg | Hallstatt - Beinhaus 5.jpg (set on a blurred copy of itself) | Wolfgang Sauber | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/painted.jpg | Hallstatt - Beinhaus 2a.jpg (set on a blurred copy of itself) | Wolfgang Sauber | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/candles.jpg | Hallstatt - Beinhaus 3a.jpg (set on a blurred copy of itself) | Wolfgang Sauber | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/crucifix.jpg | Hallstatt - Beinhaus 4a.jpg (set on a blurred copy of itself) | Wolfgang Sauber | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/skull_pile.jpg | Skulls in the Hallstatt Bone Chapel.Painted skulls (Totenschädel) and bones. … Austria 2011.jpg (set on a blurred copy of itself) | Jiuguang Wang | CC BY-SA 2.0 |
+| assets/hallstatt_bone_house/chapel.jpg | Hallstatt - Friedhof + Beinhaus.jpg (set on a blurred copy of itself) | Jitka Erbenová (cheva) | CC BY-SA 3.0 |
+| assets/hallstatt_bone_house/lake.jpg | Hallstatt at Lake Hallstatt - 1.jpg (set on a blurred copy of itself) | MontanNito | CC BY-SA 3.0 |
+| assets/mutter_museum/jackson.jpg | Portrait of Chevalier Jackson, autographed. Wellcome M0017924.jpg (set on a blurred copy of itself) | Wellcome Collection | CC BY 4.0 |
+| assets/mutter_museum/entrance.jpg | Mutter Museum - 17872795860.jpg (set on a blurred copy of itself) | cezzie901 | CC BY 2.0 |
+| assets/mutter_museum/sign.jpg | Mutter Museum - 18060495265.jpg (set on a blurred copy of itself) | cezzie901 | CC BY 2.0 |
+| assets/mutter_museum/banner.jpg | Mutter Museum - 18061364051.jpg (set on a blurred copy of itself) | cezzie901 | CC BY 2.0 |
+| assets/mutter_museum/building.jpg | The Mutter Museum (53586792843).jpg (set on a blurred copy of itself) | ajay_suresh | CC BY 2.0 |
+| assets/mutter_museum/ai_*.jpg | — | AI-generated (SDXL base 1.0 + SDXL-Lightning 4-step, local; ai_skull_wall cropped to its top rows) | Disclosed in description |
+| assets/beelitz_heilstatten/ruin.jpg | 20220808 Chirurgie Beelitz-Heilstätten 01.jpg (set on a blurred copy of itself) | Flocci Nivis | CC BY 4.0 |
+| assets/beelitz_heilstatten/complex.jpg | 20220808 Chirurgie Beelitz-Heilstätten 07.jpg (set on a blurred copy of itself) | Flocci Nivis | CC BY 4.0 |
+| assets/beelitz_heilstatten/corridor.jpg | Beelitz-Heilstätten 20261018 Chirurgie 12.jpg (set on a blurred copy of itself) | NutzerAusBerlin | CC0 |
+| assets/beelitz_heilstatten/tiled_corridor.jpg | Beelitz-Heilstätten 20261018 Chirurgie 124.jpg (set on a blurred copy of itself) | NutzerAusBerlin | CC0 |
+| assets/beelitz_heilstatten/doorway.jpg | Beelitz-Heilstätten 20261018 Chirurgie 32.jpg (set on a blurred copy of itself) | NutzerAusBerlin | CC0 |
+| assets/beelitz_heilstatten/rubble.jpg | Beelitz-Heilstätten 20261018 Chirurgie 84.jpg (set on a blurred copy of itself) | NutzerAusBerlin | CC0 |
+| assets/beelitz_heilstatten/former.jpg | Former sanatorium for lung diseases.jpg (set on a blurred copy of itself) | Barbara-Ingeborg | CC BY-SA 4.0 |
 
 ## AI image models
 - Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.

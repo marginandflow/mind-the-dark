@@ -1,0 +1,62 @@
+{
+  "id": "mutter_museum",
+  "hook": "What did this doctor keep?",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "2,374": "two thousand three hundred seventy-four",
+    "37,000": "thirty-seven thousand",
+    "139": "a hundred thirty-nine",
+    "Mütter": "Mutter"
+  },
+  "sentences": [
+    "A doctor pulled 2,374 objects from patients' throats.",
+    "He kept them all. They're on display in Philadelphia.",
+    "The Mütter Museum holds over 37,000 medical specimens.",
+    "A wall of 139 skulls, collected to disprove that skull shape reveals character.",
+    "And North America's tallest skeleton on display: seven feet six.",
+    "Subscribe and follow for more creepy museums."
+  ],
+  "images": [
+    {
+      "path": "assets/mutter_museum/ai_objects.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/mutter_museum/jackson.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/mutter_museum/sign.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/mutter_museum/building.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/mutter_museum/ai_jars.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/mutter_museum/ai_skull_wall.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/mutter_museum/banner.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/mutter_museum/entrance.jpg",
+      "pan": "out",
+      "s": 5
+    }
+  ]
+}

@@ -10,10 +10,6 @@ bodily deformities/medical oddities. Treat real people with respect: no mockery;
 use real public-domain photos only, never AI-generated bodies. No suicide-location topics.
 
 Next topics (use in this order):
-7. island_of_dolls — Mexico, thousands of rotting dolls hung in trees (forbidden_places)
-8. beelitz_heilstatten — abandoned giant military hospital near Berlin (forbidden_places)
-9. mutter_museum — Philadelphia museum of medical oddities, the "Soap Lady" (dark_history)
-10. hallstatt_bone_house — painted skulls with names (forbidden_places)
 11. poveglia — plague island off Venice, entry banned (forbidden_places)
 12. great_stink — London 1858 (dark_history)
 13. mariana_trench — snailfish, crushing pressure, plastic at the bottom (creepy_nature)

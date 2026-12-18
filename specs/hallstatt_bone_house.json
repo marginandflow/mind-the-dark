@@ -1,0 +1,55 @@
+{
+  "id": "hallstatt_bone_house",
+  "hook": "Why do these skulls have names?",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "1,200": "twelve hundred",
+    "600": "six hundred"
+  },
+  "sentences": [
+    "These skulls have names written on them.",
+    "Hallstatt, Austria, had so little room for graves that the dead were dug up.",
+    "Every ten years, their bones were moved into a small chapel ossuary.",
+    "More than 1,200 skulls are stacked inside.",
+    "About 600 are painted with names, symbols and dates of death.",
+    "Subscribe and follow for more creepy places you can actually visit."
+  ],
+  "images": [
+    {
+      "path": "assets/hallstatt_bone_house/named_skulls.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/hallstatt_bone_house/lake.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/hallstatt_bone_house/chapel.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/hallstatt_bone_house/candles.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/hallstatt_bone_house/skull_pile.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/hallstatt_bone_house/painted.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/hallstatt_bone_house/crucifix.jpg",
+      "pan": "out",
+      "s": 5
+    }
+  ]
+}
