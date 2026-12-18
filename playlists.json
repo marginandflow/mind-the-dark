@@ -35,6 +35,12 @@
     "island_of_dolls": "forbidden_places",
     "hallstatt_bone_house": "forbidden_places",
     "mutter_museum": "dark_history",
-    "beelitz_heilstatten": "forbidden_places"
+    "beelitz_heilstatten": "forbidden_places",
+    "carl_tanzler_short": "dark_history",
+    "dyatlov_short": "unsolved_mysteries",
+    "hallstatt_short": "forbidden_places",
+    "dolls_short": "forbidden_places",
+    "mutter_short": "dark_history",
+    "beelitz_short": "forbidden_places"
   }
 }

@@ -1,0 +1,57 @@
+{
+  "id": "carl_tanzler_short",
+  "hook": "He kept her corpse",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "He kept her corpse at home for seven years.",
+    "Glass eyes, a wax face, and a wig made from her hair.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/carl_tanzler/elena.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/carl_tanzler/tanzler_portrait.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/carl_tanzler/glass_eyes.jpg",
+      "pan": "in",
+      "s": 1,
+      "crop": [
+        0.18,
+        0.32,
+        0.82,
+        0.68
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler/elena.jpg",
+      "pan": "in",
+      "s": 1,
+      "crop": [
+        0.2,
+        0.12,
+        0.85,
+        0.62
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler/ai_wagon.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/carl_tanzler/tanzler_car.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

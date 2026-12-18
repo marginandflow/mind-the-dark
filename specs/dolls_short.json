@@ -1,0 +1,57 @@
+{
+  "id": "dolls_short",
+  "hook": "Who hung these dolls?",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Hundreds of decaying dolls hang from these trees.",
+    "Legend says one man hung them for a girl who drowned here.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/island_of_dolls/raw_trees.jpg",
+      "pan": "right",
+      "s": 0
+    },
+    {
+      "path": "assets/island_of_dolls/raw_moss.jpg",
+      "pan": "in",
+      "s": 0,
+      "crop": [
+        0.55,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "assets/island_of_dolls/raw_head.jpg",
+      "pan": "in",
+      "s": 1,
+      "crop": [
+        0.5,
+        0.1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "assets/island_of_dolls/ai_doll_water.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/island_of_dolls/raw_wall.jpg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/island_of_dolls/raw_canal.jpg",
+      "pan": "left",
+      "s": 2
+    }
+  ]
+}

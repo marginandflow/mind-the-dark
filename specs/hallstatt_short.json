@@ -1,0 +1,57 @@
+{
+  "id": "hallstatt_short",
+  "hook": "Skulls with names",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "These skulls have names written on them.",
+    "The village ran out of room, so the dead were dug up and painted.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/hallstatt_bone_house/raw_names.jpg",
+      "pan": "in",
+      "s": 0,
+      "crop": [
+        0,
+        0.45,
+        0.62,
+        1
+      ]
+    },
+    {
+      "path": "assets/hallstatt_bone_house/raw_pile.jpg",
+      "pan": "right",
+      "s": 0
+    },
+    {
+      "path": "assets/hallstatt_bone_house/raw_lake.jpg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/hallstatt_bone_house/raw_chapel.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/hallstatt_bone_house/raw_painted.jpg",
+      "pan": "in",
+      "s": 1,
+      "crop": [
+        0.1,
+        0,
+        0.85,
+        0.75
+      ]
+    },
+    {
+      "path": "assets/hallstatt_bone_house/raw_crucifix.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

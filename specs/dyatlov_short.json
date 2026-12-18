@@ -1,0 +1,46 @@
+{
+  "id": "dyatlov_short",
+  "hook": "Cut open from inside",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Nine hikers cut their tent open from the inside.",
+    "Then they fled into minus thirty snow, barely dressed.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/dyatlov/00.jpg",
+      "pan": "right",
+      "s": 0
+    },
+    {
+      "path": "assets/dyatlov_full/ai_cut.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/dyatlov_full/ai_footprints.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/dyatlov_full/ai_slope_line.jpg",
+      "pan": "left",
+      "s": 1
+    },
+    {
+      "path": "assets/dyatlov_b/01.jpg",
+      "pan": "out",
+      "s": 2,
+      "crop": [
+        0,
+        0,
+        1,
+        0.6
+      ]
+    }
+  ]
+}

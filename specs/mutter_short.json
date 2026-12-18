@@ -1,0 +1,48 @@
+{
+  "id": "mutter_short",
+  "hook": "He kept every one",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "2,374": "two thousand three hundred seventy-four"
+  },
+  "sentences": [
+    "This doctor pulled 2,374 objects out of people's throats.",
+    "He kept every one, and they're still on display.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/mutter_museum/ai_objects.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/mutter_museum/raw_jackson.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/mutter_museum/ai_objects.jpg",
+      "pan": "in",
+      "s": 1,
+      "crop": [
+        0.1,
+        0.55,
+        0.9,
+        1
+      ]
+    },
+    {
+      "path": "assets/mutter_museum/ai_jars.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/mutter_museum/raw_jackson.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}
