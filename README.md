@@ -4,7 +4,8 @@ Faceless YouTube Shorts channel: real, fact-checked dark facts and mysteries (20
 
 ## Layout
 - `specs/` — one JSON per video: on-screen hook, narration sentences, images + camera move
-- `pipeline/render.py` — builds the 1080x1920 video: Kokoro TTS voice with word-level timings (karaoke subtitles; years read naturally, per-spec "say" overrides for pronunciation), Ken Burns motion, dark grade, burned-in subtitles, -14 LUFS. Cuts land on sentence starts (image field `"s"`: sentence index; `"crop"`: [l,t,r,b] fractions for a tight second shot of a large photo). Music bed from `assets/music/*.mp3` (track and offset picked from the video id, ~12 dB under the voice, ducked while it speaks); falls back to a synthetic drone
+- `pipeline/render.py` — builds the 1080x1920 video: Kokoro TTS voice with word-level timings (karaoke subtitles; years read naturally, per-spec "say" overrides for pronunciation), 2.5D parallax motion (depth map: near things move more than far ones; spec `"flat": true` falls back to plain Ken Burns), dark grade, burned-in subtitles, -14 LUFS. Cuts land on sentence starts (image field `"s"`: sentence index; `"crop"`: [l,t,r,b] fractions for a tight second shot of a large photo). Music bed from `assets/music/*.mp3` (track and offset picked from the video id, ~12 dB under the voice, ducked while it speaks); falls back to a synthetic drone
+- `pipeline/enhance.py` — run by render.py with `$SDPY`: Real-ESRGAN x4 (BSD-3) for stills under 1280 px tall and Depth Anything V2 Small (Apache-2.0) depth maps, cached in `~/.mtd/cache` (~2 min per upscaled image, ~10 s per depth map)
 - `pipeline/fetch.py` — downloads Wikimedia Commons images; `pipeline/licenses.py` reads their licenses
 - `assets/` — source images (see `CREDITS.md`)
 - `videos/<id>/<id>.mp4` — final renders (+ `.srt`)
@@ -54,7 +55,7 @@ Every day must have one YouTube Short scheduled. Never unschedule or replace a s
 Views fell with the 20-30 s slideshow format; the old 8-13 s Shorts held 100-250% average view. These rules replace rule 8's pace, rule 12 (no more Part series), rule 14 (Sunday compilation paused), and the lengths in rules 11, 15 and 16.
 
 17. Length 8-13 s (max 14 s), 18-26 words at speed 1.1: hook sentence (max 9 words), one payoff sentence (max 14 words), then the CTA "Subscribe and follow for more."
-18. Full-screen raw photos only, never a blurred copy behind a smaller image. Sources at least 1280 px tall; fetch 1920 px Commons thumbnails through the web-fetch agent (local downloads get 429). Use `"crop"` for close-ups, but only where the crop keeps at least ~700 px of width.
+18. Full-screen raw photos only, never a blurred copy behind a smaller image. Sources at least 1280 px tall are best; 720-1280 px tall are allowed because enhance.py upscales them with Real-ESRGAN, but check faces in the render for a waxy, over-smoothed look and use a larger file if they have it; fetch 1920 px Commons thumbnails through the web-fetch agent (local downloads get 429). Use `"crop"` for close-ups, but only where the crop keeps at least ~700 px of width.
 19. 5-8 shots, one every 1.5-2 s. The strongest, creepiest image comes first. `"hook_seconds": 2.2`; on-screen hook max 5 words.
 20. The QUALITY RULE (rule 9) still applies to every AI shot. When in doubt, use a real photo.
 21. Topic priority from the channel's data: death mysteries (Dyatlov), bones and skulls (Capuchin, Sedlec), forbidden or creepy places (Sentinel). Re-cut a winning topic into a new short angle after 3 days.

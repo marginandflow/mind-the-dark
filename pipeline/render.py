@@ -3,7 +3,7 @@ Usage: python render.py spec.json
 Spec: {id, hook, sentences[], images[{path, pan}], voice?, speed?}
 Produces videos/<id>/<id>.mp4 (1080x1920, 30fps) + subtitles.srt
 """
-import json, sys, os, re, math, random, subprocess
+import json, sys, os, re, math, random, subprocess, hashlib
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
@@ -133,15 +133,29 @@ def grade(img):
     a = a * (tint * (1 - lum) + 1.0 * lum)
     return np.clip(a, 0, 255).astype(np.uint8)
 
-def prep_image(path, pan, crop=None):
-    """Returns graded np array sized so 9:16 window can pan across it.
+CACHE = os.path.join(os.environ.get("MTD_HOME", os.path.expanduser("~/.mtd")), "cache")
+
+def enhanced(path, crop):
+    """Upscale / depth files written by pipeline/enhance.py (same key), or None."""
+    h = hashlib.sha1(open(path, "rb").read()); h.update(json.dumps(crop).encode())
+    k = f"{CACHE}/{h.hexdigest()[:16]}"
+    return [f if os.path.exists(f) else None for f in (k + "_up.png", k + "_depth.png")]
+
+def prep_image(path, pan, crop=None, enhance=True):
+    """Returns (graded np array sized so 9:16 window can pan across it, depth map 0..1 (1 = near) or None).
     crop: optional [left, top, right, bottom] fractions, for a tight second shot from a large photo."""
-    im = Image.open(path).convert("RGB")
-    if crop: im = im.crop(tuple(int(f * d) for f, d in zip(crop, (im.width, im.height, im.width, im.height))))
+    up, dp = enhanced(path, crop) if enhance else (None, None)
+    im = Image.open(up or path).convert("RGB")
+    if crop and not up: im = im.crop(tuple(int(f * d) for f, d in zip(crop, (im.width, im.height, im.width, im.height))))
+    depth = None
+    if dp:  # blurred, so depth edges bend the picture instead of tearing it
+        d = Image.fromarray((np.asarray(Image.open(dp), np.float32) / 257).astype(np.uint8)).resize(im.size, Image.BILINEAR)
+        depth = np.asarray(d.filter(ImageFilter.GaussianBlur(im.width / 150)), np.float32) / 255
     if im.height < H:  # upscale small sources once, with good filter
         sc = H / im.height; im = im.resize((int(im.width * sc), H), Image.LANCZOS)
         im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=45, threshold=3))
-    return grade(im)
+        if depth is not None: depth = np.asarray(Image.fromarray(depth).resize(im.size, Image.BILINEAR))
+    return grade(im), depth
 
 def load_clip(path):
     """Decode a short .mp4 to graded 1080x1920 uint8 frames (cover-crop), for a moving shot."""
@@ -154,13 +168,15 @@ def shot(img, local_t, t01):
     """Frame of one shot: a clip plays from its start (holding its last frame); a still gets Ken Burns."""
     src, pan = img
     if isinstance(src, list): return src[min(len(src) - 1, int(local_t * FPS))].astype(np.float32)
-    return frame_from(src, t01, pan)
+    return frame_from(*src, t01, pan)
 
-def frame_from(src, t01, pan):
-    """Crop a moving 9:16 window inside the image; pan: in,out,left,right,up,down."""
+def frame_from(src, depth, t01, pan):
+    """Crop a moving 9:16 window inside the image; pan: in,out,left,right,up,down.
+    With a depth map the move is 2.5D: near things shift and grow more than far ones."""
     sh, sw = src.shape[:2]
     e = 0.5 - 0.5 * math.cos(math.pi * t01)
     z0, z1 = (1.12, 1.0) if pan == "out" else (1.0, 1.12)
+    if depth is not None: z0, z1 = z0 + 0.05, z1 + 0.05  # margin so parallax never samples past the edge
     z = z0 + (z1 - z0) * e
     bw = min(sw, sh * W / H); bh = bw * H / W
     cw, ch = bw / z, bh / z
@@ -171,8 +187,29 @@ def frame_from(src, t01, pan):
     if pan == "up": cy = sh / 2 + my * (0.85 - 1.7 * e)
     if pan == "down": cy = sh / 2 - my * (0.85 - 1.7 * e)
     x0 = min(max(0, cx - cw / 2), sw - cw); y0 = min(max(0, cy - ch / 2), sh - ch)
+    if depth is not None: return parallax(src, depth, x0, y0, cw, ch, e, pan)
     im = Image.fromarray(src).transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BICUBIC)
     return np.asarray(im).astype(np.float32)
+
+_GRID = {}
+def parallax(src, depth, x0, y0, cw, ch, e, pan):
+    """Backward warp of the window: per-pixel zoom and shift scaled by depth (bilinear sampling)."""
+    if "g" not in _GRID: _GRID["g"] = np.mgrid[0:H, 0:W].astype(np.float32)
+    gy, gx = _GRID["g"]
+    sh, sw = src.shape[:2]
+    x = x0 + (gx + 0.5) * (cw / W); y = y0 + (gy + 0.5) * (ch / H)
+    dn = depth[np.clip(y.astype(np.int32), 0, sh - 1), np.clip(x.astype(np.int32), 0, sw - 1)] - 0.5
+    zp = 0.07 * ((1 - e) if pan == "out" else e)          # depth-dependent zoom (dolly feel)
+    mx, my = x0 + cw / 2, y0 + ch / 2
+    s = 1 + zp * dn
+    x = mx + (x - mx) / s; y = my + (y - my) / s
+    sx = {"left": 1, "right": -1}.get(pan, 0.5); sy = {"up": 1, "down": -1}.get(pan, 0)
+    x = x - sx * 0.04 * cw * (2 * e - 1) * dn              # near layers slide past far ones
+    y = y - sy * 0.04 * ch * (2 * e - 1) * dn
+    x = np.clip(x - 0.5, 0, sw - 1.001); y = np.clip(y - 0.5, 0, sh - 1.001)
+    xi = x.astype(np.int32); yi = y.astype(np.int32); fx = (x - xi)[..., None]; fy = (y - yi)[..., None]
+    a = src[yi, xi].astype(np.float32); b = src[yi, xi + 1]; c = src[yi + 1, xi]; d = src[yi + 1, xi + 1]
+    return (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + d * fx) * fy
 
 def vignette():
     y, x = np.ogrid[:H, :W]
@@ -282,7 +319,10 @@ def main(spec_path):
     ev = subtitle_events(words); srt(ev, f"{out_dir}/{vid}.srt")
     fonts = {"sub": ImageFont.truetype(FONT_SUB, 78), "sub_small": ImageFont.truetype(FONT_SUB, 70),
              "hook": ImageFont.truetype(FONT_HOOK, 84)}
-    imgs = [(load_clip(i["path"]) if i["path"].endswith(".mp4") else prep_image(i["path"], i.get("pan", "in"), i.get("crop")),
+    sdpy = os.environ.get("SDPY")
+    if sdpy and not spec.get("flat"):  # upscale small stills + depth maps for 2.5D motion (cached); "flat": true = old Ken Burns
+        subprocess.run([sdpy, f"{ROOT}/pipeline/enhance.py", spec_path], check=True)
+    imgs = [(load_clip(i["path"]) if i["path"].endswith(".mp4") else prep_image(i["path"], i.get("pan", "in"), i.get("crop"), not spec.get("flat")),
              i.get("pan", "in")) for i in spec["images"]]
     n = len(imgs); b = image_bounds(spec["images"], firsts, dur); xf = 0.25
     vig = vignette(); rng = np.random.default_rng(3)

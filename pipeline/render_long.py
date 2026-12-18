@@ -60,7 +60,7 @@ def step1(spec, out):
     cache = {}
     def get(p, blur):
         if (p, blur) not in cache:
-            a = R.prep_image(resolve(vid, p), "in")
+            a = R.prep_image(resolve(vid, p), "in", enhance=False)[0]
             if blur: a = np.asarray(Image.fromarray(a).filter(ImageFilter.GaussianBlur(18))) * 0.55
             cache[(p, blur)] = a.astype(np.uint8)
         return cache[(p, blur)]
@@ -76,10 +76,10 @@ def step1(spec, out):
         t = fi / FPS
         k = next(i for i, s in enumerate(tl) if t < s[1] or i == len(tl) - 1)
         t0, t1, p, pan, bl = tl[k]
-        fr = R.frame_from(get(p, bl), min(1, (t - t0) / (t1 - t0 + xf)), pan)
+        fr = R.frame_from(get(p, bl), None, min(1, (t - t0) / (t1 - t0 + xf)), pan)
         if k + 1 < len(tl) and t > t1 - xf:
             n = tl[k + 1]; a = (t - (t1 - xf)) / xf
-            fr = fr * (1 - a) + R.frame_from(get(n[2], n[4]), 0.0, n[3]) * a
+            fr = fr * (1 - a) + R.frame_from(get(n[2], n[4]), None, 0.0, n[3]) * a
         if t < 0.4: fr *= t / 0.4
         fr = np.clip(fr * vig + grains[fi % 6], 0, 255)
         base = Image.fromarray(fr.astype(np.uint8)).convert("RGBA")
