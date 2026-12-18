@@ -12,13 +12,13 @@
   ],
   "images": [
     {
-      "path": "assets/beelitz_heilstatten/raw_ruin.jpg",
-      "pan": "right",
+      "path": "assets/beelitz_heilstatten/raw_tiled.jpg",
+      "pan": "in",
       "s": 0
     },
     {
-      "path": "assets/beelitz_heilstatten/raw_tiled.jpg",
-      "pan": "in",
+      "path": "assets/beelitz_heilstatten/raw_ruin.jpg",
+      "pan": "right",
       "s": 0
     },
     {

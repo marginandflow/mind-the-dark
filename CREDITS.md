@@ -100,6 +100,23 @@
 | assets/beelitz_heilstatten/doorway.jpg | Beelitz-Heilstätten 20261018 Chirurgie 32.jpg (set on a blurred copy of itself) | NutzerAusBerlin | CC0 |
 | assets/beelitz_heilstatten/rubble.jpg | Beelitz-Heilstätten 20261018 Chirurgie 84.jpg (set on a blurred copy of itself) | NutzerAusBerlin | CC0 |
 | assets/beelitz_heilstatten/former.jpg | Former sanatorium for lung diseases.jpg (set on a blurred copy of itself) | Barbara-Ingeborg | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/raw_names.jpg | Hallstatt - Beinhaus 5.jpg (full-screen, cropped) | Wolfgang Sauber | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/raw_painted.jpg | Hallstatt - Beinhaus 2a.jpg (full-screen, cropped) | Wolfgang Sauber | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/raw_crucifix.jpg | Hallstatt - Beinhaus 4a.jpg (full-screen, cropped) | Wolfgang Sauber | CC BY-SA 4.0 |
+| assets/hallstatt_bone_house/raw_pile.jpg | Skulls in the Hallstatt Bone Chapel.Painted skulls (Totenschädel) and bones. … Austria 2011.jpg (full-screen, cropped) | Jiuguang Wang | CC BY-SA 2.0 |
+| assets/hallstatt_bone_house/raw_chapel.jpg | Hallstatt - Friedhof + Beinhaus.jpg (full-screen, cropped) | Jitka Erbenová (cheva) | CC BY-SA 3.0 |
+| assets/hallstatt_bone_house/raw_lake.jpg | Hallstatt at Lake Hallstatt - 1.jpg (full-screen, cropped) | MontanNito | CC BY-SA 3.0 |
+| assets/island_of_dolls/raw_trees.jpg | Isla de las muñecas 6.jpg (full-screen, cropped) | Wa17gs | CC BY-SA 4.0 |
+| assets/island_of_dolls/raw_moss.jpg | Isla de las muñecas 4.jpg (full-screen, cropped) | Wa17gs | CC BY-SA 4.0 |
+| assets/island_of_dolls/raw_head.jpg | Isla de las muñecas 7.jpg (full-screen, cropped) | Wa17gs | CC BY-SA 4.0 |
+| assets/island_of_dolls/raw_wall.jpg | Muñecas en Isla de las muñecas.JPG (full-screen, cropped) | Px-lga | CC BY-SA 4.0 |
+| assets/island_of_dolls/raw_canal.jpg | Isla de las muñecas desde los canales.JPG (full-screen, cropped) | Px-lga | CC BY-SA 4.0 |
+| assets/mutter_museum/raw_jackson.jpg | Portrait of Chevalier Jackson, autographed. Wellcome M0017924.jpg (full-screen, cropped) | Wellcome Collection | CC BY 4.0 |
+| assets/beelitz_heilstatten/raw_ruin.jpg | 20220808 Chirurgie Beelitz-Heilstätten 01.jpg (full-screen, cropped) | Flocci Nivis | CC BY 4.0 |
+| assets/beelitz_heilstatten/raw_tiled.jpg | Beelitz-Heilstätten 20261018 Chirurgie 124.jpg (full-screen, cropped) | NutzerAusBerlin | CC0 |
+| assets/beelitz_heilstatten/raw_corridor.jpg | Beelitz-Heilstätten 20261018 Chirurgie 12.jpg (full-screen, cropped) | NutzerAusBerlin | CC0 |
+| assets/beelitz_heilstatten/doorway_raw.jpg | Beelitz-Heilstätten 20261018 Chirurgie 32.jpg (full-screen, cropped) | NutzerAusBerlin | CC0 |
+| assets/beelitz_heilstatten/rubble_raw.jpg | Beelitz-Heilstätten 20261018 Chirurgie 84.jpg (full-screen, cropped) | NutzerAusBerlin | CC0 |
 
 ## AI image models
 - Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.
