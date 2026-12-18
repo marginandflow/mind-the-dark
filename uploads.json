@@ -91,11 +91,19 @@
       "youtube_id": "-W44ZWnPl5Y",
       "publish_at": "2026-12-17T23:00:00Z",
       "replaced_youtube_id": "_0dk4eFpAho"
+    },
+    {
+      "id": "taos_hum",
+      "youtube_id": "YZJUc0N0rbo",
+      "publish_at": "2026-12-18T17:00:00Z"
+    },
+    {
+      "id": "villisca_axe",
+      "youtube_id": "2t3flfXe52k",
+      "publish_at": "2026-12-18T23:00:00Z"
     }
   ],
   "queue": [
-    "taos_hum",
-    "villisca_axe",
     "villisca_axe_2",
     "bootes_void",
     "carl_tanzler",
