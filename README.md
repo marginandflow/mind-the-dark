@@ -60,3 +60,4 @@ Views fell with the 20-30 s slideshow format; the old 8-13 s Shorts held 100-250
 21. Topic priority from the channel's data: death mysteries (Dyatlov), bones and skulls (Capuchin, Sedlec), forbidden or creepy places (Sentinel). Re-cut a winning topic into a new short angle after 3 days.
 22. Spec ids end in `_short`; old long-format renders stay in the repo but are not queued.
 23. Weekly: compare views and engagedViews/views of short-format videos with the old format, and report it to the owner.
+24. VOICE A/B (owner, 2026-12-18): alternate the narrator per video between `am_michael` (male, the Dyatlov winner) and `af_heart` (female, Kokoro's highest-quality voice), with each voice in both time slots. Set `"voice"` in every spec. In the weekly comparison (rule 23), also compare the two voices; after ~10 videos each, keep the winner as the default.
