@@ -1,5 +1,5 @@
 {
-  "note": "Windsor allows 1 upload/day (resets midnight Pacific). Upload next queued id, publish 23:00 UTC same day.",
+  "note": "Upload the next 2 queued ids daily: 17:00 and 23:00 UTC. Short format only since 2026-12-18 (README rules 17-23).",
   "uploaded": [
     {
       "id": "dyatlov",
@@ -101,19 +101,20 @@
       "id": "villisca_axe",
       "youtube_id": "2t3flfXe52k",
       "publish_at": "2026-12-18T23:00:00Z"
+    },
+    {
+      "id": "carl_tanzler_short",
+      "youtube_id": "yMGaLPqCGhw",
+      "publish_at": "2026-12-18T23:00:00Z",
+      "replaced_youtube_id": "2t3flfXe52k"
     }
   ],
   "queue": [
-    "villisca_axe_2",
-    "bootes_void",
-    "carl_tanzler",
-    "carl_tanzler_2",
-    "waverly_hills",
-    "joseph_merrick",
-    "island_of_dolls",
-    "hallstatt_bone_house",
-    "mutter_museum",
-    "beelitz_heilstatten"
+    "dyatlov_short",
+    "hallstatt_short",
+    "dolls_short",
+    "mutter_short",
+    "beelitz_short"
   ],
   "tiktok": {
     "posted": [
@@ -207,6 +208,11 @@
       "id": "sleep_paralysis_v1",
       "youtube_id": "QxsIYlglA4Y",
       "note": "flawed AI faces; private, moved to 2027-12-31; owner can delete"
+    },
+    {
+      "id": "villisca_axe",
+      "youtube_id": "2t3flfXe52k",
+      "note": "old long format Part 1, replaced by short format (owner 2026-12-18); private, moved to 2027-12-31; owner can delete"
     }
   ],
   "long": [
