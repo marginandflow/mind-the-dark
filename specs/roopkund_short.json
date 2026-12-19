@@ -1,0 +1,21 @@
+{
+  "id": "roopkund_short",
+  "hook": "Lake of skeletons",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "This frozen lake hides hundreds of human skeletons.",
+    "DNA proved they died a thousand years apart, some from the Mediterranean.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {"path": "assets/roopkund/skeletons.jpg", "pan": "in", "s": 0, "crop": [0.06, 0.0, 0.64, 1.0]},
+    {"path": "assets/roopkund/frozen_lake.jpg", "pan": "in", "s": 0},
+    {"path": "assets/roopkund/ai_bones_water.jpg", "pan": "in", "s": 1},
+    {"path": "assets/roopkund/ai_skull_snow.jpg", "pan": "out", "s": 1},
+    {"path": "assets/roopkund/lake_summer.jpg", "pan": "left", "s": 1},
+    {"path": "assets/roopkund/skeletons.jpg", "pan": "in", "s": 2, "crop": [0.28, 0.2, 0.68, 0.78]}
+  ]
+}
