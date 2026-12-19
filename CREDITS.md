@@ -127,5 +127,5 @@
 - SD-Turbo (Stability AI) for the older `ai_*` images. On 2026-12-15 the SD-Turbo images of the queued videos (catacombs_paris, hinterkaifeck_ai, dancing_plague, zombie_fungus, sedlec_ai/sed_plague, taos_hum) were redrawn at 832x1248 with SDXL-Lightning img2img (strength 0.5) for sharper phone playback.
 
 ## Music
-- `assets/music/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.
-- `assets/music/bed_ace_01..03.mp3`: instrumental beds generated locally with ACE-Step 1.5 turbo (MIT), 2026-12-19 (`pipeline/gen_music.py`).
+- `assets/music/unused/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.
+- `assets/music/bed_ace_01.mp3` (in use) and `assets/music/unused/bed_ace_02..03.mp3`: instrumental beds generated locally with ACE-Step 1.5 turbo (MIT), 2026-12-19 (`pipeline/gen_music.py`).
