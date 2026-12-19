@@ -107,11 +107,19 @@
       "youtube_id": "yMGaLPqCGhw",
       "publish_at": "2026-12-18T23:00:00Z",
       "replaced_youtube_id": "2t3flfXe52k"
+    },
+    {
+      "id": "roopkund_short",
+      "youtube_id": "Bj06wy08gbQ",
+      "publish_at": "2026-12-19T17:00:00Z"
+    },
+    {
+      "id": "dyatlov_short",
+      "youtube_id": "-iZ87PyWrQQ",
+      "publish_at": "2026-12-19T23:00:00Z"
     }
   ],
   "queue": [
-    "roopkund_short",
-    "dyatlov_short",
     "hallstatt_short",
     "dolls_short",
     "mutter_short",
