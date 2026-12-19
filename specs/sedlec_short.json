@@ -1,0 +1,45 @@
+{
+  "id": "sedlec_short",
+  "hook": "Chandelier of human bones",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "This chandelier is made of real human bones.",
+    "The chapel around it holds the bones of about forty thousand people.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/sedlec/00.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/sedlec/01.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/sedlec/04.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/sedlec/03.jpg",
+      "pan": "out",
+      "s": 1
+    },
+    {
+      "path": "assets/sedlec/05.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/sedlec/00.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

@@ -11,12 +11,9 @@ use real public-domain photos only, never AI-generated bodies. No suicide-locati
 
 SHORT FORMAT FIRST (owner 2026-12-18): re-cut these into 8-13 s shorts from their existing assets before new topics
 (README rules 17-23; spec id = <topic>_short):
-- villisca_axe_short — 8 killed in one house; every mirror covered (assets/villisca, assets/villisca_ai)
-- sedlec_short / capuchin_short — bone chandelier, walls of skeletons, best-performing theme (assets/sedlec, assets/crypt)
 - bootes_void_short — a hole in space with almost no galaxies (assets/bootes_void)
-- waverly_hills_short — the "body chute" tunnel of a TB hospital (assets/waverly_hills)
+- waverly_hills_short — the "body chute" tunnel of a TB hospital (assets/waverly_hills; its real photos are blurred-copy composites, rule 18 needs larger files first)
 - joseph_merrick_short — respectful, real public-domain photos only (assets/joseph_merrick)
-- catacombs_short — lost man found 11 years later under Paris (assets/catacombs_paris)
 
 Next topics (use in this order):
 11. poveglia — plague island off Venice, entry banned (forbidden_places)

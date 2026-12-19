@@ -1,0 +1,46 @@
+{
+  "id": "catacombs_short",
+  "hook": "Lost with one candle",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "A man went into these tunnels with one candle.",
+    "His body was found eleven years later, near an exit.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/catacombs_paris/ai_candle.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/catacombs/00.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/catacombs_paris/ai_empty.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/catacombs/03.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/catacombs/03.jpg",
+      "pan": "out",
+      "s": 2,
+      "crop": [
+        0.1,
+        0.3,
+        0.9,
+        0.85
+      ]
+    }
+  ]
+}

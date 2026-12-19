@@ -1,0 +1,45 @@
+{
+  "id": "villisca_axe_short",
+  "hook": "Every mirror covered",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "The killer covered every mirror in the house.",
+    "Eight people died there in 1912, and nobody was ever convicted.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/villisca_ai/vil_mirror.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/villisca_ai/vil_house_night.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/villisca/old_axes.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/villisca_ai/vil_attic.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/villisca_ai/vil_graves.jpg",
+      "pan": "out",
+      "s": 1
+    },
+    {
+      "path": "assets/villisca_ai/vil_house_night.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

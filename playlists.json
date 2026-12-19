@@ -42,6 +42,10 @@
     "dolls_short": "forbidden_places",
     "mutter_short": "dark_history",
     "beelitz_short": "forbidden_places",
-    "roopkund_short": "unsolved_mysteries"
+    "roopkund_short": "unsolved_mysteries",
+    "villisca_axe_short": "unsolved_mysteries",
+    "sedlec_short": "forbidden_places",
+    "catacombs_short": "dark_history",
+    "capuchin_short": "forbidden_places"
   }
 }

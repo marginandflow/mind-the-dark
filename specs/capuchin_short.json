@@ -1,0 +1,46 @@
+{
+  "id": "capuchin_short",
+  "hook": "Walls of dead monks",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "These walls are made from thirty-seven hundred friars.",
+    "A sign here warns: what you are now, we once were.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/crypt/01.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/crypt/00.jpg",
+      "pan": "right",
+      "s": 0
+    },
+    {
+      "path": "assets/crypt/01.jpg",
+      "pan": "in",
+      "s": 1,
+      "crop": [
+        0.3,
+        0.35,
+        0.75,
+        1.0
+      ]
+    },
+    {
+      "path": "assets/crypt/02.jpeg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/crypt/01.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}
