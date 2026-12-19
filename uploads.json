@@ -176,12 +176,18 @@
         "id": "pripyat_hospital",
         "vidiq_post_id": "4be2ca6e-a747-40fa-9533-2dc37776d5e6",
         "publish_at": "2026-12-17T22:00:00Z",
-        "status": "reconciliationRequired 2026-12-18 (TikTok still processing; owner to check)"
+        "status": "failed: retriesExhausted, TikTok never published it (checked 2026-12-19)"
       },
       {
         "id": "catacombs_paris",
         "vidiq_post_id": "7eb4665e-139b-4968-ba29-e8192978c34e",
-        "publish_at": "2026-12-18T22:00:00Z"
+        "publish_at": "2026-12-18T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7720768220050754849"
+      },
+      {
+        "id": "catacombs_paris_2",
+        "vidiq_post_id": "bba8a90d-d6f2-4612-ab77-b9685ec35dd8",
+        "publish_at": "2026-12-19T22:00:00Z"
       }
     ],
     "skipped": [
