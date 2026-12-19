@@ -2,7 +2,7 @@
   "id": "dolls_short",
   "hook": "Who hung these dolls?",
   "hook_seconds": 2.2,
-  "voice": "af_heart",
+  "voice": "am_michael",
   "speed": 1.1,
   "say": {},
   "sentences": [

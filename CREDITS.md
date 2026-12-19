@@ -117,10 +117,15 @@
 | assets/beelitz_heilstatten/raw_corridor.jpg | Beelitz-Heilstätten 20261018 Chirurgie 12.jpg (full-screen, cropped) | NutzerAusBerlin | CC0 |
 | assets/beelitz_heilstatten/doorway_raw.jpg | Beelitz-Heilstätten 20261018 Chirurgie 32.jpg (full-screen, cropped) | NutzerAusBerlin | CC0 |
 | assets/beelitz_heilstatten/rubble_raw.jpg | Beelitz-Heilstätten 20261018 Chirurgie 84.jpg (full-screen, cropped) | NutzerAusBerlin | CC0 |
+| assets/roopkund/skeletons.jpg | Human Skeletons in Roopkund Lake.jpg (full-screen and close-up crops) | Schwiki | CC BY-SA 4.0 |
+| assets/roopkund/lake_summer.jpg | Roopkund Lake.jpg | Schwiki | CC BY-SA 4.0 |
+| assets/roopkund/frozen_lake.jpg | 22 A mysterious lake.jpg | Neha iitb | CC BY-SA 4.0 |
 
 ## AI image models
 - Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.
+- FLUX.2 klein 4B (Black Forest Labs, Apache-2.0), from 2026-12-19 (`pipeline/gen_images_flux.py`): assets/roopkund/ai_*.jpg. The 9B variant is non-commercial and not used.
 - SD-Turbo (Stability AI) for the older `ai_*` images. On 2026-12-15 the SD-Turbo images of the queued videos (catacombs_paris, hinterkaifeck_ai, dancing_plague, zombie_fungus, sedlec_ai/sed_plague, taos_hum) were redrawn at 832x1248 with SDXL-Lightning img2img (strength 0.5) for sharper phone playback.
 
 ## Music
-- `assets/music/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.
+- `assets/music/unused/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.
+- `assets/music/bed_ace_01.mp3` (in use) and `assets/music/unused/bed_ace_02..03.mp3`: instrumental beds generated locally with ACE-Step 1.5 turbo (MIT), 2026-12-19 (`pipeline/gen_music.py`).

@@ -17,3 +17,7 @@ echo "ready: KOKORO_DIR=$KOKORO_DIR PY=$PY"
 # AI images (optional): separate venv with CPU torch + diffusers; SDXL fp16 parts + SDXL-Lightning UNet (~7 GB) download on first use
 [ -x "$BASE/sdv/bin/python" ] || { python3 -m venv "$BASE/sdv"; "$BASE/sdv/bin/pip" install -q --index-url https://download.pytorch.org/whl/cpu torch; "$BASE/sdv/bin/pip" install -q diffusers transformers accelerate safetensors; }
 export SDPY="$BASE/sdv/bin/python"
+# 2.5D motion + upscaling (pipeline/enhance.py, called by render.py): spandrel loads Real-ESRGAN; torchvision must come from the CPU index to match torch
+"$SDPY" -c "import spandrel, torchvision" 2>/dev/null || { "$BASE/sdv/bin/pip" install -q --index-url https://download.pytorch.org/whl/cpu torchvision; "$BASE/sdv/bin/pip" install -q spandrel; }
+mkdir -p "$BASE/models"
+[ -s "$BASE/models/RealESRGAN_x4plus.pth" ] || curl -sSL -o "$BASE/models/RealESRGAN_x4plus.pth" https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
