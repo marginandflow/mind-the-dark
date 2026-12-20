@@ -117,11 +117,19 @@
       "id": "dyatlov_short",
       "youtube_id": "-iZ87PyWrQQ",
       "publish_at": "2026-12-19T23:00:00Z"
+    },
+    {
+      "id": "hallstatt_short",
+      "youtube_id": "fYnpvYDKTcQ",
+      "publish_at": "2026-12-20T17:00:00Z"
+    },
+    {
+      "id": "dolls_short",
+      "youtube_id": "YUwPIRbb-6k",
+      "publish_at": "2026-12-20T23:00:00Z"
     }
   ],
   "queue": [
-    "hallstatt_short",
-    "dolls_short",
     "mutter_short",
     "beelitz_short",
     "villisca_axe_short",
@@ -191,7 +199,13 @@
       {
         "id": "catacombs_paris_2",
         "vidiq_post_id": "bba8a90d-d6f2-4612-ab77-b9685ec35dd8",
-        "publish_at": "2026-12-19T22:00:00Z"
+        "publish_at": "2026-12-19T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7721138834011868455"
+      },
+      {
+        "id": "hinterkaifeck",
+        "vidiq_post_id": "d153919c-c92d-48c5-9060-652e21b43521",
+        "publish_at": "2026-12-20T22:00:00Z"
       }
     ],
     "skipped": [
