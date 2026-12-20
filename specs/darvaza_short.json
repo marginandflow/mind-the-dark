@@ -1,0 +1,40 @@
+{
+  "id": "darvaza_short",
+  "hook": "Burning for 50 years",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "This crater has been burning for over fifty years.",
+    "Engineers reportedly lit it, expecting the gas to burn off in weeks.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/darvaza/02.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/darvaza/03.jpg",
+      "pan": "right",
+      "s": 0
+    },
+    {
+      "path": "assets/darvaza/ai_fire.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/darvaza/ai_drill.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/darvaza/01.jpg",
+      "pan": "in",
+      "s": 2
+    }
+  ]
+}

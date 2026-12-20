@@ -1,0 +1,45 @@
+{
+  "id": "pripyat_short",
+  "hook": "Still radioactive",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Chernobyl firefighters' clothes still lie in this basement.",
+    "They are so radioactive that visitors are banned from going down there.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/pripyat_hospital/ai_basement.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/pripyat/03.jpg",
+      "pan": "right",
+      "s": 0
+    },
+    {
+      "path": "assets/pripyat/02.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/pripyat/00.jpg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/pripyat/01.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/pripyat_hospital/ai_sign.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

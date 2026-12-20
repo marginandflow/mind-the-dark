@@ -1,0 +1,40 @@
+{
+  "id": "celeste_short",
+  "hook": "Ship with no crew",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "This ship was found drifting with nobody aboard.",
+    "Food, cargo and belongings were left behind, and the crew was never found.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/celeste/ai_ship2.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/celeste/00.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/celeste/ai_cabin.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/celeste/01.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/celeste/ai_ship.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

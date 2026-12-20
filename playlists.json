@@ -46,6 +46,10 @@
     "villisca_axe_short": "unsolved_mysteries",
     "sedlec_short": "forbidden_places",
     "catacombs_short": "dark_history",
-    "capuchin_short": "forbidden_places"
+    "capuchin_short": "forbidden_places",
+    "sentinel_short": "forbidden_places",
+    "darvaza_short": "forbidden_places",
+    "pripyat_short": "forbidden_places",
+    "celeste_short": "unsolved_mysteries"
   }
 }

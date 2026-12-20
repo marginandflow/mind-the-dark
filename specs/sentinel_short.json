@@ -1,0 +1,40 @@
+{
+  "id": "sentinel_short",
+  "hook": "Do not land here",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Visiting this island can get you killed.",
+    "The islanders shoot arrows at outsiders, and India bans anyone from going near.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/sentinel/02.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/sentinel/ai_jungle.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/sentinel/01.jpg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/sentinel/ai_boat.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/sentinel/02.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}
