@@ -127,11 +127,19 @@
       "id": "dolls_short",
       "youtube_id": "YUwPIRbb-6k",
       "publish_at": "2026-12-20T23:00:00Z"
+    },
+    {
+      "id": "mutter_short",
+      "youtube_id": "67teQjq_81I",
+      "publish_at": "2026-12-21T17:00:00Z"
+    },
+    {
+      "id": "beelitz_short",
+      "youtube_id": "pvzN6DA17gQ",
+      "publish_at": "2026-12-21T23:00:00Z"
     }
   ],
   "queue": [
-    "mutter_short",
-    "beelitz_short",
     "villisca_axe_short",
     "sedlec_short",
     "catacombs_short",
@@ -209,7 +217,13 @@
       {
         "id": "hinterkaifeck",
         "vidiq_post_id": "d153919c-c92d-48c5-9060-652e21b43521",
-        "publish_at": "2026-12-20T22:00:00Z"
+        "publish_at": "2026-12-20T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7721509852203224353"
+      },
+      {
+        "id": "dancing_plague",
+        "vidiq_post_id": "2096d3da-d1fd-4f20-bdf3-e023e14e8d1b",
+        "publish_at": "2026-12-21T22:00:00Z"
       }
     ],
     "skipped": [
