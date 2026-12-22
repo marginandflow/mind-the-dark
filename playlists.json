@@ -50,6 +50,10 @@
     "sentinel_short": "forbidden_places",
     "darvaza_short": "forbidden_places",
     "pripyat_short": "forbidden_places",
-    "celeste_short": "unsolved_mysteries"
+    "celeste_short": "unsolved_mysteries",
+    "dolls_caretaker_short": "forbidden_places",
+    "hinterkaifeck_short": "unsolved_mysteries",
+    "dancing_plague_short": "dark_history",
+    "bootes_void_short": "unsolved_mysteries"
   }
 }

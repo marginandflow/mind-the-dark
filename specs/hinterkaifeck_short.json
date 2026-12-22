@@ -1,0 +1,40 @@
+{
+  "id": "hinterkaifeck_short",
+  "hook": "Footprints in, none out",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Footprints led to this farm, but none led away.",
+    "Days later, all six people there were murdered, and nobody was caught.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/hinterkaifeck_ai/hk_footprints.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_attic.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_smoke.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/hinterkaifeck/01.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_forest.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

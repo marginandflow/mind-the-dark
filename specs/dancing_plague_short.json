@@ -1,0 +1,46 @@
+{
+  "id": "dancing_plague_short",
+  "hook": "They couldn't stop dancing",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "In 1518, hundreds of people danced and couldn't stop.",
+    "The city's cure was more music, and some dancers reportedly died.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/dancing_plague/01.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/dancing_plague/ai_street.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/dancing_plague/00.jpg",
+      "pan": "in",
+      "s": 1,
+      "crop": [
+        0.0,
+        0.3,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "assets/dancing_plague/ai_drum.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/dancing_plague/ai_shoe.jpg",
+      "pan": "in",
+      "s": 2
+    }
+  ]
+}

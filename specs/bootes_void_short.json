@@ -1,0 +1,47 @@
+{
+  "id": "bootes_void_short",
+  "hook": "A hole in space",
+  "hook_seconds": 2.2,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "Boötes": "bo-OH-teez"
+  },
+  "sentences": [
+    "There is a giant hole in the universe.",
+    "The Boötes Void spans 330 million light-years but holds about sixty galaxies.",
+    "Subscribe and follow for more."
+  ],
+  "images": [
+    {
+      "path": "assets/bootes_void/void_from_hubble.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/bootes_void/ai_void.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/bootes_void/ai_web.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/bootes_void/hubble_udf.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/bootes_void/ai_observatory.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/bootes_void/ai_lonely.jpg",
+      "pan": "out",
+      "s": 2
+    }
+  ]
+}

@@ -11,7 +11,6 @@ use real public-domain photos only, never AI-generated bodies. No suicide-locati
 
 SHORT FORMAT FIRST (owner 2026-12-18): re-cut these into 8-13 s shorts from their existing assets before new topics
 (README rules 17-23; spec id = <topic>_short):
-- bootes_void_short — a hole in space with almost no galaxies (assets/bootes_void)
 - waverly_hills_short — the "body chute" tunnel of a TB hospital (assets/waverly_hills; its real photos are blurred-copy composites, rule 18 needs larger files first)
 - joseph_merrick_short — respectful, real public-domain photos only (assets/joseph_merrick)
 
