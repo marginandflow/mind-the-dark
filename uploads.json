@@ -159,7 +159,9 @@
       "publish_at": "2026-12-23T23:00:00Z"
     }
   ],
-  "queue": [],
+  "queue": [
+    "dolls_caretaker_story"
+  ],
   "reserve_short": [
     "celeste_short",
     "sentinel_short",
