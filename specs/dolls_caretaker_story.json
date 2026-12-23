@@ -34,24 +34,47 @@
       "s": 1
     },
     {
-      "path": "assets/dolls_caretaker_story/ai_float.jpg",
-      "pan": "in",
-      "s": 2
-    },
-    {
       "path": "assets/island_of_dolls/ai_canoe.jpg",
       "pan": "in",
       "s": 2
     },
     {
-      "path": "assets/dolls_caretaker_story/ai_hang.jpg",
+      "path": "assets/dolls_caretaker_story/ai_float.jpg",
       "pan": "in",
-      "s": 3
+      "s": 2
     },
     {
-      "path": "assets/dolls_caretaker_story/ai_trash.jpg",
+      "path": "assets/island_of_dolls/raw_trees.jpg",
       "pan": "in",
-      "s": 4
+      "s": 3,
+      "crop": [
+        0.52,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "assets/island_of_dolls/raw_head.jpg",
+      "pan": "in",
+      "s": 4,
+      "crop": [
+        0.42,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "assets/island_of_dolls/raw_trees.jpg",
+      "pan": "right",
+      "s": 4,
+      "crop": [
+        0,
+        0,
+        0.75,
+        1
+      ]
     },
     {
       "path": "assets/dolls_caretaker_story/ai_trade.jpg",
@@ -59,13 +82,8 @@
       "s": 4
     },
     {
-      "path": "assets/island_of_dolls/raw_trees.jpg",
-      "pan": "right",
-      "s": 4
-    },
-    {
       "path": "assets/island_of_dolls/raw_wall.jpg",
-      "pan": "in",
+      "pan": "right",
       "s": 5
     },
     {
@@ -84,36 +102,48 @@
       "s": 6
     },
     {
-      "path": "assets/dolls_caretaker_story/ai_float.jpg",
+      "path": "assets/dolls_caretaker_story/ai_boat.jpg",
       "pan": "out",
       "s": 7,
       "crop": [
         0.1,
-        0.1,
-        0.8,
-        0.8
+        0.35,
+        0.9,
+        1
       ]
     },
     {
-      "path": "assets/island_of_dolls/raw_head.jpg",
-      "pan": "in",
-      "s": 8
+      "path": "assets/island_of_dolls/raw_moss.jpg",
+      "pan": "left",
+      "s": 8,
+      "crop": [
+        0,
+        0,
+        0.55,
+        1
+      ]
     },
     {
-      "path": "assets/island_of_dolls/raw_trees.jpg",
+      "path": "assets/island_of_dolls/raw_wall.jpg",
       "pan": "in",
       "s": 9,
       "crop": [
-        0.0,
-        0.0,
-        0.45,
-        1.0
+        0.3,
+        0.35,
+        0.68,
+        1
       ]
     },
     {
-      "path": "assets/dolls_caretaker_story/ai_newdoll.jpg",
-      "pan": "in",
-      "s": 9
+      "path": "assets/dolls_caretaker_story/ai_book.jpg",
+      "pan": "out",
+      "s": 9,
+      "crop": [
+        0.05,
+        0.38,
+        1,
+        1
+      ]
     }
   ]
 }

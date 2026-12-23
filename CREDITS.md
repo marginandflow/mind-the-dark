@@ -121,6 +121,7 @@
 | assets/roopkund/lake_summer.jpg | Roopkund Lake.jpg | Schwiki | CC BY-SA 4.0 |
 | assets/roopkund/frozen_lake.jpg | 22 A mysterious lake.jpg | Neha iitb | CC BY-SA 4.0 |
 | assets/darvaza_story/ai_*.jpg | — | AI-generated (FLUX.2 klein 4B, local) | Disclosed in description |
+| assets/dolls_caretaker_story/ai_*.jpg | — | AI-generated (FLUX.2 klein 4B, local) | Disclosed in description |
 
 ## AI image models
 - Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.
