@@ -1,4 +1,4 @@
-// Usage: node render.cjs <workdir> [--t 1.2,3.4 | --mid] [--part i/n] ; writes <workdir>/frames/*.jpg
+// Usage: node render.cjs <workdir> [--t 1.2,3.4 | --mid] [--part i/n] ; writes <workdir>/frames/*.png
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const dir = path.resolve(process.argv[2]), arg = n => { const i = process.argv.indexOf(n); return i < 0 ? null : process.argv[i + 1] || true; }, FPS = 30;
 const mime = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.woff2': 'font/woff2' };
@@ -13,9 +13,9 @@ const mime = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'applica
   p.on('pageerror', e => { console.log('ERR', e.message); bad = 1; }); p.on('console', m => { if (m.type() === 'error') { console.log(m.text()); } });
   const base = `http://127.0.0.1:${srv.address().port}`; await p.goto(base + '/index.html'); await p.waitForFunction('window.ready', null, { timeout: 60000 });
   const tl = await p.evaluate('tl'); let jobs;
-  if (process.argv.includes('--mid')) jobs = tl.shots.map((s, i) => [s.t + (s.e - s.t) * .6, `mid_${String(i).padStart(2, '0')}.jpg`]);
-  else if (arg('--t')) jobs = arg('--t').split(',').map(t => [+t, `t_${t}.jpg`]);
-  else jobs = Array.from({ length: Math.ceil(tl.dur * FPS) }, (_, i) => [i / FPS, `f_${String(i).padStart(5, '0')}.jpg`]);
+  if (process.argv.includes('--mid')) jobs = tl.shots.map((s, i) => [s.t + (s.e - s.t) * .6, `mid_${String(i).padStart(2, '0')}.png`]);
+  else if (arg('--t')) jobs = arg('--t').split(',').map(t => [+t, `t_${t}.png`]);
+  else jobs = Array.from({ length: Math.ceil(tl.dur * FPS) }, (_, i) => [i / FPS, `f_${String(i).padStart(5, '0')}.png`]);
   if (arg('--part')) { const [i, n] = arg('--part').split('/').map(Number); const L = Math.ceil(jobs.length / n); jobs = jobs.slice(i * L, (i + 1) * L); }
   jobs = jobs.filter(j => !j[1].startsWith('f_') || !fs.existsSync(dir + '/frames/' + j[1]));
   const t0 = Date.now(); for (const [t, f] of jobs) if (!await p.evaluate(([t, u]) => frame(t, u), [t, base + '/' + f])) bad = 1;
