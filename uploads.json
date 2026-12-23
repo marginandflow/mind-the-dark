@@ -147,11 +147,19 @@
       "id": "sedlec_short",
       "youtube_id": "Qfp8RLG9Rck",
       "publish_at": "2026-12-22T23:00:00Z"
+    },
+    {
+      "id": "catacombs_short",
+      "youtube_id": "o7e3_PiycKc",
+      "publish_at": "2026-12-23T17:00:00Z"
+    },
+    {
+      "id": "capuchin_short",
+      "youtube_id": "QU6_MOkFSLg",
+      "publish_at": "2026-12-23T23:00:00Z"
     }
   ],
   "queue": [
-    "catacombs_short",
-    "capuchin_short",
     "celeste_short",
     "sentinel_short",
     "pripyat_short",
@@ -241,7 +249,13 @@
       {
         "id": "zombie_fungus",
         "vidiq_post_id": "1f828c09-a715-43b6-999e-15d32cb236ed",
-        "publish_at": "2026-12-22T22:00:00Z"
+        "publish_at": "2026-12-22T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7722252118735867175"
+      },
+      {
+        "id": "sedlec_ossuary",
+        "vidiq_post_id": "8c80b967-f32d-4bf6-b836-52d71fe0e7c0",
+        "publish_at": "2026-12-23T22:00:00Z"
       }
     ],
     "skipped": [
