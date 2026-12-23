@@ -120,6 +120,7 @@
 | assets/roopkund/skeletons.jpg | Human Skeletons in Roopkund Lake.jpg (full-screen and close-up crops) | Schwiki | CC BY-SA 4.0 |
 | assets/roopkund/lake_summer.jpg | Roopkund Lake.jpg | Schwiki | CC BY-SA 4.0 |
 | assets/roopkund/frozen_lake.jpg | 22 A mysterious lake.jpg | Neha iitb | CC BY-SA 4.0 |
+| assets/darvaza_story/ai_*.jpg | — | AI-generated (FLUX.2 klein 4B, local) | Disclosed in description |
 
 ## AI image models
 - Stable Diffusion XL base 1.0 (Stability AI, CreativeML Open RAIL++-M) with the SDXL-Lightning 4-step UNet (ByteDance, openrail++): commercial use allowed under the license use restrictions.
@@ -129,4 +130,3 @@
 ## Music
 - `assets/music/unused/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.
 - `assets/music/bed_ace_01.mp3` (in use) and `assets/music/unused/bed_ace_02..03.mp3`: instrumental beds generated locally with ACE-Step 1.5 turbo (MIT), 2026-12-19 (`pipeline/gen_music.py`).
-| assets/darvaza_story/ai_*.jpg | — | AI-generated (FLUX.2 klein 4B, local) | Disclosed in description |
