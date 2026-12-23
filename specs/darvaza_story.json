@@ -1,0 +1,120 @@
+{
+  "id": "darvaza_story",
+  "hook": "Door to Hell is dying",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "The Door to Hell is going out.",
+    "This crater in Turkmenistan has burned for decades, and nobody can prove who lit it.",
+    "The story goes that Soviet drillers hit gas, the ground collapsed, and they set it on fire.",
+    "They expected it to burn for weeks.",
+    "In 2013, one man climbed down inside. He called it a coliseum of fire.",
+    "Now, most of those flames are gone.",
+    "Old gas wells were reopened nearby, to pull the gas away.",
+    "But the crater was still leaking methane, and methane is invisible.",
+    "So the door isn't closing. It's just getting harder to see."
+  ],
+  "images": [
+    {
+      "path": "assets/darvaza/03.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/darvaza/01.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/darvaza/02.jpg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/darvaza_story/ai_archive.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/darvaza_story/ai_rig.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/darvaza_story/ai_match.jpg",
+      "pan": "down",
+      "s": 2
+    },
+    {
+      "path": "assets/darvaza/02.jpg",
+      "pan": "in",
+      "s": 3,
+      "crop": [
+        0.35,
+        0.0,
+        0.8,
+        1.0
+      ]
+    },
+    {
+      "path": "assets/darvaza_story/ai_descent.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/darvaza/03.jpg",
+      "pan": "left",
+      "s": 4,
+      "crop": [
+        0.0,
+        0.0,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "path": "assets/darvaza_story/ai_embers.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/darvaza_story/ai_well.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/darvaza_story/ai_well.jpg",
+      "pan": "up",
+      "s": 6,
+      "crop": [
+        0.2,
+        0.15,
+        0.85,
+        0.8
+      ]
+    },
+    {
+      "path": "assets/darvaza/01.jpg",
+      "pan": "left",
+      "s": 7
+    },
+    {
+      "path": "assets/darvaza_story/ai_embers.jpg",
+      "pan": "out",
+      "s": 7,
+      "crop": [
+        0.0,
+        0.35,
+        0.75,
+        1.0
+      ]
+    },
+    {
+      "path": "assets/darvaza_story/ai_embers.jpg",
+      "pan": "out",
+      "s": 8
+    }
+  ]
+}

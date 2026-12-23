@@ -62,3 +62,15 @@ Views fell with the 20-30 s slideshow format; the old 8-13 s Shorts held 100-250
 22. Spec ids end in `_short`; old long-format renders stay in the repo but are not queued.
 23. Weekly: compare views and engagedViews/views of short-format videos with the old format, and report it to the owner.
 24. ONE VOICE (owner, 2026-12-19): every Short uses `am_michael` (the Dyatlov winner), so the channel has one recognisable narrator. The A/B with `af_heart` (rule of 2026-12-18) is stopped; set `"voice": "am_michael"` in every spec.
+
+## Story format (owner, 2026-12-23): 10-video test
+
+Short-format videos stalled at 2-4 views, while growing small channels in the niche mostly tell longer stories. For the next 10 videos these rules replace the pace, length, script and CTA parts of rules 8, 11, 15, 16, 17, 19, 21 and 22, and the two uploads a day. Rule 0, the QUALITY RULE (9), 18, 20 and 24 still apply. Example: `specs/darvaza_story.json`.
+
+25. ONE video a day, at 23:00 UTC. Spec ids end in `_story`. Never upload a short-format video next to a story.
+26. Length 35-60 s at speed 1.1 (about 90-150 words). One true story with a question raised in the first sentence, 2-3 turns that change what the viewer believes, and the answer or twist at the very end.
+27. No spoken "Subscribe and follow". The last line closes the story and leads back into the first one. The description keeps the follow line.
+28. Write 5 different opening lines and 2 full drafts, pick the strongest, and cut every sentence that only gives background. Do not reuse the previous story's sentence structure.
+29. Check every claim against at least two sources, including whether it is still true today. Hedge what is disputed ("The story goes...").
+30. A new shot every 2-3 s. Use no picture more than twice, and the second time only with a clearly different crop. The last picture must match the last line. The first picture must leave the hook text readable.
+31. `reserve_short` in uploads.json is only for a day when no story is ready (rule 0). After 10 stories compare them with the older videos and report to the owner. If fewer than 3 of the 10 reach 500 views, propose a new topic or a new channel.
