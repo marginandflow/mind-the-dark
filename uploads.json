@@ -1,5 +1,5 @@
 {
-  "note": "Upload the next queued story daily at 23:00 UTC: ONE video per day, story format since 2026-12-24 (README rules 25-31). reserve_short is an emergency fallback only (rule 0).",
+  "note": "Upload the next queued story daily at 23:00 UTC: ONE video per day, story format since 2026-12-23 (README rules 25-31). reserve_short is an emergency fallback only (rule 0).",
   "uploaded": [
     {
       "id": "dyatlov",
@@ -154,14 +154,12 @@
       "publish_at": "2026-12-23T17:00:00Z"
     },
     {
-      "id": "capuchin_short",
-      "youtube_id": "QU6_MOkFSLg",
+      "id": "darvaza_story",
+      "youtube_id": "xjvbDcNNVME",
       "publish_at": "2026-12-23T23:00:00Z"
     }
   ],
-  "queue": [
-    "darvaza_story"
-  ],
+  "queue": [],
   "reserve_short": [
     "celeste_short",
     "sentinel_short",
@@ -302,6 +300,11 @@
     {
       "id": "darvaza_short",
       "note": "never uploaded; outdated claim (the fires are strongly reduced since 2025), replaced by darvaza_story"
+    },
+    {
+      "id": "capuchin_short",
+      "youtube_id": "QU6_MOkFSLg",
+      "note": "never public; replaced in the 2026-12-23 23:00Z slot by darvaza_story (owner). Private, parked at 2027-12-31; as an emergency fallback just set publish_at to the empty slot, no upload needed"
     }
   ],
   "long": [
