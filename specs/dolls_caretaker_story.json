@@ -1,0 +1,119 @@
+{
+  "id": "dolls_caretaker_story",
+  "hook": "Dolls for a dead girl",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Hundreds of dolls were hung here for one dead girl.",
+    "In the 1950s, Julián Santana lived alone on this island, in the canals of Mexico City.",
+    "He said a girl had drowned beside it, and then a doll came floating by.",
+    "He hung it in a tree, to calm her spirit.",
+    "One was not enough. For fifty years he pulled dolls from the trash, and even traded his vegetables for them.",
+    "But his own family didn't believe him, and no proof of the girl has ever been found.",
+    "Then, in 2001, his nephew found him dead in the water.",
+    "It was the same spot where he said she drowned.",
+    "Some say he drowned too. Others say it was his heart.",
+    "Strangers still bring new dolls, for a girl who may never have lived."
+  ],
+  "images": [
+    {
+      "path": "assets/island_of_dolls/raw_moss.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_hut.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/island_of_dolls/raw_canal.jpg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_float.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/island_of_dolls/ai_canoe.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_hang.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_trash.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_trade.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/island_of_dolls/raw_trees.jpg",
+      "pan": "right",
+      "s": 4
+    },
+    {
+      "path": "assets/island_of_dolls/raw_wall.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_book.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_boat.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_hat.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_float.jpg",
+      "pan": "out",
+      "s": 7,
+      "crop": [
+        0.1,
+        0.1,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "path": "assets/island_of_dolls/raw_head.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/island_of_dolls/raw_trees.jpg",
+      "pan": "in",
+      "s": 9,
+      "crop": [
+        0.0,
+        0.0,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "path": "assets/dolls_caretaker_story/ai_newdoll.jpg",
+      "pan": "in",
+      "s": 9
+    }
+  ]
+}
