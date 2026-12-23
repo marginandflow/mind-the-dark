@@ -9,10 +9,17 @@ murders (historical, solved or unsolved), strange obsessions, very creepy places
 bodily deformities/medical oddities. Treat real people with respect: no mockery; for deformities
 use real public-domain photos only, never AI-generated bodies. No suicide-location topics.
 
-SHORT FORMAT FIRST (owner 2026-12-18): re-cut these into 8-13 s shorts from their existing assets before new topics
-(README rules 17-23; spec id = <topic>_short):
-- waverly_hills_short — the "body chute" tunnel of a TB hospital (assets/waverly_hills; its real photos are blurred-copy composites, rule 18 needs larger files first)
-- joseph_merrick_short — respectful, real public-domain photos only (assets/joseph_merrick)
+STORIES FIRST (owner 2026-12-23, README rules 25-31; spec id = <topic>_story). Retell these from existing assets plus new
+AI scenes. The angle is a starting point: fact-check it first.
+1. dolls_caretaker - the man who hung dolls for a drowned girl, and how he died (our best recent topic)
+2. hinterkaifeck - footprints that led in and never out
+3. carl_tanzler - the man who kept a body for seven years
+4. sentinel - why the island attacks outsiders: what happened there in 1880
+5. celeste - what was missing from the ship: the lifeboat
+6. villisca_axe - the covered mirrors and the trials that failed
+7. catacombs - the man lost under Paris and how he was identified
+8. roopkund - the lake whose skeletons are centuries apart
+9. joseph_merrick - respectful, real public-domain photos only
 
 Next topics (use in this order):
 11. poveglia — plague island off Venice, entry banned (forbidden_places)

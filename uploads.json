@@ -1,5 +1,5 @@
 {
-  "note": "Upload the next 2 queued ids daily: 17:00 and 23:00 UTC. Short format only since 2026-12-18 (README rules 17-23).",
+  "note": "Upload the next queued story daily at 23:00 UTC: ONE video per day, story format since 2026-12-24 (README rules 25-31). reserve_short is an emergency fallback only (rule 0).",
   "uploaded": [
     {
       "id": "dyatlov",
@@ -160,10 +160,12 @@
     }
   ],
   "queue": [
+    "darvaza_story"
+  ],
+  "reserve_short": [
     "celeste_short",
     "sentinel_short",
     "pripyat_short",
-    "darvaza_short",
     "hinterkaifeck_short",
     "dolls_caretaker_short",
     "dancing_plague_short",
@@ -296,6 +298,10 @@
       "id": "villisca_axe",
       "youtube_id": "2t3flfXe52k",
       "note": "old long format Part 1, replaced by short format (owner 2026-12-18); private, moved to 2027-12-31; owner can delete"
+    },
+    {
+      "id": "darvaza_short",
+      "note": "never uploaded; outdated claim (the fires are strongly reduced since 2025), replaced by darvaza_story"
     }
   ],
   "long": [
