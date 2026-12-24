@@ -1,0 +1,149 @@
+{
+  "id": "carl_tanzler_story",
+  "hook": "He danced with a dead woman",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "People say he danced at his window with a woman who had been dead for years.",
+    "Her name was Elena Hoyos. Tuberculosis killed her in Key West at twenty-two.",
+    "Carl Tanzler worked at the hospital, and swore he loved her. Nothing shows she loved him back.",
+    "He paid for her tomb, and visited almost every night.",
+    "In 1933, he took her body home on a toy wagon.",
+    "He tied her bones with wire, gave her glass eyes, and rebuilt her skin with silk and wax.",
+    "Seven years later, her sister heard the rumors and went to his house.",
+    "He was arrested, but it was too late to punish him. The time limit had run out.",
+    "Thousands came to see her body, and much of the public felt sorry for him.",
+    "She was buried again, in secret, with no name on the grave.",
+    "So he made another one. He died in 1952, still living with a life-size copy of her."
+  ],
+  "images": [
+    {
+      "path": "assets/carl_tanzler_story/ai_silhouette.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/carl_tanzler/elena.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_xray.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/carl_tanzler/tanzler_portrait.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/carl_tanzler/elena.jpg",
+      "pan": "out",
+      "s": 2,
+      "crop": [
+        0.1,
+        0.2,
+        0.75,
+        0.8
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler/tomb.jpg",
+      "pan": "right",
+      "s": 3,
+      "crop": [
+        0,
+        0.222,
+        1,
+        0.778
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler/ai_wagon.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_bench.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_eyes.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/carl_tanzler/lab.jpg",
+      "pan": "in",
+      "s": 5,
+      "crop": [
+        0.1,
+        0.12,
+        0.89,
+        0.88
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_window.jpg",
+      "pan": "in",
+      "s": 6,
+      "crop": [
+        0.15,
+        0.25,
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler/tanzler_car.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_cell.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/carl_tanzler/attorney.jpg",
+      "pan": "right",
+      "s": 8,
+      "crop": [
+        0.03,
+        0.306,
+        0.97,
+        0.695
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler/building.jpg",
+      "pan": "in",
+      "s": 8,
+      "crop": [
+        0.12,
+        0.336,
+        0.95,
+        0.957
+      ]
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_grave.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_mask.jpg",
+      "pan": "in",
+      "s": 10
+    },
+    {
+      "path": "assets/carl_tanzler_story/ai_effigy.jpg",
+      "pan": "in",
+      "s": 10
+    }
+  ]
+}
