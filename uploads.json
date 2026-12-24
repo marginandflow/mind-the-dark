@@ -164,7 +164,9 @@
       "publish_at": "2026-12-24T23:00:00Z"
     }
   ],
-  "queue": [],
+  "queue": [
+    "hinterkaifeck_story"
+  ],
   "reserve_short": [
     "celeste_short",
     "sentinel_short",

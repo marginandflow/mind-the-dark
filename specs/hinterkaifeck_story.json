@@ -1,0 +1,154 @@
+{
+  "id": "hinterkaifeck_story",
+  "hook": "The killer stayed for days",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Smoke rose from this farmhouse for days, while everyone inside was dead.",
+    "It was 1922, in Bavaria. The farmer had found footprints in the snow, coming from the forest to his house.",
+    "None led away.",
+    "At night he heard steps in the attic. He searched it, and found nobody.",
+    "He told his neighbors, but he never went to the police.",
+    "Then a new maid arrived. She was dead that same night.",
+    "Six people were killed. Four in the barn, and two in the house.",
+    "But someone stayed. The cows were fed, the bread was eaten, and the stove was lit.",
+    "Four days later, neighbors found the bodies. The killer was gone, and was never caught.",
+    "The next year, the farm was torn down, and the murder weapon turned up.",
+    "It was under the attic floor, right where he had heard the steps."
+  ],
+  "images": [
+    {
+      "path": "assets/hinterkaifeck_story/ai_smoke.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/hinterkaifeck/00.jpg",
+      "pan": "right",
+      "s": 1
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_forest.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_tracks.jpg",
+      "pan": "down",
+      "s": 1
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_tracks.jpg",
+      "pan": "out",
+      "s": 2,
+      "crop": [
+        0.1,
+        0.35,
+        0.9,
+        1
+      ]
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_hatch.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_attic.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/hinterkaifeck/00.jpg",
+      "pan": "in",
+      "s": 4,
+      "crop": [
+        0.3,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_suitcase.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_barn.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/hinterkaifeck/01.jpg",
+      "pan": "down",
+      "s": 6
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_cow.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_table.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_stove.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_smoke.jpg",
+      "pan": "out",
+      "s": 8,
+      "crop": [
+        0,
+        0.35,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "assets/hinterkaifeck/01.jpg",
+      "pan": "in",
+      "s": 8,
+      "crop": [
+        0,
+        0.02,
+        1,
+        0.45
+      ]
+    },
+    {
+      "path": "assets/hinterkaifeck_ai/hk_attic.jpg",
+      "pan": "up",
+      "s": 9,
+      "crop": [
+        0.05,
+        0,
+        0.95,
+        0.7
+      ]
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_mattock.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/hinterkaifeck_story/ai_mattock.jpg",
+      "pan": "out",
+      "s": 10,
+      "crop": [
+        0.1,
+        0.3,
+        0.95,
+        1
+      ]
+    }
+  ]
+}

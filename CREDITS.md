@@ -50,6 +50,7 @@
 | assets/sedlec/05.jpg | SedlecInitials.JPG | Wilson44691 | Public domain |
 | assets/hinterkaifeck/00.jpg | Hinterkaifeck-Hof.jpg | Andreas Biegleder (1922) | Public domain |
 | assets/hinterkaifeck/01.jpg | Hinterkaifeck Inschrift.jpg | Christian Greller | CC BY 2.0 |
+| assets/{hinterkaifeck_story,carl_tanzler_story}/ai_*.jpg | — | AI-generated (FLUX.2 klein 4B, local; ear tag painted out in hinterkaifeck_story/ai_cow) | Disclosed in description |
 | assets/{sedlec_ai,hinterkaifeck_ai}/*.jpg | — | AI-generated (SD-Turbo, local) | Disclosed in description |
 | assets/villisca/old_axes.jpg | Old axes (WordPress Photo Directory, wordpress.org/photos/photo/84363fd9ae; cropped, darkened) | Javier Casares | CC0 1.0 |
 | assets/carl_tanzler/tanzler_portrait.jpg | Carl Tanzler (1940).jpg | Florida Keys--Public Libraries | CC BY 2.0 |
