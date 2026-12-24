@@ -157,11 +157,14 @@
       "id": "darvaza_story",
       "youtube_id": "xjvbDcNNVME",
       "publish_at": "2026-12-23T23:00:00Z"
+    },
+    {
+      "id": "dolls_caretaker_story",
+      "youtube_id": "3pieUiQtZTE",
+      "publish_at": "2026-12-24T23:00:00Z"
     }
   ],
-  "queue": [
-    "dolls_caretaker_story"
-  ],
+  "queue": [],
   "reserve_short": [
     "celeste_short",
     "sentinel_short",
@@ -257,7 +260,8 @@
       {
         "id": "sedlec_ossuary",
         "vidiq_post_id": "8c80b967-f32d-4bf6-b836-52d71fe0e7c0",
-        "publish_at": "2026-12-23T22:00:00Z"
+        "publish_at": "2026-12-23T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7722623240501284135"
       }
     ],
     "skipped": [
