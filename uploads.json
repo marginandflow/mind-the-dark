@@ -170,7 +170,9 @@
     }
   ],
   "queue": [
-    "carl_tanzler_story"
+    "carl_tanzler_story",
+    "sentinel_story",
+    "celeste_story"
   ],
   "reserve_short": [
     "celeste_short",

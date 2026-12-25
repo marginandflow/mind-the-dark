@@ -1,0 +1,153 @@
+{
+  "id": "sentinel_story",
+  "hook": "This island shoots first",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "The people of this island shoot arrows at strangers. One old story may explain why.",
+    "This is North Sentinel, in the Indian Ocean. In 1880, a British officer came ashore with a search party.",
+    "He found paths and small villages, but every one was empty.",
+    "After several days, his men caught an old couple and four children. He took all six away.",
+    "In Port Blair, they fell sick fast. The old man and his wife died.",
+    "So he sent the children home, with a pile of gifts.",
+    "Nobody knows what sickness they carried back with them.",
+    "The officer admitted the trip had only made the islanders more afraid of all outsiders.",
+    "In 2018, an American went there alone. He was killed.",
+    "Today, it is illegal to go near the island.",
+    "Nobody can prove that 1880 is the reason. But six people left with strangers, and only four came back."
+  ],
+  "images": [
+    {
+      "path": "assets/sentinel_story/ai_arrows.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/sentinel/01.jpg",
+      "pan": "in",
+      "s": 0,
+      "crop": [
+        0.24,
+        0.4,
+        0.6,
+        0.9
+      ]
+    },
+    {
+      "path": "assets/sentinel/00.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/sentinel_story/ai_ship.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/sentinel_story/ai_rowboat.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/sentinel_story/ai_path.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/sentinel_story/ai_hut.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/sentinel_story/ai_lantern.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/sentinel_story/ai_rowboat.jpg",
+      "pan": "out",
+      "s": 3,
+      "crop": [
+        0.15,
+        0.35,
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "path": "assets/sentinel_story/ai_bed.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/sentinel_story/ai_mounds.jpg",
+      "pan": "right",
+      "s": 4
+    },
+    {
+      "path": "assets/sentinel_story/ai_gifts.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/sentinel_story/ai_shore.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/sentinel_story/ai_journal.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/sentinel/02.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/sentinel_story/ai_kayak.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/sentinel_story/ai_arrows.jpg",
+      "pan": "out",
+      "s": 8,
+      "crop": [
+        0.15,
+        0.35,
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "path": "assets/sentinel_story/ai_patrol.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/sentinel_story/ai_path.jpg",
+      "pan": "out",
+      "s": 10,
+      "crop": [
+        0.2,
+        0.35,
+        0.9,
+        1
+      ]
+    },
+    {
+      "path": "assets/sentinel_story/ai_shore.jpg",
+      "pan": "out",
+      "s": 10,
+      "crop": [
+        0.15,
+        0.35,
+        0.85,
+        0.95
+      ]
+    }
+  ]
+}

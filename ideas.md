@@ -11,8 +11,6 @@ use real public-domain photos only, never AI-generated bodies. No suicide-locati
 
 STORIES FIRST (owner 2026-12-23, README rules 25-31; spec id = <topic>_story). Retell these from existing assets plus new
 AI scenes. The angle is a starting point: fact-check it first.
-4. sentinel - why the island attacks outsiders: what happened there in 1880
-5. celeste - what was missing from the ship: the lifeboat
 6. villisca_axe - the covered mirrors and the trials that failed
 7. catacombs - the man lost under Paris and how he was identified
 8. roopkund - the lake whose skeletons are centuries apart
