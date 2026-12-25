@@ -3,20 +3,20 @@
 <canvas id=out width=1080 height=1920></canvas>
 <script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type=module>
-import * as T from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'; import { build, show } from './show.js';
+import * as T from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'; import { build, show } from './show.js'; import * as ep from '/out/shots.js';
 await Promise.all([document.fonts.load('900 40px Rubik'), document.fonts.load('700 40px Rubik')]);
-const tl = await (await fetch('/out/timeline.json')).json(), out = document.getElementById('out'), g = out.getContext('2d');
-const r = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(1080, 1920); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFShadowMap; r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = 1.02;
-const scene = new T.Scene(), cam = new T.PerspectiveCamera(40, 9 / 16, .1, 200); scene.environment = new T.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; scene.environmentIntensity = .28; build(scene);
+const tl = await (await fetch('/out/timeline.json')).json(), out = document.getElementById('out'), g = out.getContext('2d'), SS = 2; g.imageSmoothingQuality = 'high'; // 3D is drawn at 2160x3840 and averaged down to 1080x1920: clean edges
+const r = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(1080 * SS, 1920 * SS); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFShadowMap; r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = 1.02;
+const scene = new T.Scene(), cam = new T.PerspectiveCamera(40, 9 / 16, .1, 200); scene.environment = new T.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; scene.environmentIntensity = .28; build(scene, ep);
 function caption(t, y) {
   const i = tl.words.findLastIndex(w => t >= w.t - .02); if (i < 0) return; const w = tl.words[i]; if (t > w.e + .45) return;
   const k = Math.min(1, (t - w.t + .03) / .09), s = .72 + .28 * k + .1 * Math.sin(k * Math.PI); let f = w.hi ? 128 : 108; g.font = `900 ${f}px Rubik`; const mw = g.measureText(w.w).width; if (mw > 960) f *= 960 / mw;
   g.save(); g.translate(540, y); g.scale(s, s); g.font = `900 ${f}px Rubik`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 18; g.shadowOffsetY = 8; g.strokeStyle = '#0b0b0f'; g.lineWidth = 24; g.strokeText(w.w, 0, 0); g.shadowColor = 'transparent'; g.fillStyle = w.hi ? '#ffe11a' : '#fff'; g.fillText(w.w, 0, 0); g.restore();
 }
-const q = (a, b) => new Promise(z => out.toBlob(async x => z(b ? x : (await fetch(a, { method: 'POST', body: x })).ok), 'image/jpeg', .93));
+const q = (a, b) => new Promise(z => out.toBlob(async x => z(b ? x : (await fetch(a, { method: 'POST', body: x })).ok), 'image/png'));
 window.frame = async (t, url) => {
-  const s = tl.shots.findLast(s => t >= s.t - 1e-6) || tl.shots[0], c = show(s.name, (t - s.t) / (s.e - s.t), t - s.t, t);
-  cam.position.set(...c.p); cam.fov = c.f; cam.up.set(0, 1, 0); cam.lookAt(...c.l); cam.rotateZ(c.roll || 0); cam.updateProjectionMatrix(); r.render(scene, cam); g.drawImage(r.domElement, 0, 0); caption(t, s.name === 'bill' ? 1640 : 1180); return q(url);
+  const s = tl.shots.findLast(s => t >= s.t - 1e-6) || tl.shots[0], c = show(ep, s.name, (t - s.t) / (s.e - s.t), t - s.t, t);
+  cam.position.set(...c.p); cam.fov = c.f; cam.up.set(0, 1, 0); cam.lookAt(...c.l); cam.rotateZ(c.roll || 0); cam.updateProjectionMatrix(); r.render(scene, cam); g.drawImage(r.domElement, 0, 0, 1080, 1920); caption(t, c.capY || 1180); return q(url);
 };
 window.tl = tl; window.ready = 1;
 </script>
