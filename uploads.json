@@ -167,10 +167,14 @@
       "id": "hinterkaifeck_story",
       "youtube_id": "rqUnhESfTbU",
       "publish_at": "2026-12-25T23:00:00Z"
+    },
+    {
+      "id": "carl_tanzler_story",
+      "youtube_id": "c4915hnClco",
+      "publish_at": "2026-12-26T23:00:00Z"
     }
   ],
   "queue": [
-    "carl_tanzler_story",
     "sentinel_story",
     "celeste_story"
   ],
@@ -281,7 +285,13 @@
       {
         "id": "dolls_caretaker_story",
         "vidiq_post_id": "dcf6ca79-e97f-4017-bb43-58323e77fa6c",
-        "publish_at": "2026-12-25T22:00:00Z"
+        "publish_at": "2026-12-25T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7723365309930917153"
+      },
+      {
+        "id": "hinterkaifeck_story",
+        "vidiq_post_id": "d483791e-66b1-4925-bb94-0bcabd7b2d69",
+        "publish_at": "2026-12-26T22:00:00Z"
       }
     ],
     "skipped": [
