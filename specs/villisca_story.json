@@ -1,0 +1,152 @@
+{
+  "id": "villisca_story",
+  "hook": "Every mirror was covered",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {},
+  "sentences": [
+    "Before leaving this house, the killer covered every mirror.",
+    "It was June 1912, in the small town of Villisca, Iowa.",
+    "A couple, their four children, and two young guests came home from church and went to bed.",
+    "By morning, all eight were dead. The axe belonged to the father.",
+    "Near it lay a slab of raw bacon. No one has ever explained why.",
+    "In the attic, there were two cigarette butts. Maybe someone had waited up there until everyone slept.",
+    "Then the town walked in. Crowds went through the crime scene, and some people took souvenirs.",
+    "Five years later, a traveling preacher signed a confession.",
+    "He had been in town that night, and left on an early train.",
+    "But then he took it back. One jury could not agree, and the next one let him go.",
+    "No one was ever convicted.",
+    "And today, you can pay to spend the night in that house."
+  ],
+  "images": [
+    {
+      "path": "assets/villisca_story/ai_sheet.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/villisca_story/ai_blanket.jpg",
+      "pan": "up",
+      "s": 0
+    },
+    {
+      "path": "assets/villisca_story/ai_house.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/villisca_story/ai_church.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/villisca_story/ai_pews.jpg",
+      "pan": "right",
+      "s": 2
+    },
+    {
+      "path": "assets/villisca_story/ai_beds.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/villisca_story/ai_night.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/villisca_story/ai_axe.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/villisca/old_axes.jpg",
+      "pan": "down",
+      "s": 4
+    },
+    {
+      "path": "assets/villisca_story/ai_bacon.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/villisca_story/ai_butts.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/villisca_story/ai_attic.jpg",
+      "pan": "out",
+      "s": 5
+    },
+    {
+      "path": "assets/villisca_story/ai_door.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/villisca_story/ai_blanket.jpg",
+      "pan": "in",
+      "s": 6,
+      "crop": [
+        0.05,
+        0.45,
+        0.75,
+        0.95
+      ]
+    },
+    {
+      "path": "assets/villisca_story/ai_chair.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/villisca_story/ai_pen.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/villisca_story/ai_station.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/villisca_story/ai_court.jpg",
+      "pan": "left",
+      "s": 9
+    },
+    {
+      "path": "assets/villisca_story/ai_church.jpg",
+      "pan": "up",
+      "s": 9,
+      "crop": [
+        0.2,
+        0.02,
+        0.8,
+        0.5
+      ]
+    },
+    {
+      "path": "assets/villisca_ai/vil_graves.jpg",
+      "pan": "in",
+      "s": 10
+    },
+    {
+      "path": "assets/villisca_story/ai_night.jpg",
+      "pan": "out",
+      "s": 11,
+      "crop": [
+        0.1,
+        0.25,
+        0.95,
+        0.75
+      ]
+    },
+    {
+      "path": "assets/villisca_story/ai_guestbed.jpg",
+      "pan": "in",
+      "s": 11
+    }
+  ]
+}
