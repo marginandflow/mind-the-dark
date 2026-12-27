@@ -13,6 +13,14 @@ MODEL = "black-forest-labs/FLUX.2-klein-4B"
 STYLE = " Cinematic photograph, 35mm film, dark moody lighting, film grain, highly detailed, sharp focus."
 W, H = 768, 1344
 
+def float32_compute(pipe):
+    """Without AMX, bf16 math is about 6x slower than float32: keep the weights in bf16 (RAM), compute in float32."""
+    if "amx_bf16" in open("/proc/cpuinfo").read(): return
+    pipe.transformer.enable_layerwise_casting(storage_dtype=torch.bfloat16, compute_dtype=torch.float32)
+    for m in pipe.transformer.modules():
+        if not list(m.children()) and not hasattr(m, "_diffusers_hook"): m.float()
+    pipe.vae.float()
+
 def main(out, prompts, n=4, n_people=8):
     torch.set_num_threads(os.cpu_count())
     people = set(prompts.pop("_people", []))
@@ -25,13 +33,14 @@ def main(out, prompts, n=4, n_people=8):
         emb = {k: pipe.encode_prompt(prompt=p + STYLE)[0] for k, p in todo.items()}
     del pipe; gc.collect()
     pipe = Flux2KleinPipeline.from_pretrained(MODEL, text_encoder=None, tokenizer=None, torch_dtype=torch.bfloat16)
+    float32_compute(pipe)
     for name, e in emb.items():
         for seed in range(1, (n_people if name in people else n) + 1):
             f = f"{out}/{name}_{seed}.png"
             if os.path.exists(f): continue
             t = time.time()
             with torch.inference_mode():
-                im = pipe(prompt_embeds=e, num_inference_steps=4, guidance_scale=1.0, width=W, height=H,
+                im = pipe(prompt_embeds=e.to(pipe.transformer.dtype), num_inference_steps=4, guidance_scale=1.0, width=W, height=H,
                           generator=torch.Generator().manual_seed(seed)).images[0]
             im.save(f); print(f, f"{time.time() - t:.0f}s", flush=True)
     print("DONE", flush=True)

@@ -1,0 +1,188 @@
+{
+  "id": "catacombs_story",
+  "hook": "He never got out",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "Philibert": "Feely-bear",
+    "Aspairt": "Ahs-pair"
+  },
+  "sentences": [
+    "This grave is deep under Paris. The man inside never found the way out.",
+    "It was November 1793, in the middle of the French Revolution.",
+    "Philibert Aspairt was a hospital doorkeeper, and the courtyard had a staircase to the old quarries below.",
+    "One day, he went down.",
+    "Nobody knows why. Some say he was looking for hidden liquor.",
+    "Down there were miles of dark tunnels, and the story goes that his light went out.",
+    "He was not found for eleven years.",
+    "By then, his hospital keys told people who he was.",
+    "How he died is unknown. But they say he was only steps from a staircase.",
+    "They buried him right there, and put up this stone.",
+    "That part of the tunnels is closed today. But people still sneak in, and meet at his grave.",
+    "For eleven years, nobody could find him. Now, almost everyone down there knows where he is."
+  ],
+  "images": [
+    {
+      "path": "assets/catacombs_paris/aspairt_stele.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/catacombs_story/ai_fork.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/catacombs_story/ai_paris.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/catacombs_story/ai_paris_dome.jpg",
+      "pan": "up",
+      "s": 1
+    },
+    {
+      "path": "assets/catacombs_story/ai_court.jpg",
+      "pan": "right",
+      "s": 2
+    },
+    {
+      "path": "assets/catacombs_story/ai_key_wall.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/catacombs/00.jpg",
+      "pan": "down",
+      "s": 2,
+      "crop": [
+        0.25,
+        0.1,
+        0.95,
+        1
+      ]
+    },
+    {
+      "path": "assets/catacombs_story/ai_passage.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/catacombs_story/ai_candle.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/catacombs_story/ai_barrels.jpg",
+      "pan": "right",
+      "s": 4
+    },
+    {
+      "path": "assets/catacombs_story/ai_pillar.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/catacombs_story/ai_candle.jpg",
+      "pan": "in",
+      "s": 5,
+      "crop": [
+        0.3,
+        0.35,
+        0.75,
+        0.85
+      ]
+    },
+    {
+      "path": "assets/catacombs_story/ai_snuffed.jpg",
+      "pan": "up",
+      "s": 5
+    },
+    {
+      "path": "assets/catacombs_story/ai_water.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/catacombs_story/ai_key.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/catacombs_story/ai_keys_door.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/catacombs_story/ai_tunnel.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/catacombs_story/ai_stairs_up.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/catacombs/02.jpg",
+      "pan": "right",
+      "s": 9,
+      "crop": [
+        0.68,
+        0.3,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "assets/catacombs_paris/aspairt_stele.jpg",
+      "pan": "right",
+      "s": 9,
+      "crop": [
+        0,
+        0.15,
+        1,
+        0.72
+      ]
+    },
+    {
+      "path": "assets/catacombs_story/ai_street.jpg",
+      "pan": "in",
+      "s": 10
+    },
+    {
+      "path": "assets/catacombs_story/ai_manhole.jpg",
+      "pan": "in",
+      "s": 10
+    },
+    {
+      "path": "assets/catacombs_story/ai_candles.jpg",
+      "pan": "out",
+      "s": 10
+    },
+    {
+      "path": "assets/catacombs_story/ai_pillar.jpg",
+      "pan": "out",
+      "s": 11,
+      "crop": [
+        0.2,
+        0.25,
+        0.8,
+        0.85
+      ]
+    },
+    {
+      "path": "assets/catacombs_story/ai_candles.jpg",
+      "pan": "in",
+      "s": 11,
+      "crop": [
+        0.15,
+        0.3,
+        0.85,
+        0.85
+      ]
+    }
+  ]
+}
