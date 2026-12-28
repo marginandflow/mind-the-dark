@@ -182,11 +182,14 @@
       "id": "mccurdy_story",
       "youtube_id": "_EwROMA6XzM",
       "publish_at": "2026-12-28T23:00:00Z"
+    },
+    {
+      "id": "zosia_story",
+      "youtube_id": "dovtU96whcQ",
+      "publish_at": "2026-12-29T23:00:00Z"
     }
   ],
-  "queue": [
-    "zosia_story"
-  ],
+  "queue": [],
   "reserve_short": [
     "celeste_short",
     "sentinel_short",
@@ -381,9 +384,7 @@
       "publish_at": "2026-12-13T18:00:00Z"
     }
   ],
-  "not_before": {
-    "zosia_story": "2026-12-29"
-  },
+  "not_before": {},
   "related_video_todo": {},
   "on_hold": {
     "note": "Repeated topics, paused 2026-12-28 (owner: completely new topic, max 2 videos in the first days, then check views). Do not upload until the owner decides.",
