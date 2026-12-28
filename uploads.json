@@ -179,15 +179,13 @@
       "publish_at": "2026-12-27T23:00:00Z"
     },
     {
-      "id": "celeste_story",
-      "youtube_id": "uWK-zocMfh8",
+      "id": "mccurdy_story",
+      "youtube_id": "_EwROMA6XzM",
       "publish_at": "2026-12-28T23:00:00Z"
     }
   ],
   "queue": [
-    "villisca_story",
-    "catacombs_story",
-    "roopkund_story"
+    "zosia_story"
   ],
   "reserve_short": [
     "celeste_short",
@@ -364,6 +362,11 @@
       "id": "capuchin_short",
       "youtube_id": "QU6_MOkFSLg",
       "note": "never public; replaced in the 2026-12-23 23:00Z slot by darvaza_story (owner). Private, parked at 2027-12-31; as an emergency fallback just set publish_at to the empty slot, no upload needed"
+    },
+    {
+      "id": "celeste_story",
+      "youtube_id": "uWK-zocMfh8",
+      "note": "never public; replaced in the 2026-12-28 23:00Z slot by mccurdy_story (owner: new topics). Private, parked at 2027-12-31; can be rescheduled without a new upload"
     }
   ],
   "long": [
@@ -378,6 +381,16 @@
       "publish_at": "2026-12-13T18:00:00Z"
     }
   ],
-  "not_before": {},
-  "related_video_todo": {}
+  "not_before": {
+    "zosia_story": "2026-12-29"
+  },
+  "related_video_todo": {},
+  "on_hold": {
+    "note": "Repeated topics, paused 2026-12-28 (owner: completely new topic, max 2 videos in the first days, then check views). Do not upload until the owner decides.",
+    "ids": [
+      "villisca_story",
+      "catacombs_story",
+      "roopkund_story"
+    ]
+  }
 }
