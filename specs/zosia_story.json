@@ -32,14 +32,14 @@
       "s": 1
     },
     {
-      "path": "assets/zosia_story/ai_sickle.jpg",
+      "path": "assets/zosia_story/ai_dig.jpg",
       "pan": "left",
       "s": 1,
       "crop": [
         0.1,
-        0.3,
-        0.85,
-        1
+        0.35,
+        0.9,
+        0.95
       ]
     },
     {
@@ -50,7 +50,13 @@
     {
       "path": "assets/zosia_story/ai_padlock.jpg",
       "pan": "in",
-      "s": 2
+      "s": 2,
+      "crop": [
+        0.06,
+        0.32,
+        0.86,
+        1
+      ]
     },
     {
       "path": "assets/zosia_story/ai_torches.jpg",
@@ -62,10 +68,10 @@
       "pan": "in",
       "s": 3,
       "crop": [
-        0.2,
         0.1,
-        0.8,
-        0.7
+        0.12,
+        0.9,
+        0.72
       ]
     },
     {
@@ -79,29 +85,24 @@
       "s": 4,
       "crop": [
         0.0,
-        0.2,
+        0.1,
         0.7,
-        0.9
+        0.75
       ]
     },
     {
       "path": "assets/zosia_story/ai_padlock.jpg",
-      "pan": "out",
+      "pan": "in",
       "s": 5,
       "crop": [
-        0.15,
         0.2,
+        0.36,
         0.85,
-        0.9
+        0.85
       ]
     },
     {
       "path": "assets/zosia_story/ai_village.jpg",
-      "pan": "in",
-      "s": 6
-    },
-    {
-      "path": "assets/zosia_story/ai_openlock.jpg",
       "pan": "in",
       "s": 6
     },
@@ -110,9 +111,9 @@
       "pan": "left",
       "s": 6,
       "crop": [
-        0.15,
-        0.25,
-        0.9,
+        0.0,
+        0.35,
+        0.75,
         1
       ]
     },
@@ -121,9 +122,9 @@
       "pan": "in",
       "s": 7,
       "crop": [
-        0.1,
-        0.2,
-        0.85,
+        0.05,
+        0.3,
+        0.95,
         0.95
       ]
     },
@@ -138,14 +139,14 @@
       "s": 8
     },
     {
-      "path": "assets/zosia_story/ai_skull.jpg",
-      "pan": "left",
+      "path": "assets/zosia_story/ai_girl.jpg",
+      "pan": "in",
       "s": 8,
       "crop": [
-        0.1,
-        0.1,
-        0.85,
-        0.85
+        0.2,
+        0.25,
+        0.95,
+        0.95
       ]
     },
     {
@@ -163,10 +164,10 @@
       "pan": "out",
       "s": 10,
       "crop": [
+        0.15,
         0.1,
-        0.08,
         0.9,
-        0.85
+        0.75
       ]
     }
   ]
