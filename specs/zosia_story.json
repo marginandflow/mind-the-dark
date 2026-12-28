@@ -1,0 +1,173 @@
+{
+  "id": "zosia_story",
+  "hook": "Buried with a blade",
+  "hook_seconds": 2.6,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "Zosia": "Zosha"
+  },
+  "sentences": [
+    "They laid a blade across her throat, after she was already dead.",
+    "In 2022, archaeologists in Poland opened a grave about four hundred years old.",
+    "Inside was a woman, eighteen to twenty years old, with a padlock on her toe.",
+    "People feared some of the dead could come back. If she sat up, the sickle would cut her neck.",
+    "But she was no outcast. She wore silk, woven with gold or silver thread.",
+    "And the lock and the blade were not placed at the same time.",
+    "Researchers think she was buried with only the lock. Then, maybe, misfortune hit the village.",
+    "So they dug her up, and added the blade.",
+    "Her bones hint at the real reason. She may have had terrible headaches, and fainted without warning.",
+    "In 2024, an artist rebuilt her face. The locals call her Zosia.",
+    "She wasn't a monster. She may just have been sick."
+  ],
+  "images": [
+    {
+      "path": "assets/zosia_story/ai_sickle.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/zosia_story/ai_dig.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/zosia_story/ai_sickle.jpg",
+      "pan": "left",
+      "s": 1,
+      "crop": [
+        0.1,
+        0.3,
+        0.85,
+        1
+      ]
+    },
+    {
+      "path": "assets/zosia_story/ai_skull.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/zosia_story/ai_padlock.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/zosia_story/ai_torches.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/zosia_story/ai_sickle.jpg",
+      "pan": "in",
+      "s": 3,
+      "crop": [
+        0.2,
+        0.1,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "path": "assets/zosia_story/ai_silk.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/zosia_story/ai_silk.jpg",
+      "pan": "right",
+      "s": 4,
+      "crop": [
+        0.0,
+        0.2,
+        0.7,
+        0.9
+      ]
+    },
+    {
+      "path": "assets/zosia_story/ai_padlock.jpg",
+      "pan": "out",
+      "s": 5,
+      "crop": [
+        0.15,
+        0.2,
+        0.85,
+        0.9
+      ]
+    },
+    {
+      "path": "assets/zosia_story/ai_village.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/zosia_story/ai_openlock.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/zosia_story/ai_village.jpg",
+      "pan": "left",
+      "s": 6,
+      "crop": [
+        0.15,
+        0.25,
+        0.9,
+        1
+      ]
+    },
+    {
+      "path": "assets/zosia_story/ai_torches.jpg",
+      "pan": "in",
+      "s": 7,
+      "crop": [
+        0.1,
+        0.2,
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "path": "assets/zosia_story/ai_spade.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/zosia_story/ai_girl.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/zosia_story/ai_skull.jpg",
+      "pan": "left",
+      "s": 8,
+      "crop": [
+        0.1,
+        0.1,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "path": "assets/zosia_story/ai_clay.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/zosia_story/ai_face.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/zosia_story/ai_face.jpg",
+      "pan": "out",
+      "s": 10,
+      "crop": [
+        0.1,
+        0.08,
+        0.9,
+        0.85
+      ]
+    }
+  ]
+}
