@@ -177,10 +177,14 @@
       "id": "sentinel_story",
       "youtube_id": "4e74inMz12I",
       "publish_at": "2026-12-27T23:00:00Z"
+    },
+    {
+      "id": "celeste_story",
+      "youtube_id": "uWK-zocMfh8",
+      "publish_at": "2026-12-28T23:00:00Z"
     }
   ],
   "queue": [
-    "celeste_story",
     "villisca_story",
     "catacombs_story"
   ],
@@ -303,7 +307,13 @@
       {
         "id": "carl_tanzler_story",
         "vidiq_post_id": "c3cc3428-3957-467e-9a50-66791f1ea6a6",
-        "publish_at": "2026-12-27T22:00:00Z"
+        "publish_at": "2026-12-27T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7724107614816095521"
+      },
+      {
+        "id": "sentinel_story",
+        "vidiq_post_id": "af61e6f6-03f0-4463-84d4-62c96e9b895a",
+        "publish_at": "2026-12-28T22:00:00Z"
       }
     ],
     "skipped": [
