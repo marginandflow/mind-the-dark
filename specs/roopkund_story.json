@@ -1,0 +1,177 @@
+{
+  "id": "roopkund_story",
+  "hook": "The ice hides them",
+  "hook_seconds": 2.4,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "Roopkund": "Roop-kund"
+  },
+  "sentences": [
+    "Every year, the ice on this lake melts, and human bones come out.",
+    "This is Roopkund, five thousand meters up in the Himalayas.",
+    "When a ranger reported the skeletons in 1942, one early fear was a lost Japanese army.",
+    "But the bones were far too old.",
+    "An old song tells of a goddess who struck down pilgrims with iron balls from the sky.",
+    "And a few skulls really did have fractures, as if from hail.",
+    "Case closed. Until 2019, when scientists read their DNA.",
+    "These people had not died together. Some were about a thousand years older than others.",
+    "And of thirty-eight tested, fourteen were closest to people from Greece and Crete.",
+    "Men and women, not closely related, who died there around two hundred years ago.",
+    "No known record says who they were, or why they came.",
+    "The ice gives back their bones. It has never given back their names."
+  ],
+  "images": [
+    {
+      "path": "assets/roopkund/skeletons.jpg",
+      "pan": "in",
+      "s": 0,
+      "crop": [
+        0.28,
+        0,
+        0.72,
+        1
+      ]
+    },
+    {
+      "path": "assets/roopkund/frozen_lake.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/roopkund/lake_summer.jpg",
+      "pan": "left",
+      "s": 1
+    },
+    {
+      "path": "assets/roopkund_story/ai_peaks.jpg",
+      "pan": "up",
+      "s": 1
+    },
+    {
+      "path": "assets/roopkund_story/ai_trail.jpg",
+      "pan": "in",
+      "s": 2
+    },
+    {
+      "path": "assets/roopkund_story/ai_tents.jpg",
+      "pan": "right",
+      "s": 2
+    },
+    {
+      "path": "assets/roopkund_story/ai_skull.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/roopkund_story/ai_shrine.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/roopkund_story/ai_storm.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/roopkund_story/ai_hail.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/roopkund_story/ai_skull.jpg",
+      "pan": "out",
+      "s": 5,
+      "crop": [
+        0.35,
+        0.2,
+        0.95,
+        0.66
+      ]
+    },
+    {
+      "path": "assets/roopkund_story/ai_fragment.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/roopkund_story/ai_lamp_bone.jpg",
+      "pan": "down",
+      "s": 6
+    },
+    {
+      "path": "assets/roopkund_story/ai_ice_shore.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/roopkund_story/ai_ridge.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/roopkund_story/ai_harbor.jpg",
+      "pan": "right",
+      "s": 8
+    },
+    {
+      "path": "assets/roopkund_story/ai_olives.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/roopkund_story/ai_cairn.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/roopkund/frozen_lake.jpg",
+      "pan": "in",
+      "s": 9,
+      "crop": [
+        0.55,
+        0.1,
+        0.93,
+        0.88
+      ]
+    },
+    {
+      "path": "assets/roopkund/lake_summer.jpg",
+      "pan": "in",
+      "s": 10,
+      "crop": [
+        0.55,
+        0.3,
+        0.95,
+        1
+      ]
+    },
+    {
+      "path": "assets/roopkund_story/ai_trail.jpg",
+      "pan": "up",
+      "s": 10,
+      "crop": [
+        0.2,
+        0.4,
+        0.85,
+        1
+      ]
+    },
+    {
+      "path": "assets/roopkund_story/ai_ice.jpg",
+      "pan": "in",
+      "s": 11
+    },
+    {
+      "path": "assets/roopkund/skeletons.jpg",
+      "pan": "in",
+      "s": 11,
+      "crop": [
+        0.3,
+        0.2,
+        0.68,
+        0.8
+      ]
+    }
+  ]
+}
