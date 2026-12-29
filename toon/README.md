@@ -12,6 +12,8 @@ W=<workdir>; mkdir -p $W; cp toon/package.json $W; (cd $W && npm i)
 $PY toon/voice.py toon/episodes/<id>.json $W/out     # voice.wav + timeline.json
 $PY toon/mix.py $W/out                               # mix.wav (effects table is per episode)
 node toon/render.cjs $W --mid                        # one frame per shot: look at all of them first
-for i in 0 1 2; do node toon/render.cjs $W --part $i/3 & done; wait   # all frames, about 8 min
-ffmpeg -framerate 30 -i $W/frames/f_%05d.jpg -i $W/out/mix.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -ar 44100 -movflags +faststart -shortest $W/out/<id>.mp4
+for i in 0 1 2; do node toon/render.cjs $W --part $i/3 & done; wait   # all frames, about 35 min on 4 cores (drawn at 2160x3840, saved as 1080x1920 PNG, about 4 GB)
+ffmpeg -framerate 30 -i $W/frames/f_%05d.png -i $W/out/mix.wav -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -preset slow -crf 12 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 256k -af loudnorm=I=-14:TP=-1.5 -ar 44100 -movflags +faststart -shortest $W/out/<id>.mp4
 ```
+
+The voice comes out slightly different on every run (words move by up to 40 ms). To re-render an approved video, keep its `out/` folder, or reuse its audio track and shift `timeline.json` to match.
