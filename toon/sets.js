@@ -1,19 +1,19 @@
 // Locations. Each returns { g: Group, lights } and is built once.
 import { T, mat, glow, mesh, box, cyl, ball, cone, cap, tube, grp, canvasTex, texMat, sign, cart } from './lib.js';
 const PI = Math.PI; let sd = 11; export const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
-const snow = mat(0xeef4ff, { roughness: 1 });
-function sun(g, color, i, x, y, z, r = 9, tx = 0, ty = 1, tz = 0) {
+export const snow = mat(0xeef4ff, { roughness: 1 });
+export function sun(g, color, i, x, y, z, r = 9, tx = 0, ty = 1, tz = 0) {
   const l = new T.DirectionalLight(color, i); l.position.set(x, y, z); l.target.position.set(tx, ty, tz); l.castShadow = true; const c = l.shadow.camera;
   c.left = c.bottom = -r; c.right = c.top = r; c.near = .1; c.far = 60; l.shadow.mapSize.set(2048, 2048); l.shadow.bias = -.0004; l.shadow.normalBias = .03; l.shadow.radius = 4; g.add(l, l.target); return l;
 }
-const pt = (g, c, i, x, y, z, d = 12) => { const l = new T.PointLight(c, i, d, 1.6); l.position.set(x, y, z); g.add(l); return l; };
+export const pt = (g, c, i, x, y, z, d = 12) => { const l = new T.PointLight(c, i, d, 1.6); l.position.set(x, y, z); g.add(l); return l; };
 export function skyTex(top, mid, low, stars) {
   return canvasTex(512, 1024, (g, w, h) => {
     const q = g.createLinearGradient(0, 0, 0, h); q.addColorStop(0, top); q.addColorStop(.55, mid); q.addColorStop(1, low); g.fillStyle = q; g.fillRect(0, 0, w, h); g.fillStyle = '#fff';
     for (let i = 0; i < stars; i++) { g.globalAlpha = .3 + rnd() * .7; g.beginPath(); g.arc(rnd() * w, rnd() * h * .7, .6 + rnd() * 1.1, 0, 7); g.fill(); }
   });
 }
-function inst(geo, m, list, g, sh = true) { // list of [x,y,z,ry,color?]
+export function inst(geo, m, list, g, sh = true) { // list of [x,y,z,ry,color?]
   const o = new T.InstancedMesh(geo, m, list.length), d = new T.Object3D(), c = new T.Color();
   list.forEach((a, i) => { d.position.set(a[0], a[1], a[2]); d.rotation.set(0, a[3] || 0, 0); d.updateMatrix(); o.setMatrixAt(i, d.matrix); if (a[4] !== undefined) o.setColorAt(i, c.set(a[4])); });
   o.castShadow = o.receiveShadow = sh; o.frustumCulled = false; g.add(o); return o;
@@ -28,8 +28,8 @@ export function flakes(g, n, bx, by, bz, cx = 0, cz = 0) {
   const b = new T.BufferGeometry(); b.setAttribute('position', new T.BufferAttribute(p.slice(), 3)); const f = new T.Points(b, new T.PointsMaterial({ color: 0xffffff, size: .075, map: canvasTex(32, 32, g => { g.fillStyle = '#fff'; g.arc(16, 16, 13, 0, 7); g.fill(); }), transparent: true, depthWrite: false })); g.add(f);
   return t => { const a = b.attributes.position; for (let i = 0; i < n; i++) { a.setY(i, ((p[i * 3 + 1] - t * (.7 + (i % 5) * .12)) % by + by) % by); a.setX(i, p[i * 3] + Math.sin(t + i) * .15); } a.needsUpdate = true; };
 }
-const BULBS = [0xff3b30, 0x34d158, 0xffcc00, 0x3a9bff, 0xff5fc4];
-function lights(g, a, b, sag, n) { // sagging string of coloured bulbs
+export const BULBS = [0xff3b30, 0x34d158, 0xffcc00, 0x3a9bff, 0xff5fc4];
+export function lights(g, a, b, sag, n) { // sagging string of coloured bulbs
   const P = k => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k - Math.sin(k * PI) * sag, a[2] + (b[2] - a[2]) * k];
   tube([0, .25, .5, .75, 1].map(P), .012, 0x1c2a1c, g); for (let i = 0; i <= n; i++) { const [x, y, z] = P(i / n); ball(.055, glow(BULBS[i % 5], 2.2), x, y - .05, z, g).castShadow = false; }
 }
@@ -40,7 +40,7 @@ export function tree(g, x, z, s = 1, decor = true) {
   else for (const [r, y] of [[.7, .98], [.55, 1.46], [.38, 1.92]]) cone(r, .42, snow, 0, y + .17, 0, t);
   return t;
 }
-function trash(g, x, z) { const t = grp(g, x, 0, z), m = mat(0x7d858c, { metalness: .5, roughness: .45 }); cyl(.36, .31, .9, m, 0, .45, 0, t); for (const y of [.25, .5, .75]) mesh(new T.TorusGeometry(.345, .018, 8, 32), m, 0, y, 0, t).rotation.x = PI / 2; mesh(new T.TorusGeometry(.36, .03, 8, 32), m, 0, .9, 0, t).rotation.x = PI / 2; return t; }
+export function trash(g, x, z) { const t = grp(g, x, 0, z), m = mat(0x7d858c, { metalness: .5, roughness: .45 }); cyl(.36, .31, .9, m, 0, .45, 0, t); for (const y of [.25, .5, .75]) mesh(new T.TorusGeometry(.345, .018, 8, 32), m, 0, y, 0, t).rotation.x = PI / 2; mesh(new T.TorusGeometry(.36, .03, 8, 32), m, 0, .9, 0, t).rotation.x = PI / 2; return t; }
 export function snowman(g, x, z) { const s = grp(g, x, 0, z); ball(.52, snow, 0, .45, 0, s); ball(.38, snow, 0, 1.1, 0, s); ball(.27, snow, 0, 1.62, 0, s); for (const q of [-1, 1]) ball(.03, 0x111111, q * .09, 1.68, .245, s); const n = cone(.04, .26, 0xff8a1f, 0, 1.6, .36, s); n.rotation.x = PI / 2; for (const y of [1, 1.18]) ball(.035, 0x111111, 0, y, .375, s); cyl(.27, .27, .03, 0x15151a, 0, 1.83, 0, s); cyl(.18, .18, .26, 0x15151a, 0, 1.97, 0, s); mesh(new T.TorusGeometry(.24, .06, 10, 30), 0x2f7de1, 0, 1.4, 0, s).rotation.x = PI / 2; return s; }
 
 export function street() {
@@ -71,13 +71,13 @@ export function roof() {
   const mo = mesh(new T.CircleGeometry(5.2, 64), new T.MeshBasicMaterial({ color: 0xfff3c9, fog: false }), -2.5, 9, -40, g); mo.castShadow = false; for (const [x, y, r] of [[1.6, 1.2, .8], [-1.5, -.6, 1.1], [.6, -2.2, .6]]) mesh(new T.CircleGeometry(r, 32), new T.MeshBasicMaterial({ color: 0xf0dfa6 }), -2.5 + x, 9 + y, -39.9, g);
   skyline(g, -46, 14, -22, 70); lights(g, [-9, .5, .25], [9, .5, .25], .25, 40); sun(g, 0xb9c8ff, 2.4, -5, 8, 7, 7, .5, 1, 0); pt(g, 0xffb45e, 10, 3, 2.5, 4, 12); g.add(new T.HemisphereLight(0x93a6ea, 0x57506a, 1.2)); g.sky = skyTex('#0a1034', '#22316b', '#5561a5', 260); g.tick = flakes(g, 500, 14, 9, 14, 0, 0); return g;
 }
-function floorTex(a, b, n) { return canvasTex(512, 512, (c, w) => { for (let i = 0; i < 8; i++) { c.fillStyle = [a, b][i % 2]; c.fillRect(0, i * 64, w, 64); c.fillStyle = 'rgba(0,0,0,.25)'; c.fillRect(0, i * 64, w, 3); c.fillRect((i * 197) % w, i * 64, 4, 64); } }, n); }
-const wall = (a, b) => canvasTex(256, 256, (c, w) => { c.fillStyle = a; c.fillRect(0, 0, w, w); c.fillStyle = b; for (let i = 0; i < 4; i++) c.fillRect(i * 64, 0, 30, w); }, [5, 1]);
-function room(g, wt, ft, H = 7.5) {
+export function floorTex(a, b, n) { return canvasTex(512, 512, (c, w) => { for (let i = 0; i < 8; i++) { c.fillStyle = [a, b][i % 2]; c.fillRect(0, i * 64, w, 64); c.fillStyle = 'rgba(0,0,0,.25)'; c.fillRect(0, i * 64, w, 3); c.fillRect((i * 197) % w, i * 64, 4, 64); } }, n); }
+export const wall = (a, b) => canvasTex(256, 256, (c, w) => { c.fillStyle = a; c.fillRect(0, 0, w, w); c.fillStyle = b; for (let i = 0; i < 4; i++) c.fillRect(i * 64, 0, 30, w); }, [5, 1]);
+export function room(g, wt, ft, H = 7.5) {
   mesh(new T.BoxGeometry(12, .1, 12), texMat(ft), 0, -.05, 0, g); const M = texMat(wt); mesh(new T.BoxGeometry(12, H, .1), M, 0, H / 2, -4, g); for (const s of [-1, 1]) mesh(new T.BoxGeometry(.1, H, 12), M, s * 4.6, H / 2, 0, g).castShadow = false; box(12, .2, .06, 0xfaf5ea, 0, .1, -3.93, g, .01); for (const s of [-1, 1]) box(.06, .2, 12, 0xfaf5ea, s * 4.53, .1, 0, g, .01);
 }
-function win(g, x, y, z, w, h, c = 0x1d2b5c, e = .6) { const q = grp(g, x, y, z); box(w, h, .06, glow(c, e), 0, 0, 0, q, 0); for (const s of [-1, 1]) { box(.1, h + .2, .16, 0xfaf5ea, s * w / 2, 0, .03, q); box(w + .2, .1, .16, 0xfaf5ea, 0, s * h / 2, .03, q); const cu = cyl(.2, .26, h + .7, 0xc2312f, s * (w / 2 + .16), -.1, .14, q, 10); cu.scale.z = .5; } box(.05, h, .1, 0xfaf5ea, 0, 0, .03, q); box(w, .05, .1, 0xfaf5ea, 0, 0, .03, q); cyl(.03, .03, w + 1, 0x8a5a2b, 0, h / 2 + .3, .16, q).rotation.z = PI / 2; return q; }
-const pic = (g, x, y, z, w, h, a, b) => { box(w + .12, h + .12, .06, 0x5a3720, x, y, z, g); mesh(new T.PlaneGeometry(w, h), texMat(canvasTex(256, 256, c => { c.fillStyle = a; c.fillRect(0, 0, 256, 256); c.fillStyle = b; c.beginPath(); c.arc(170, 90, 40, 0, 7); c.fill(); c.beginPath(); c.moveTo(0, 256); c.lineTo(90, 110); c.lineTo(180, 256); c.fill(); })), x, y, z + .035, g); };
+export function win(g, x, y, z, w, h, c = 0x1d2b5c, e = .6) { const q = grp(g, x, y, z); box(w, h, .06, glow(c, e), 0, 0, 0, q, 0); for (const s of [-1, 1]) { box(.1, h + .2, .16, 0xfaf5ea, s * w / 2, 0, .03, q); box(w + .2, .1, .16, 0xfaf5ea, 0, s * h / 2, .03, q); const cu = cyl(.2, .26, h + .7, 0xc2312f, s * (w / 2 + .16), -.1, .14, q, 10); cu.scale.z = .5; } box(.05, h, .1, 0xfaf5ea, 0, 0, .03, q); box(w, .05, .1, 0xfaf5ea, 0, 0, .03, q); cyl(.03, .03, w + 1, 0x8a5a2b, 0, h / 2 + .3, .16, q).rotation.z = PI / 2; return q; }
+export const pic = (g, x, y, z, w, h, a, b) => { box(w + .12, h + .12, .06, 0x5a3720, x, y, z, g); mesh(new T.PlaneGeometry(w, h), texMat(canvasTex(256, 256, c => { c.fillStyle = a; c.fillRect(0, 0, 256, 256); c.fillStyle = b; c.beginPath(); c.arc(170, 90, 40, 0, 7); c.fill(); c.beginPath(); c.moveTo(0, 256); c.lineTo(90, 110); c.lineTo(180, 256); c.fill(); })), x, y, z + .035, g); };
 export function living() {
   const g = new T.Group(); room(g, wall('#38706b', '#2f625e'), floorTex('#9a6238', '#8d5831', [2, 2]));
   const f = grp(g, -1.9, 0, -3.55), br = mat(0xb35a47); for (const s of [-1, 1]) box(.42, 1.5, .8, br, s * .85, .75, 0, f, .02); box(2.12, .4, .8, br, 0, 1.45, 0, f, .02); box(1.4, 3.6, .55, br, 0, 3.3, -.1, f, .02); box(2.5, .16, 1, 0x6b4224, 0, 1.72, .04, f, .03); mesh(new T.BoxGeometry(1.3, 1.3, .1), 0x140d0b, 0, .65, -.3, f);
