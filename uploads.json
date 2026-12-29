@@ -314,7 +314,13 @@
       {
         "id": "sentinel_story",
         "vidiq_post_id": "af61e6f6-03f0-4463-84d4-62c96e9b895a",
-        "publish_at": "2026-12-28T22:00:00Z"
+        "publish_at": "2026-12-28T22:00:00Z",
+        "url": "https://www.tiktok.com/@mindthedarkfacts/video/7724478826033548583"
+      },
+      {
+        "id": "mccurdy_story",
+        "vidiq_post_id": "c62c7c43-7e20-4316-9398-04918cf40c68",
+        "publish_at": "2026-12-29T22:00:00Z"
       }
     ],
     "skipped": [
