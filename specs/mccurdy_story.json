@@ -1,0 +1,162 @@
+{
+  "id": "mccurdy_story",
+  "hook": "The dummy was a real man",
+  "hook_seconds": 2.6,
+  "voice": "am_michael",
+  "speed": 1.1,
+  "say": {
+    "McCurdy": "Mac-Curdy"
+  },
+  "sentences": [
+    "This funhouse dummy was a real dead man.",
+    "In 1976, a TV crew was filming inside a dark ride in Long Beach, California.",
+    "Someone moved a figure hanging in the corner, and its arm snapped off. There was a human bone inside.",
+    "Examiners found a penny from 1924 in the body, and old museum tickets.",
+    "Those clues helped give him a name: Elmer McCurdy.",
+    "He was an outlaw who stopped the wrong train, stole forty-six dollars, and was shot dead in 1911.",
+    "Nobody claimed him. So the undertaker embalmed him, and charged a nickel to look.",
+    "Then two men arrived, and said they were his brothers. They ran a carnival.",
+    "For sixty years he was shown, sold and stored, until people forgot he was real.",
+    "In 1977, they finally buried him. The story goes, they poured two feet of concrete on top.",
+    "So nobody could ever put him on show again."
+  ],
+  "images": [
+    {
+      "path": "assets/mccurdy_story/ai_wax.jpg",
+      "pan": "in",
+      "s": 0
+    },
+    {
+      "path": "assets/mccurdy_story/ai_ride.jpg",
+      "pan": "in",
+      "s": 1
+    },
+    {
+      "path": "assets/mccurdy_story/ai_camera.jpg",
+      "pan": "right",
+      "s": 1,
+      "crop": [
+        0.2,
+        0.05,
+        0.9,
+        0.95
+      ]
+    },
+    {
+      "path": "assets/mccurdy_story/ai_dummy.jpg",
+      "pan": "in",
+      "s": 2,
+      "crop": [
+        0.15,
+        0.05,
+        0.85,
+        0.75
+      ]
+    },
+    {
+      "path": "assets/mccurdy_story/ai_arm.jpg",
+      "pan": "in",
+      "s": 2,
+      "crop": [
+        0.18,
+        0.28,
+        0.85,
+        0.78
+      ]
+    },
+    {
+      "path": "assets/mccurdy_story/ai_penny.jpg",
+      "pan": "in",
+      "s": 3
+    },
+    {
+      "path": "assets/mccurdy_story/ai_penny.jpg",
+      "pan": "in",
+      "s": 3,
+      "crop": [
+        0.1,
+        0.3,
+        0.75,
+        0.85
+      ]
+    },
+    {
+      "path": "assets/mccurdy_story/ai_dummy.jpg",
+      "pan": "in",
+      "s": 4
+    },
+    {
+      "path": "assets/mccurdy_story/ai_train.jpg",
+      "pan": "in",
+      "s": 5
+    },
+    {
+      "path": "assets/mccurdy_story/ai_hayloft.jpg",
+      "pan": "up",
+      "s": 5,
+      "crop": [
+        0.0,
+        0.0,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "path": "assets/mccurdy_story/ai_parlor.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/mccurdy_story/ai_nickel.jpg",
+      "pan": "in",
+      "s": 6
+    },
+    {
+      "path": "assets/mccurdy_story/ai_brothers.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/mccurdy_story/ai_tents.jpg",
+      "pan": "in",
+      "s": 7
+    },
+    {
+      "path": "assets/mccurdy_story/ai_tents.jpg",
+      "pan": "left",
+      "s": 8,
+      "crop": [
+        0.1,
+        0.25,
+        0.8,
+        0.95
+      ]
+    },
+    {
+      "path": "assets/mccurdy_story/ai_storage.jpg",
+      "pan": "in",
+      "s": 8
+    },
+    {
+      "path": "assets/mccurdy_story/ai_grave.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/mccurdy_story/ai_stone.jpg",
+      "pan": "in",
+      "s": 9
+    },
+    {
+      "path": "assets/mccurdy_story/ai_wax.jpg",
+      "pan": "out",
+      "s": 10,
+      "crop": [
+        0.08,
+        0.08,
+        0.95,
+        0.88
+      ]
+    }
+  ]
+}
