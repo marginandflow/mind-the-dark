@@ -15,3 +15,7 @@ node toon/render.cjs $W --mid                        # one frame per shot: look 
 for i in 0 1 2; do node toon/render.cjs $W --part $i/3 & done; wait   # all frames, about 8 min
 ffmpeg -framerate 30 -i $W/frames/f_%05d.jpg -i $W/out/mix.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -ar 44100 -movflags +faststart -shortest $W/out/<id>.mp4
 ```
+
+## Blocktown: blocky-character Shorts (pilot)
+
+Own blocky people and town (square eyes, no Roblox logo, name or avatars), dark-humour stories for teens and up, English, 40-60 s. Kit: `blocktown/kit.js`; episode sets and shots: `blocktown/show.js`; sound: `blocktown/mix.py`. Same steps as above with `toon/episodes/wave_back.json`, `$PY toon/blocktown/mix.py $W/out`, and `--show blocktown/show` on every `render.cjs` call.

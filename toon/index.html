@@ -3,7 +3,7 @@
 <canvas id=out width=1080 height=1920></canvas>
 <script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type=module>
-import * as T from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'; import { build, show } from './show.js';
+import * as T from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'; const { build, show } = await import('./' + (new URLSearchParams(location.search).get('show') || 'show') + '.js');
 await Promise.all([document.fonts.load('900 40px Rubik'), document.fonts.load('700 40px Rubik')]);
 const tl = await (await fetch('/out/timeline.json')).json(), out = document.getElementById('out'), g = out.getContext('2d');
 const r = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(1080, 1920); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFShadowMap; r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = 1.02;

@@ -6,7 +6,7 @@ import render as R
 
 ep, out = json.load(open(sys.argv[1])), sys.argv[2]
 os.makedirs(out, exist_ok=True)
-R.GAP = 0.05  # the format has no pauses
+R.GAP = ep.get("gap", 0.05)  # the drunk-friend format has no pauses
 shots = ep["shots"]
 sents, cur = [], []  # speak whole sentences; shots only cut inside them
 for _, txt in shots:

@@ -1,4 +1,4 @@
-// Usage: node render.cjs <workdir> [--t 1.2,3.4 | --mid] [--part i/n] ; writes <workdir>/frames/*.jpg
+// Usage: node render.cjs <workdir> [--t 1.2,3.4 | --mid] [--part i/n] [--show blocktown/show] ; writes <workdir>/frames/*.jpg
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const dir = path.resolve(process.argv[2]), arg = n => { const i = process.argv.indexOf(n); return i < 0 ? null : process.argv[i + 1] || true; }, FPS = 30;
 const mime = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.woff2': 'font/woff2' };
@@ -11,7 +11,7 @@ const mime = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'applica
   }).listen(0, '127.0.0.1'); await new Promise(r => srv.on('listening', r));
   const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage(); let bad = 0;
   p.on('pageerror', e => { console.log('ERR', e.message); bad = 1; }); p.on('console', m => { if (m.type() === 'error') { console.log(m.text()); } });
-  const base = `http://127.0.0.1:${srv.address().port}`; await p.goto(base + '/index.html'); await p.waitForFunction('window.ready', null, { timeout: 60000 });
+  const base = `http://127.0.0.1:${srv.address().port}`; await p.goto(base + '/index.html' + (arg('--show') ? '?show=' + arg('--show') : '')); await p.waitForFunction('window.ready', null, { timeout: 60000 });
   const tl = await p.evaluate('tl'); let jobs;
   if (process.argv.includes('--mid')) jobs = tl.shots.map((s, i) => [s.t + (s.e - s.t) * .6, `mid_${String(i).padStart(2, '0')}.jpg`]);
   else if (arg('--t')) jobs = arg('--t').split(',').map(t => [+t, `t_${t}.jpg`]);
