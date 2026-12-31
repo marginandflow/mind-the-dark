@@ -1,0 +1,96 @@
+{
+  "id": "nasa_crash",
+  "hook": "NASA crashed this jet",
+  "hook_seconds": 2.6,
+  "voice": "am_michael",
+  "speed": 1.15,
+  "sentences": [
+    "NASA crashed this passenger jet on purpose.",
+    "Nobody was on board. Just dummies, strapped in their seats.",
+    "A pilot flew it by remote control, from the ground.",
+    "The tanks held a new fuel, designed to stop fireballs.",
+    "Then one wing dropped, and a steel blade cut into an engine.",
+    "The fire took over an hour to put out.",
+    "That fuel was abandoned. But the crash helped write the fire rules for your next flight."
+  ],
+  "images": [
+    {
+      "path": "assets/nasa_crash/01_tailcam.mp4",
+      "s": 0
+    },
+    {
+      "path": "assets/nasa_crash/02_burst.mp4",
+      "s": 0
+    },
+    {
+      "path": "assets/nasa_crash/03_cockpit.mp4",
+      "s": 1
+    },
+    {
+      "path": "assets/nasa_crash/04_cabin.mp4",
+      "s": 1
+    },
+    {
+      "path": "assets/nasa_crash/05_dummies.mp4",
+      "s": 1
+    },
+    {
+      "path": "assets/nasa_crash/06_air.mp4",
+      "s": 2
+    },
+    {
+      "path": "assets/nasa_crash/07_descent.mp4",
+      "s": 2
+    },
+    {
+      "path": "assets/nasa_crash/08_nose.mp4",
+      "s": 3
+    },
+    {
+      "path": "assets/nasa_crash/09_fueltest.mp4",
+      "s": 3
+    },
+    {
+      "path": "assets/nasa_crash/10_top.mp4",
+      "s": 3
+    },
+    {
+      "path": "assets/nasa_crash/11_wing.mp4",
+      "s": 4
+    },
+    {
+      "path": "assets/nasa_crash/12_blade.mp4",
+      "s": 4
+    },
+    {
+      "path": "assets/nasa_crash/13_engine.mp4",
+      "s": 4
+    },
+    {
+      "path": "assets/nasa_crash/14_fire.mp4",
+      "s": 5
+    },
+    {
+      "path": "assets/nasa_crash/15_wingfire.mp4",
+      "s": 5
+    },
+    {
+      "path": "assets/nasa_crash/16_blast.mp4",
+      "s": 6
+    },
+    {
+      "path": "assets/nasa_crash/17_smoke.mp4",
+      "s": 6
+    },
+    {
+      "path": "assets/nasa_crash/18_seats.mp4",
+      "s": 6
+    },
+    {
+      "path": "assets/nasa_crash/19_flight.mp4",
+      "s": 6
+    }
+  ],
+  "look": "footage",
+  "music": "assets/music/unused/bed_drive_01.mp3"
+}

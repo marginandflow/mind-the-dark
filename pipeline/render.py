@@ -1,6 +1,6 @@
 """Mind The Dark short renderer.
 Usage: python render.py spec.json
-Spec: {id, hook, sentences[], images[{path, pan}], voice?, speed?}
+Spec: {id, hook, sentences[], images[{path, pan}], voice?, speed?, look?: "footage", music?: path from the repo root}
 Produces videos/<id>/<id>.mp4 (1080x1920, 30fps) + subtitles.srt
 """
 import json, sys, os, re, math, random, subprocess, hashlib
@@ -157,12 +157,13 @@ def prep_image(path, pan, crop=None, enhance=True):
         if depth is not None: depth = np.asarray(Image.fromarray(depth).resize(im.size, Image.BILINEAR))
     return grade(im), depth
 
-def load_clip(path):
-    """Decode a short .mp4 to graded 1080x1920 uint8 frames (cover-crop), for a moving shot."""
+def load_clip(path, natural=False):
+    """Decode a short .mp4 to 1080x1920 uint8 frames (cover-crop), graded unless natural, for a moving shot."""
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf",
         f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
-    return [grade(Image.fromarray(f)) for f in np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)]
+    frames = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+    return list(frames) if natural else [grade(Image.fromarray(f)) for f in frames]
 
 def shot(img, local_t, t01):
     """Frame of one shot: a clip plays from its start (holding its last frame); a still gets Ken Burns."""
@@ -276,10 +277,10 @@ def sfx(dur, out_wav, sr=48000):
 
 MUSIC_DIR = f"{ROOT}/assets/music"
 
-def music_bed(vid, duration, out):
-    """Slice of a music bed from assets/music/*.mp3, track and offset picked from the video id. False if none."""
+def music_bed(vid, duration, out, bed=None):
+    """Slice of a music bed: the given file, else one from assets/music/*.mp3 picked by video id. False if none."""
     import glob, zlib
-    beds = sorted(glob.glob(f"{MUSIC_DIR}/*.mp3"))
+    beds = [f"{ROOT}/{bed}"] if bed else sorted(glob.glob(f"{MUSIC_DIR}/*.mp3"))
     if not beds: return False
     h = zlib.crc32(vid.encode()); src = beds[h % len(beds)]
     total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
@@ -322,9 +323,10 @@ def main(spec_path):
     sdpy = os.environ.get("SDPY")
     if sdpy and not spec.get("flat"):  # upscale small stills + depth maps for 2.5D motion (cached); "flat": true = old Ken Burns
         subprocess.run([sdpy, f"{ROOT}/pipeline/enhance.py", spec_path], check=True)
-    imgs = [(load_clip(i["path"]) if i["path"].endswith(".mp4") else prep_image(i["path"], i.get("pan", "in"), i.get("crop"), not spec.get("flat")),
+    footage = spec.get("look") == "footage"  # real clips: natural colour, hard cuts, no vignette or grain
+    imgs = [(load_clip(i["path"], footage) if i["path"].endswith(".mp4") else prep_image(i["path"], i.get("pan", "in"), i.get("crop"), not spec.get("flat")),
              i.get("pan", "in")) for i in spec["images"]]
-    n = len(imgs); b = image_bounds(spec["images"], firsts, dur); xf = 0.25
+    n = len(imgs); b = image_bounds(spec["images"], firsts, dur); xf = 1e-6 if footage else 0.25
     vig = vignette(); rng = np.random.default_rng(3)
     grains = [rng.normal(0, 5, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
     hook_end = spec.get("hook_seconds", 3.2)
@@ -342,13 +344,13 @@ def main(spec_path):
             fr = fr * (1 - a) + nxt * a
         g = grains[fi % 6]
         g = np.repeat(np.repeat(g, 2, 0), 2, 1)
-        fr = np.clip(fr * vig + g, 0, 255)
+        if not footage: fr = np.clip(fr * vig + g, 0, 255)
         base = Image.fromarray(fr.astype(np.uint8)).convert("RGBA")
         base = Image.alpha_composite(base, overlay(t, spec["hook"], hook_end, ev, fonts))
         ff.stdin.write(base.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     amb = f"{out_dir}/amb.wav"
-    if not music_bed(vid, dur, amb): ambient(dur, amb)
+    if not music_bed(vid, dur, amb, spec.get("music")): ambient(dur, amb)
     fx = f"{out_dir}/fx.wav"; sfx(dur, fx)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{out_dir}/video_only.mp4", "-i", voice_wav, "-i", amb, "-i", fx,
         "-filter_complex", "[1]highpass=f=70,acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16:TP=-2,aresample=48000,asplit=2[v][vs];"

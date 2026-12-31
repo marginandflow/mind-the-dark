@@ -134,3 +134,10 @@
 ## Music
 - `assets/music/unused/bed_dark_01.mp3`: instrumental bed generated for this channel with Lyria 3.5 (Creative Claw), 2026-12-15.
 - `assets/music/bed_ace_01.mp3` (in use) and `assets/music/unused/bed_ace_02..03.mp3`: instrumental beds generated locally with ACE-Step 1.5 turbo (MIT), 2026-12-19 (`pipeline/gen_music.py`).
+
+## Video footage
+
+| Asset | Source | Author | License |
+|---|---|---|---|
+| assets/nasa_crash/*.mp4 | [Controlled Impact Demonstration compilation](https://archive.org/details/youtube-Jpc32JQXT_0), archive.org | NASA (Langley, Dryden/Armstrong), compiled by The Federal File | NASA footage is generally not copyrighted in the US; the compiler's end card claims rights in the edit. NASA originals for a clean re-cut: archive.org items NIX-EM-0004-01, NIX-EM-0004-02, NIX-LV-1998-00092 to 00097 |
+| assets/music/unused/bed_drive_01.mp3 | AI-generated (ACE-Step 1.5, local) | - | MIT model |
