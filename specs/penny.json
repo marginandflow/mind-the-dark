@@ -1,0 +1,210 @@
+{
+ "id": "penny",
+ "hook": "Why America killed the penny",
+ "hook_seconds": 2.4,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "say": {
+  "3.69": "three point six nine",
+  "1.42": "one point four two",
+  "230": "two hundred and thirty",
+  "300": "three hundred",
+  "$800,000": "eight hundred thousand dollars",
+  "800,000": "eight hundred thousand"
+ },
+ "sentences": [
+  "Every one of these pennies lost America money.",
+  "Making one cost 3.69 cents.",
+  "Ten years earlier, it was 1.42.",
+  "So in 2025, after more than 230 years, regular production ended.",
+  "About 300 billion are still out there.",
+  "But the last ones went to auction.",
+  "The final set of three, one of them gold, sold for $800,000.",
+  "Yours are still worth one cent."
+ ],
+ "images": [
+  {
+   "path": "assets/penny/01_pour.mp4",
+   "s": 0,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 67.2,
+    "cx": 0.5
+   }
+  },
+  {
+   "path": "assets/penny/02_pile.mp4",
+   "s": 0,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 84,
+    "cx": 0.6
+   }
+  },
+  {
+   "path": "assets/penny/03_press.mp4",
+   "s": 1,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 37.5,
+    "cx": 0.55,
+    "text": "3.69¢"
+   }
+  },
+  {
+   "path": "assets/penny/04_rail.mp4",
+   "s": 1,
+   "cut": {
+    "src": "UpsettingMillCoiningPressBRoll.mp4",
+    "t": 43.7,
+    "cx": 0.45
+   }
+  },
+  {
+   "path": "assets/penny/05_track.mp4",
+   "s": 2,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 11.5,
+    "cx": 0.35,
+    "text": "1.42¢"
+   }
+  },
+  {
+   "path": "assets/penny/06_chute.mp4",
+   "s": 2,
+   "cut": {
+    "src": "UpsettingMillCoiningPressBRoll.mp4",
+    "t": 68.5,
+    "cx": 0.5
+   }
+  },
+  {
+   "path": "assets/penny/07_oldscoop.mp4",
+   "s": 3,
+   "cut": {
+    "src": "0995_How_They_Make_Money_01_25_34_29.mp4",
+    "t": 481.5,
+    "cx": 0.5,
+    "box": [
+     0,
+     4,
+     640,
+     466
+    ]
+   }
+  },
+  {
+   "path": "assets/penny/08_oldstrike.mp4",
+   "s": 3,
+   "cut": {
+    "src": "0995_How_They_Make_Money_01_25_34_29.mp4",
+    "t": 495.8,
+    "cx": 0.4,
+    "box": [
+     0,
+     4,
+     640,
+     466
+    ]
+   }
+  },
+  {
+   "path": "assets/penny/09_oldpour.mp4",
+   "s": 3,
+   "cut": {
+    "src": "0995_How_They_Make_Money_01_25_34_29.mp4",
+    "t": 508,
+    "cx": 0.5,
+    "box": [
+     0,
+     4,
+     640,
+     466
+    ]
+   }
+  },
+  {
+   "path": "assets/penny/10_modern.mp4",
+   "s": 3,
+   "cut": {
+    "src": "UpsettingMillCoiningPressBRoll.mp4",
+    "t": 59,
+    "cx": 0.55
+   }
+  },
+  {
+   "path": "assets/penny/11_bin.mp4",
+   "s": 4,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 160,
+    "cx": 0.5,
+    "text": "300 BILLION"
+   }
+  },
+  {
+   "path": "assets/penny/13_drum.mp4",
+   "s": 4,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 152.5,
+    "cx": 0.5
+   }
+  },
+  {
+   "path": "assets/penny/14_inspect.mp4",
+   "s": 5,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 61,
+    "cx": 0.4
+   }
+  },
+  {
+   "path": "assets/penny/15_hand.mp4",
+   "s": 5,
+   "cut": {
+    "src": "ThenNowPartIVPennies.mp4",
+    "t": 129.3,
+    "cx": 0.4,
+    "box": [
+     165,
+     0,
+     950,
+     590
+    ]
+   }
+  },
+  {
+   "path": "assets/penny/16_gold.mp4",
+   "s": 6,
+   "cut": {
+    "src": "AmericanEagleGoldBRoll2011.mp4",
+    "t": 46,
+    "cx": 0.75
+   }
+  },
+  {
+   "path": "assets/penny/17_gold2.mp4",
+   "s": 6,
+   "cut": {
+    "src": "AmericanEagleGoldBRoll2011.mp4",
+    "t": 53.5,
+    "cx": 0.75,
+    "text": "$800,000"
+   }
+  },
+  {
+   "path": "assets/penny/18_close.mp4",
+   "s": 7,
+   "cut": {
+    "src": "PennyProductionBRoll2012.mp4",
+    "t": 48.5,
+    "cx": 0.7
+   }
+  }
+ ],
+ "look": "footage",
+ "music": "assets/music/unused/bed_funk_01.mp3"
+}

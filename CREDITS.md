@@ -141,3 +141,5 @@
 |---|---|---|---|
 | assets/nasa_crash/*.mp4 | [Controlled Impact Demonstration compilation](https://archive.org/details/youtube-Jpc32JQXT_0), archive.org | NASA (Langley, Dryden/Armstrong), compiled by The Federal File | NASA footage is generally not copyrighted in the US; the compiler's end card claims rights in the edit. NASA originals for a clean re-cut: archive.org items NIX-EM-0004-01, NIX-EM-0004-02, NIX-LV-1998-00092 to 00097 |
 | assets/music/unused/bed_drive_01.mp3 | AI-generated (ACE-Step 1.5, local) | - | MIT model |
+| assets/penny/*.mp4 | archive.org items PennyProductionBRoll2012, UpsettingMillCoiningPressBRoll, AmericanEagleGoldBRoll2011, ThenNowPartIVPennies, 0995_How_They_Make_Money_01_25_34_29 | United States Mint; the black-and-white shots are from a 1940s film hosted by A/V Geeks | US Mint films are federal works, generally public domain in the US; the rights of the 1940s film are not stated |
+| assets/music/unused/bed_funk_01.mp3 | AI-generated (ACE-Step 1.5, local) | - | MIT model |
