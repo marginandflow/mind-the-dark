@@ -1,5 +1,5 @@
 {
-  "note": "Upload the next queued story daily at 23:00 UTC: ONE video per day, story format since 2026-12-23 (README rules 25-31). reserve_short is an emergency fallback only (rule 0).",
+  "note": "16-day test approved by the owner 2027-01-02: one real-footage Short a day at 23:00 UTC, areas in fixed order flights, money, innovations, mysteries (day 1 = nasa_crash). Upload the next queued story daily at 23:00 UTC: ONE video per day, story format since 2026-12-23 (README rules 25-31). reserve_short is an emergency fallback only (rule 0).",
   "uploaded": [
     {
       "id": "dyatlov",
@@ -193,6 +193,12 @@
       "youtube_id": "piuu7XEWJ4k",
       "publish_at": "2027-01-01T06:42:00Z",
       "note": "published at once at the owner's request; first real-footage Short"
+    },
+    {
+      "id": "penny",
+      "youtube_id": "shysf3LSmHM",
+      "publish_at": "2027-01-02T23:00:00Z",
+      "note": "test day 2, money"
     }
   ],
   "queue": [],
